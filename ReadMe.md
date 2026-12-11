@@ -48,6 +48,7 @@ If it prints 562 patches, that subject count is the one the table used. The firs
 ### Models
 
 **Ours = `try9_soft_dice_hopefully_final`, checkpoint `last.pt`**
+NOTE: it's called "soft_dice" but it actually uses BCE with logits...a misnomer that I have unfortunately committed to since I named many things that way by this point.
 - Checkpoint: `/XXXX-31/XXXX-11/XXXX-1/workspace-2/experiments/hands_pigrec_try9_soft_dice_hopefully_final/last.pt`.
 - Model code: `$REPO/try9/model.py`.
 - Training command, from the 2026-12-07 session (run from `$REPO/try9`):
