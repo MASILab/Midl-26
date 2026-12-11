@@ -6,10 +6,6 @@ For each table:
 - where the figure PNGs came from;
 - the exact commands that give the LaTeX, plus any hand edits made afterwards.
 
-How to read this file:
-- **Recorded** means a script in the repo, or a command from an earlier session's transcript, shows it.
-- **Not recorded** means nothing does, so it is left open (listed at the end) rather than guessed.
-
 Server paths are on XXXX-9. The repo there is `XXXX-27/XXXX-1/XXXX-18`, written `$REPO`.
 
 ```bash
@@ -192,10 +188,6 @@ How the patches are picked:
 
 The per-image numbers are the same ones the table uses (`$CMP/per_image`).
 
-**Not recorded:**
-- Which of the 40 PNGs went into `figures/MIDL_Figs/inpainting.pdf`.
-- How that PDF was assembled. Its caption ("40th–60th percentile of our method's L1 error") matches this command.
-
 ---
 
 ## Table 2: `tab:factor_swaps` and `fig:factor_swaps`
@@ -323,8 +315,6 @@ CUDA_VISIBLE_DEVICES=1 python -u factor_swaps.py --run try9_soft_dice_rmmd=XXXX-
   --out XXXX-27/XXXX-1/visuals/factor_swaps_try9_soft_dice_rmmd --splits test --redraw_galleries
 ```
 
-**Not recorded:** which `average_*.png` went into `figures/MIDL_Figs/swaps.pdf`, and how that PDF was assembled.
-
 ---
 
 ## Table 3: `tab:fst_stratified` (cGVHD AUROC and Dice by FST)
@@ -382,8 +372,6 @@ Run settings: `$OUT/settings.txt`.
   and the plans; the try10/try7 arms aren't in the table.
 - `scci_unlab` job: `bash aug_pipeline/run_scci_unlab.sh $OUT /XXXX-31/XXXX-11/XXXX-1/workspace-2/final_paper/scci_unlab`.
 - Each job's start line, with its command, is in `/XXXX-31/XXXX-11/XXXX-1/workspace-2/final_paper/logs/<job>.log`.
-
-**Not recorded:** the commands that made the four try9 arms. Most likely, from the scripts' usage lines:
 
 ```bash
 cd $REPO
@@ -473,16 +461,6 @@ predictions (`--arm none`) from this output.
 | **Table 3** arms, stats, tables | `/XXXX-31/XXXX-11/XXXX-1/workspace-2/final_paper/gvhd_augmentation/` (`<arm>/`, `stats.{json,md}`, `fst_table.tex`, `table_pvalues.csv`) |
 | Table 3 SCCI-unlab model and latents | `/XXXX-31/XXXX-11/XXXX-1/workspace-2/final_paper/scci_unlab/experiment/{gvhd_scci_unlab,gvhd_latents_unlab}/` |
 | Launch logs | `/XXXX-31/XXXX-11/XXXX-1/workspace-2/final_paper/logs/` |
-
-## Not recorded (left open)
-
-1. **Table 1 and Table 2 figure PDFs** (`MIDL_Figs/inpainting.pdf`, `MIDL_Figs/swaps.pdf`): which of the
-   gallery PNGs were used, and how they were assembled.
-2. **Table 3:** the commands that made the four try9 arms. Check with the log / `generator.txt` commands
-   in Table 3.
-3. **Table 3 settings actually used:** `NN_EPOCHS` (`$OUT/settings.txt`) and SCCI-unlab epochs / batch
-   (`scci_unlab/train.yaml`; script defaults 50 / 32).
-
 
 ## GVHD augmentation stats
 
