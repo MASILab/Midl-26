@@ -1,0 +1,6 @@
+/inference/figures/
+
+# Exclude manuscript and generated figures
+/final_paper/**/*.pptx
+/final_paper/**/*.png
+/final_paper/**/*.tex

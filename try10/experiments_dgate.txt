@@ -1,0 +1,105 @@
+# Disease-disentanglement experiments: two GVHD runs, then ONE hands run with whichever
+# GVHD config disentangles best (picked automatically: try10/command_dgate_analysis.txt,
+# step 5, inference/analysis/factor_analysis_composite/select_config.py).
+#
+# WHAT THE RESULTS SO FAR SAY (factor swaps + the test metrics at the end of each log)
+#   1. The texture code does not carry the disease: a probe predicting disease from it
+#      scores test AUROC 0.59 / 0.60 / 0.50 (run 1 / no injection / dis_grad; 0.5 = none).
+#   2. The leak runs the other way: the disease pathway (gate x residual) acts on healthy
+#      skin. Mean gate on healthy test patches is 0.42-0.47 (should be ~0); the residual
+#      changes skin about as much outside lesions as inside (localization ratio 0.81-1.07,
+#      1 = no localisation); removing the disease shifts tone 6-19 deg ITA and texture
+#      (SSIM structure 0.86-0.90) on skin OUTSIDE the lesion; and swapping in another
+#      image's disease code changes the lesion area exactly as much as the real code
+#      (zd_intervention: 0.067 real vs 0.068 shuffled, run 1): the residual barely
+#      depends on z, it is driven by the texture/tone features.
+#   3. Why: recon = B + G*delta, and the reconstruction losses (labeled, the 2x unlabeled
+#      steps, transplants) send gradient into the gate G wherever the residual improves
+#      the image (run 1: full reconstruction 28.0 dB PSNR on test patches, the baseline
+#      alone 25.4 dB on healthy ones). Against that, the gate only gets BCE->0 on labeled
+#      healthy patches, transplant Dice on the ~22% of them that get a lesion, and a 0.05
+#      sparsity weight on diseased skin outside the mask; unlabeled patches get nothing.
+#      unified_recon_loss's docstring said recon never trains the gate; the code did not.
+#   4. What helped so far is what penalises the residual outside the lesion with exact
+#      targets: transplantation (disease swap tone follow 0.22 -> 0.05, removal SSIM
+#      0.86 -> 0.89). Giving the reconstruction loss a path into the disease encoder
+#      (--no_detach_mu, run 2.5) made tone follow 0.38. --inject_ratio is not a lever:
+#      the realised transplant rate is ~0.22 at 0.5, capped by eligible donors.
+#
+# THE TWO RUNS (everything else = run 1; both use the resize decoder)
+#   G1  soft_dice_rmmd_dcon_zdgate_resize
+#       disease-encoder supervision that carries no tone: dense dcon (0.2) + the gate's
+#       mask loss into Z_d (--zd_gate_grad 0.3).
+#   G2  soft_dice_rmmd_dcon_zdgate_maskgate_resize
+#       G1 + --gate_recon_grad 0: the gate is trained ONLY by the gate / mask losses
+#       (healthy -> 0, lesion masks, transplant Dice); recon trains delta and B. This is
+#       the change aimed at point 2-3. With the texture features no longer able to open
+#       the gate, its lesion location has to come from Z_d, which G1's supervision trains.
+#   G2 vs G1 = the gate change alone. Run 1 (deconv, already trained) is the incumbent the
+#   selection compares both against.
+# Expect G2's reconstructions outside lesions to get softer (toward the baseline's ~25 dB
+# on healthy skin): that detail was coming from the disease residual, which is the leak.
+# If G2 disentangles but is too soft, the next lever is a larger texture code
+# (--skin_dim; T sees only the decolourised image, so it cannot take on tone).
+# Dropped from the previous version: dcon without the gate gradient, and a resize copy of
+# run 1 (fewer runs; the selection uses run 1 itself as the baseline).
+#
+# --upsample resize is written out: on an --out folder holding deconv checkpoints,
+# --resume then stops with a message instead of continuing the old decoder.
+# The server needs the current try10/model.py, train.py and utils.py.
+
+mkdir -p XXXX-27/XXXX-1/XXXX-18/try10/gvhd_1
+
+
+# ---------- G1. dense dcon + mask-only gradient into the disease encoder ---------------
+cd XXXX-27/XXXX-1/XXXX-18/try10
+
+CUDA_VISIBLE_DEVICES=1 python train.py \
+    --data_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease \
+    --out /XXXX-31/XXXX-11/XXXX-1/workspace-2/try10/soft_dice_rmmd_dcon_zdgate_resize \
+    --unlabeled_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_unlabelled_patches/ \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 2 --disease_hw 32 \
+    --decolour rmmd --lesion_dropout_p 0.0 \
+    --upsample resize \
+    --w_tcons 0.0 \
+    --w_rec 1 \
+    --w_pig 0.2 \
+    --w_dcon 0.2 --dcon_target dense \
+    --w_tone 0.0 \
+    --w_gate 1.2 --gate_dice_mix 0 \
+    --zd_gate_grad 0.3 \
+    --inject_ratio 0.5 --inject_start 30 --w_inj 1.0 \
+    --unsup_ramp 10 --w_unsup 1 --unlab_ratio 2 --unlab_min_skin 1 \
+    --lr 8e-6 --batch_sets 32 --epochs 200 --resume \
+    > XXXX-27/XXXX-1/XXXX-18/try10/gvhd_1/gvhd_try10_soft_dice_rmmd_dcon_zdgate_resize.txt 2>&1
+
+
+# ---------- G2. G1 + gate trained only by the gate / mask losses -----------------------
+cd XXXX-27/XXXX-1/XXXX-18/try10
+
+CUDA_VISIBLE_DEVICES=2 python train.py \
+    --data_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease \
+    --out /XXXX-31/XXXX-11/XXXX-1/workspace-2/try10/soft_dice_rmmd_dcon_zdgate_maskgate_resize \
+    --unlabeled_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_unlabelled_patches/ \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 2 --disease_hw 32 \
+    --decolour rmmd --lesion_dropout_p 0.0 \
+    --upsample resize \
+    --w_tcons 0.0 \
+    --w_rec 1 \
+    --w_pig 0.2 \
+    --w_dcon 0.2 --dcon_target dense \
+    --w_tone 0.0 \
+    --w_gate 1.2 --gate_dice_mix 0 \
+    --zd_gate_grad 0.3 \
+    --gate_recon_grad 0 \
+    --inject_ratio 0.5 --inject_start 30 --w_inj 1.0 \
+    --unsup_ramp 10 --w_unsup 1 --unlab_ratio 2 --unlab_min_skin 1 \
+    --lr 8e-6 --batch_sets 32 --epochs 200 --resume \
+    > XXXX-27/XXXX-1/XXXX-18/try10/gvhd_1/gvhd_try10_soft_dice_rmmd_dcon_zdgate_maskgate_resize.txt 2>&1
+
+
+# ---------- H. hands: written and started by command_dgate_analysis.txt -----------------
+# After G1 and G2 finish, command_dgate_analysis.txt runs inference + factor swaps, then
+# select_config.py ranks run 1, G1 and G2 on disease disentanglement and writes
+# hands_command.sh: the winner's exact training args (from its config.json) on
+# hands_fake_disease, no unlabeled set, 250 epochs (as hands run 3), resize decoder.

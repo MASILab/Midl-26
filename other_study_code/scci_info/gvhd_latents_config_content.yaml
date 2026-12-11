@@ -1,0 +1,167 @@
+data:
+  patch_size: 192
+  test:
+    batch_size: 16
+    crop_size: 256
+    csv: /tmp/wm_simulated/train.csv
+    csv_A_column: name
+    csv_B_column: ref_name
+    csv_path_is_relative: true
+    db_basedir: ''
+    enabled: true
+    list_type: paired_csv
+    n_threads: 8
+    root: /tmp/wm_simulated
+    suppress_crop: false
+    type: Single_Dataset
+    use_lmdb: false
+  train:
+    batch_size: 1
+    crop_size: 256
+    csv: /XXXX-31/XXXX-11/XXXX-5/scci/gvhd_train_rel.csv
+    csv_A_column: name
+    csv_B_column: null
+    csv_path_is_relative: true
+    db_basedir: ''
+    enabled: true
+    ghelri_scale: 2
+    grayscale_method: random
+    input_noise_level: 0.04
+    list_type: unpaired_csv
+    n_threads: 4
+    patch_size: 192
+    root: /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease
+    suppress_crop: false
+    type: Single_Dataset
+    use_ghelri: true
+    use_lmdb: false
+debug: false
+hardware:
+  n_GPUs: 1
+log:
+  load: .
+  overwrite: false
+  permanant_visualize_every: 1
+  print_every: 20
+  resume: /XXXX-31/XXXX-11/XXXX-5/comparison_midl/scci_gvhd/experiment/gvhd_scci/model/latest.pt
+  save: gvhd_latents
+  save_every: 5
+  save_every_step: 0
+  save_models: false
+  save_results: false
+  skip_missing: False,
+  test_only: false
+  visualize_every: 0
+loss:
+  color_loss: 10*rgbn
+  contra_loss: 1*skip
+  degrade_loss: 10*dists
+  gan_mode: lsgan
+  lambda_bpp_g: 0.003
+  lambda_bpp_l: 0.05
+  lambda_color: 0.1
+  lambda_contra: 1.0
+  lambda_cprs: 1.0
+  lambda_degrade: 1.0
+  lambda_dis_gp: 5
+  lambda_diver: 0.05
+  lambda_gan_dis: 1.0
+  lambda_gan_gen: 0.0
+  lambda_latent: 1.0
+  lambda_unpaired: 1.0
+  latent_loss: 1*l1
+  loss: 1*L1
+  skip_threshold: 1e6
+network:
+  add_random_state: true
+  netCprs:
+    channels: 256
+    enabled: true
+    type: EntropyBottleneck
+  netCprs_loc:
+    enabled: false
+    in_channel_N: 4
+    out_channel_N: 64
+    type: ImageCompressor
+  netE:
+    moco_dist: cos
+    moco_enc: LPE
+    moco_enc_dim: 256
+    moco_enc_kernel: 3
+    type: DummyMoCo
+  netE_loc:
+    moco_enc_dim: 256
+    moco_enc_kernel: 3
+    out_dim: 4
+    type: DummyLPEL
+  netG:
+    channels_map: 4
+    hf: false
+    in_dim: 3
+    kernel_size: 3
+    n_feats_map: 16
+    proj_dim_noise: 8
+    scale: 1
+    type: sft-1-wrapper
+  netP:
+    C: 3
+    NDF: 64
+    alpha: 0.5
+    degrad: true
+    strategy: conditioned
+  positional_embedding: true
+  precision: single
+network_ghelri:
+  add_random_state: true
+  disabled: true
+  netCrpt:
+    disabled: true
+  netE:
+    dim: 256
+    disabled: true
+    k: 3
+  netG:
+    disabled: true
+  netP:
+    C: 1
+    NDF: 64
+    alpha: 0.5
+    degrad: true
+    strategy: default
+  positional_embedding: true
+  precision: single
+optim:
+  beta1: 0.9
+  beta2: 0.999
+  decay_type: step
+  epsilon: 0.01
+  gamma_dis: 0.5
+  gamma_encoder: 0.1
+  gamma_gen: 0.5
+  lr: 0.0001
+  lr_Cprs: 0.001
+  lr_Cprs_ghelri: 0.001
+  lr_Cprs_loc: 0.0001
+  lr_E: 0.001
+  lr_E_ghelri: 0.001
+  lr_E_loc: 0.001
+  lr_G: 0.0001
+  lr_G_ghelri: 0.0001
+  lr_P: 0.0002
+  lr_P_ghelri: 0.0002
+  lr_decay_dis: 125
+  lr_decay_gen: 100
+  momentum: 0.9
+  optimizer: ADAM
+  start_epoch: 0
+  weight_decay: 0
+seed: 1
+test:
+  profile: false
+  test_global: false
+  test_only: false
+train:
+  epochs: 50
+  num_neg: 160
+  reset: false
+  test_every: 1000

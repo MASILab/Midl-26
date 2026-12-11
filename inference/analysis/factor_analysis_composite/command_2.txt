@@ -1,0 +1,71 @@
+# Three-way unpaired evaluation (eval_unpaired.py) + latent plots + swap grids.
+# tcons_lesion excluded (its checkpoints were overwritten by a restarted run);
+# try9_nodrop added.
+source XXXX-27/XXXX-1/XXXX-30/bin/activate
+
+BASE=XXXX-27/XXXX-1/XXXX-18
+INF=$BASE/inference
+EVAL=$INF/analysis/factor_analysis_composite/eval_unpaired.py
+DATA=/XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease
+OUT=XXXX-27/XXXX-1/visuals/compare_3
+
+CK_MIN=/XXXX-31/XXXX-11/XXXX-1/oct_NIH/try4_unsupervised/minimal_with_lpips/best_auc.pt
+CK_POOL=/XXXX-31/XXXX-11/XXXX-1/workspace-2/gvhd_experiments/tcons_lesion_pooled_dis/best_auroc.pt
+CK_T9=/XXXX-31/XXXX-11/XXXX-1/workspace-2/gvhd_experiments/try9_nodrop/best_auroc.pt
+
+mkdir -p "$OUT/minimal_lpips/inference" "$OUT/tcons_lesion_pooled/inference" \
+         "$OUT/try9_nodrop/inference" "$OUT/evaluation"
+
+# ============================================================
+# 1. Inference (vae_inference.py picks the matching model.py itself;
+#    the inference folders are shared with command_factor_swaps.txt)
+# ============================================================
+cd "$INF"
+CUDA_VISIBLE_DEVICES=2 python -u vae_inference.py --ckpt "$CK_MIN" \
+  --model_script "$BASE/try7/model.py" --data-root "$DATA" \
+  --out "$OUT/minimal_lpips/inference" \
+  --splits test --batch-size 1000 --workers 8 --device auto --seed 42 --resume
+CUDA_VISIBLE_DEVICES=2 python -u vae_inference.py --ckpt "$CK_POOL" \
+  --model_script "$BASE/try7/model.py" --data-root "$DATA" \
+  --out "$OUT/tcons_lesion_pooled/inference" \
+  --splits  test --batch-size 1000 --workers 8 --device auto --seed 42 --resume
+CUDA_VISIBLE_DEVICES=2 python -u vae_inference.py --ckpt "$CK_T9" \
+  --model_script "$BASE/try9/model.py" --data-root "$DATA" \
+  --out "$OUT/try9_nodrop/inference" \
+  --splits test --batch-size 1000 --workers 8 --device auto --seed 42 --resume
+
+# ============================================================
+# 2. Latent plots and swap grids per model (test and val)
+# ============================================================
+for RUN in minimal_lpips tcons_lesion_pooled try9_nodrop; do
+  CUDA_VISIBLE_DEVICES=2 python "$INF/swaps/inference_plot_latents.py" \
+    --inference_dir "$OUT/$RUN/inference" --splits test val
+  for SPLIT in test val; do
+    CUDA_VISIBLE_DEVICES=2 python "$INF/swaps/inference_swap.py" \
+      --inference_dir "$OUT/$RUN/inference" --split $SPLIT --n 20
+  done
+done
+
+# ============================================================
+# 3. Three-way factor analysis
+# ============================================================
+cd "$INF/analysis/factor_analysis_composite"
+CUDA_VISIBLE_DEVICES=2 python -u "$EVAL" \
+  --run "minimal_lpips=$OUT/minimal_lpips/inference" \
+  --run "tcons_lesion_pooled=$OUT/tcons_lesion_pooled/inference" \
+  --run "try9_nodrop=$OUT/try9_nodrop/inference" \
+  --out "$OUT/evaluation" \
+  2>&1 | tee "$OUT/eval.log"
+
+# ============================================================
+# 4. Copy and display summary
+# ============================================================
+cp "$OUT/evaluation/summary.txt" "$OUT/summary.txt"
+cp "$OUT/evaluation/comparison.csv" "$OUT/comparison.csv"
+echo
+echo "========================================"
+echo "THREE-WAY COMPARISON COMPLETE"
+echo "========================================"
+cat "$OUT/summary.txt"
+echo
+echo "Results saved to: $OUT"

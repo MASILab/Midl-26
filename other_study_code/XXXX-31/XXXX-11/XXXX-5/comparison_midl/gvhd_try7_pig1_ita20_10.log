@@ -1,0 +1,186 @@
+XXXX-27/XXXX-5/venvs/try7/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+XXXX-27/XXXX-5/venvs/try7/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+epoch 001 train=11.1212 val=4.7293 psnr=14.57 u_psnr=None u_change=None loc=0.9631568859110899 dice=0.4036451193291371 usage=0.1140 lap=62.794 AUROC=0.6047909169724826 cls=0.9478484010696411 rec_lpips=0.7714949631690979 pig_con=1.0794274139404296
+epoch 002 train=10.6291 val=4.5898 psnr=15.89 u_psnr=None u_change=None loc=0.9675068221925672 dice=0.5106104753148837 usage=0.1170 lap=51.936 AUROC=0.4269367347181149 cls=0.9290577888488769 rec_lpips=0.6014312529563903 pig_con=1.0731777954101562
+epoch 003 train=10.3895 val=4.4616 psnr=16.39 u_psnr=None u_change=None loc=0.9681322533101961 dice=0.5069652730085719 usage=0.1150 lap=54.964 AUROC=0.3799242289283975 cls=0.9101338982582092 rec_lpips=0.4035692238807678 pig_con=1.0770370292663574
+epoch 004 train=10.1660 val=4.3964 psnr=16.57 u_psnr=None u_change=None loc=0.9797572059785776 dice=0.358750549827035 usage=0.1133 lap=55.986 AUROC=0.425452191779195 cls=0.8916522026062011 rec_lpips=0.3493502688407898 pig_con=1.0741891574859619
+epoch 005 train=10.1676 val=4.3467 psnr=16.69 u_psnr=None u_change=None loc=0.9855709326108489 dice=0.4285126896355096 usage=0.1098 lap=54.285 AUROC=0.4707901331338107 cls=0.8748953962326049 rec_lpips=0.324497230052948 pig_con=1.0613562870025635
+epoch 006 train=10.0264 val=4.3183 psnr=16.76 u_psnr=None u_change=None loc=0.9900572758906796 dice=0.45905358209384706 usage=0.1080 lap=53.345 AUROC=0.5009619838244201 cls=0.86001873254776 rec_lpips=0.3063018763065338 pig_con=1.0630146217346192
+epoch 007 train=10.0778 val=4.2944 psnr=16.85 u_psnr=None u_change=None loc=0.9938360555333647 dice=0.4727323787418876 usage=0.1050 lap=50.780 AUROC=0.5192871818624483 cls=0.8443836092948913 rec_lpips=0.29911996364593507 pig_con=1.0659700393676759
+epoch 008 train=10.0645 val=4.2755 psnr=16.96 u_psnr=None u_change=None loc=0.9985042215066008 dice=0.4925291575784758 usage=0.1021 lap=48.861 AUROC=0.5319473640455576 cls=0.8276714253425598 rec_lpips=0.2911128330230713 pig_con=1.0712797451019287
+epoch 009 train=10.0176 val=4.2473 psnr=17.12 u_psnr=None u_change=None loc=1.0045220898849307 dice=0.49960068642623784 usage=0.0998 lap=45.141 AUROC=0.5407833636180093 cls=0.8125036931037903 rec_lpips=0.2846934401988983 pig_con=1.0662453937530518
+epoch 010 train=9.9630 val=4.2150 psnr=17.24 u_psnr=None u_change=None loc=1.0115163247410575 dice=0.49504959864879217 usage=0.0982 lap=41.428 AUROC=0.5496965594232848 cls=0.7983077836036682 rec_lpips=0.2768215507268906 pig_con=1.0571177673339844
+epoch 011 train=9.9472 val=4.2039 psnr=17.43 u_psnr=None u_change=None loc=1.0215647004597166 dice=0.49400955110084355 usage=0.0977 lap=36.143 AUROC=0.5593520266980202 cls=0.7870211100578308 rec_lpips=0.27067704319953917 pig_con=1.0647438335418702
+epoch 012 train=9.9503 val=4.1794 psnr=17.59 u_psnr=None u_change=None loc=1.0249666557434611 dice=0.5164521115971362 usage=0.0970 lap=31.966 AUROC=0.5584494245911569 cls=0.7762352967262268 rec_lpips=0.2616796636581421 pig_con=1.0582643127441407
+epoch 013 train=9.8810 val=4.1682 psnr=17.77 u_psnr=None u_change=None loc=1.028083883115366 dice=0.5134480581508847 usage=0.0963 lap=27.511 AUROC=0.5581347014881058 cls=0.7653454685211182 rec_lpips=0.2456267499923706 pig_con=1.0712646198272706
+epoch 014 train=9.8719 val=4.1538 psnr=17.94 u_psnr=None u_change=None loc=1.0310379758201675 dice=0.5651535199383112 usage=0.0949 lap=22.373 AUROC=0.5568579945606347 cls=0.7576017022132874 rec_lpips=0.23670183539390563 pig_con=1.0784911918640137
+epoch 015 train=9.8129 val=4.1122 psnr=18.09 u_psnr=None u_change=None loc=1.0228360609404383 dice=0.5370216050485926 usage=0.0893 lap=18.917 AUROC=0.5568758090759017 cls=0.7498425173759461 rec_lpips=0.22862023770809173 pig_con=1.063353977203369
+epoch 016 train=9.7084 val=4.0875 psnr=18.23 u_psnr=None u_change=None loc=1.003873671538804 dice=0.4474255663203442 usage=0.0837 lap=15.667 AUROC=0.5557950618163681 cls=0.7422031140327454 rec_lpips=0.22190113723278046 pig_con=1.064013729095459
+epoch 017 train=9.7837 val=4.0845 psnr=18.42 u_psnr=None u_change=None loc=0.98573041372149 dice=0.5044606989762914 usage=0.0798 lap=13.024 AUROC=0.5570658305720835 cls=0.734593460559845 rec_lpips=0.21486956000328064 pig_con=1.0742433834075928
+epoch 018 train=9.7510 val=4.0659 psnr=18.54 u_psnr=None u_change=None loc=0.9668981309847892 dice=0.5594526726429857 usage=0.0772 lap=11.559 AUROC=0.561471954014798 cls=0.7272846794128418 rec_lpips=0.2133148729801178 pig_con=1.065626449584961
+epoch 019 train=9.6719 val=4.0382 psnr=18.69 u_psnr=None u_change=None loc=0.9462701993646975 dice=0.511176931576466 usage=0.0739 lap=10.022 AUROC=0.5585325589957364 cls=0.7200447368621826 rec_lpips=0.20516623556613922 pig_con=1.0560555744171143
+epoch 020 train=9.7384 val=4.0253 psnr=18.83 u_psnr=None u_change=None loc=0.9263033555326085 dice=0.5164819852573665 usage=0.0717 lap=9.350 AUROC=0.5603615158964859 cls=0.7129942679405212 rec_lpips=0.20134543359279633 pig_con=1.0569006538391112
+epoch 021 train=9.6830 val=4.0254 psnr=18.98 u_psnr=None u_change=None loc=0.9151936409648659 dice=0.5511126405610813 usage=0.0704 lap=8.379 AUROC=0.5605812282514459 cls=0.706897656917572 rec_lpips=0.19736723482608795 pig_con=1.0655820178985596
+epoch 022 train=9.7077 val=4.0111 psnr=19.09 u_psnr=None u_change=None loc=0.9009822431576391 dice=0.5581905635323111 usage=0.0690 lap=7.620 AUROC=0.558948231018634 cls=0.700244333744049 rec_lpips=0.19517271101474762 pig_con=1.060848741531372
+epoch 023 train=9.5960 val=3.9914 psnr=19.16 u_psnr=None u_change=None loc=0.8787839683078732 dice=0.6046781314639594 usage=0.0681 lap=7.566 AUROC=0.5620657711903659 cls=0.6933738422393799 rec_lpips=0.18841963350772858 pig_con=1.0545150661468505
+epoch 024 train=9.6705 val=3.9994 psnr=19.25 u_psnr=None u_change=None loc=0.8670155085599095 dice=0.49489105217100127 usage=0.0662 lap=7.470 AUROC=0.5644588544079049 cls=0.6868247532844544 rec_lpips=0.18790757536888122 pig_con=1.0771149349212648
+epoch 025 train=9.6294 val=3.9680 psnr=19.40 u_psnr=None u_change=None loc=0.8470176868635293 dice=0.6210083173015924 usage=0.0652 lap=7.276 AUROC=0.5651654968468308 cls=0.6808155465126038 rec_lpips=0.18099578201770783 pig_con=1.0551407623291016
+epoch 026 train=9.6230 val=3.9599 psnr=19.49 u_psnr=None u_change=None loc=0.8327406601187766 dice=0.6120385147455171 usage=0.0633 lap=7.479 AUROC=0.5672854241636085 cls=0.6742509627342224 rec_lpips=0.17785248547792434 pig_con=1.061813611984253
+epoch 027 train=9.5736 val=3.9529 psnr=19.58 u_psnr=None u_change=None loc=0.8246102878164531 dice=0.6615727004103773 usage=0.0635 lap=7.789 AUROC=0.5638947280911153 cls=0.667887282371521 rec_lpips=0.17532545119524 pig_con=1.0657962894439696
+epoch 028 train=9.5946 val=3.9478 psnr=19.75 u_psnr=None u_change=None loc=0.810874687320002 dice=0.6576693564888061 usage=0.0612 lap=7.983 AUROC=0.5670300827781143 cls=0.6618465876579285 rec_lpips=0.1721605411171913 pig_con=1.0745493793487548
+epoch 029 train=9.5602 val=3.9278 psnr=19.84 u_psnr=None u_change=None loc=0.8048745873634265 dice=0.6141554727329044 usage=0.0600 lap=7.393 AUROC=0.5633484162895928 cls=0.6558978223800659 rec_lpips=0.17236756950616836 pig_con=1.0660875511169434
+epoch 030 train=9.5296 val=3.9209 psnr=20.01 u_psnr=None u_change=None loc=0.8072037841610895 dice=0.6729502715463713 usage=0.0612 lap=7.828 AUROC=0.5646013705300412 cls=0.6495740795135498 rec_lpips=0.1694643932580948 pig_con=1.0712883567810059
+{
+  "at_best_pig": {
+    "epoch": 23,
+    "val": {
+      "n": 790,
+      "mae": 0.0872274009487297,
+      "psnr": 19.162972924816238,
+      "base_psnr_healthy": 19.384375826085346,
+      "disease_usage": 0.06811206359562912,
+      "localization_ratio": 0.8787839683078732,
+      "gate_dice": 0.6046781314639594,
+      "gate_precision": 0.8784061416396053,
+      "gate_recall": 0.47049627420871404,
+      "gate_soft_in_mask": 0.4982037863050985,
+      "gate_mean_healthy": 0.4964912142688872,
+      "clip_frac_diseased": 2.967654250738189e-05,
+      "pig_transfer": 0.2212960235774517,
+      "lap_ratio": 7.565659236907959,
+      "grad_sim": 0.061075731664896014,
+      "disease_auroc": 0.5620657711903659,
+      "disease_auprc": 0.2711932055246584
+    },
+    "test": {
+      "n": 1049,
+      "mae": 0.0814264127478586,
+      "psnr": 19.301874140949955,
+      "base_psnr_healthy": 17.4230689822194,
+      "disease_usage": 0.06858104249538734,
+      "localization_ratio": 0.9195042149949987,
+      "gate_dice": 0.598744587591517,
+      "gate_precision": 0.8381306589318129,
+      "gate_recall": 0.4886168206010007,
+      "gate_soft_in_mask": 0.49871258426800796,
+      "gate_mean_healthy": 0.4959278017324639,
+      "clip_frac_diseased": 5.2334969503837716e-05,
+      "pig_transfer": -0.10049213003367186,
+      "lap_ratio": 7.521787773479115,
+      "grad_sim": 0.07215177787072731,
+      "disease_auroc": 0.5889124626748389,
+      "disease_auprc": 0.34932282164602346
+    },
+    "zd_intervention_val": {
+      "change_real": 0.199029621030091,
+      "change_zd_zero": 0.3779021783647787,
+      "change_zd_shuffled": 0.19890574731909622
+    }
+  },
+  "at_best_dcon": {
+    "epoch": 28,
+    "val": {
+      "n": 790,
+      "mae": 0.08062282347980934,
+      "psnr": 19.75369137912513,
+      "base_psnr_healthy": 19.870940760254637,
+      "disease_usage": 0.06115944648352195,
+      "localization_ratio": 0.810874687320002,
+      "gate_dice": 0.6576693564888061,
+      "gate_precision": 0.8857688559209835,
+      "gate_recall": 0.5405110174966345,
+      "gate_soft_in_mask": 0.5007659942067184,
+      "gate_mean_healthy": 0.4974463111854427,
+      "clip_frac_diseased": 0.0001052496001476378,
+      "pig_transfer": 0.23101132176816463,
+      "lap_ratio": 7.983494777679443,
+      "grad_sim": 0.07549878105521202,
+      "disease_auroc": 0.5670300827781143,
+      "disease_auprc": 0.2766575757326639
+    },
+    "test": {
+      "n": 1049,
+      "mae": 0.07627777523717162,
+      "psnr": 19.822065248150803,
+      "base_psnr_healthy": 18.036239575738875,
+      "disease_usage": 0.06299976220256404,
+      "localization_ratio": 0.8910888473845266,
+      "gate_dice": 0.6415368545125102,
+      "gate_precision": 0.8418628728333962,
+      "gate_recall": 0.5529802461295755,
+      "gate_soft_in_mask": 0.5020635129394967,
+      "gate_mean_healthy": 0.4971625754317266,
+      "clip_frac_diseased": 0.00012519345646016083,
+      "pig_transfer": -0.1002647876739502,
+      "lap_ratio": 8.34370468602036,
+      "grad_sim": 0.09038235224557645,
+      "disease_auroc": 0.5867515322960868,
+      "disease_auprc": 0.34642360211460826
+    },
+    "zd_intervention_val": {
+      "change_real": 0.17637585353912988,
+      "change_zd_zero": 0.38408506193925845,
+      "change_zd_shuffled": 0.17587958344745588
+    }
+  },
+  "at_best_auroc": {
+    "epoch": 1,
+    "val": {
+      "n": 790,
+      "mae": 0.14678352784506882,
+      "psnr": 14.567417955174765,
+      "base_psnr_healthy": 15.794496309107782,
+      "disease_usage": 0.11403881987248819,
+      "localization_ratio": 0.9631568859110899,
+      "gate_dice": 0.4036451193291371,
+      "gate_precision": 0.84183764456802,
+      "gate_recall": 0.271640473542729,
+      "gate_soft_in_mask": 0.46941737756281915,
+      "gate_mean_healthy": 0.4693911014459072,
+      "clip_frac_diseased": 0.00010705181932824803,
+      "pig_transfer": 0.006722512189298868,
+      "lap_ratio": 62.793834381103515,
+      "grad_sim": 0.015677411369979383,
+      "disease_auroc": 0.6047909169724826,
+      "disease_auprc": 0.2515339133762967
+    },
+    "test": {
+      "n": 1049,
+      "mae": 0.1606597991303334,
+      "psnr": 13.686187336410665,
+      "base_psnr_healthy": 14.242100292655044,
+      "disease_usage": 0.11413367484745227,
+      "localization_ratio": 0.9831461912087307,
+      "gate_dice": 0.4065739983006528,
+      "gate_precision": 0.8137590463676673,
+      "gate_recall": 0.2813577519120716,
+      "gate_soft_in_mask": 0.4694534699411229,
+      "gate_mean_healthy": 0.4693098977903666,
+      "clip_frac_diseased": 0.0001064099763569079,
+      "pig_transfer": -0.12603257969021797,
+      "lap_ratio": 52.735472592440516,
+      "grad_sim": 0.015186200793268103,
+      "disease_auroc": 0.36868780863048706,
+      "disease_auprc": 0.2584857164208725
+    },
+    "zd_intervention_val": {
+      "change_real": 0.3403873759969857,
+      "change_zd_zero": 0.35472406308426785,
+      "change_zd_shuffled": 0.34102828556724285
+    }
+  },
+  "leakage": {
+    "checkpoint_used": "/XXXX-31/XXXX-11/XXXX-5/comparison_midl/gvhd_try7_pig1_ita20_10/best_auroc.pt",
+    "texture_probe_auroc_val": 0.6251944751249986,
+    "texture_probe_auroc_test": 0.45991629238111786,
+    "pig_probe_auroc_val": 0.589256659659624,
+    "pig_probe_auroc_test": 0.6596813816720017,
+    "disease_probe_auroc_val": 0.3385826771653543,
+    "disease_probe_auroc_test": 0.5642633812253406,
+    "pca_texture_separation_val": 0.634198009967804,
+    "pca_pig_separation_val": 0.7850884199142456,
+    "pca_disease_separation_val": 0.9301116466522217
+  }
+}

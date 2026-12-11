@@ -1,0 +1,2064 @@
+
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+
+There are 342 cases in the source folder
+I am process 0 out of 1 (max process ID is 0, we start counting with 0!)
+There are 342 cases that I would like to predict
+
+Predicting GVHD_000000:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  2.35it/s]100%|██████████| 1/1 [00:00<00:00,  2.35it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000000
+
+Predicting GVHD_000001:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 210.47it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000001
+
+Predicting GVHD_000002:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 224.99it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000002
+
+Predicting GVHD_000003:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 188.98it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000003
+
+Predicting GVHD_000004:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 219.94it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000004
+
+Predicting GVHD_000005:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 207.68it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000005
+
+Predicting GVHD_000006:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 238.83it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000006
+
+Predicting GVHD_000007:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 236.22it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000007
+
+Predicting GVHD_000008:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 193.24it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000008
+
+Predicting GVHD_000009:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 133.26it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000009
+
+Predicting GVHD_000010:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 176.09it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000010
+
+Predicting GVHD_000011:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 225.28it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000011
+
+Predicting GVHD_000012:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 109.06it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000012
+
+Predicting GVHD_000013:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 173.38it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000013
+
+Predicting GVHD_000014:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 193.52it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000014
+
+Predicting GVHD_000015:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 218.58it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000015
+
+Predicting GVHD_000016:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 186.99it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000016
+
+Predicting GVHD_000017:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 235.29it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000017
+
+Predicting GVHD_000018:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 188.75it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000018
+
+Predicting GVHD_000019:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 235.41it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000019
+
+Predicting GVHD_000020:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 217.81it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000020
+
+Predicting GVHD_000021:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 121.79it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000021
+
+Predicting GVHD_000022:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 240.03it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000022
+
+Predicting GVHD_000023:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 206.39it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000023
+
+Predicting GVHD_000024:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 189.79it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000024
+
+Predicting GVHD_000025:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 205.42it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000025
+
+Predicting GVHD_000026:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 231.61it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000026
+
+Predicting GVHD_000027:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 226.61it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000027
+
+Predicting GVHD_000028:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 239.92it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000028
+
+Predicting GVHD_000029:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 222.39it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000029
+
+Predicting GVHD_000030:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 234.57it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000030
+
+Predicting GVHD_000031:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 217.61it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000031
+
+Predicting GVHD_000032:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 207.31it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000032
+
+Predicting GVHD_000033:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 217.37it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000033
+
+Predicting GVHD_000034:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 210.67it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000034
+
+Predicting GVHD_000035:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 167.34it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000035
+
+Predicting GVHD_000036:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 193.80it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000036
+
+Predicting GVHD_000037:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 204.69it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000037
+
+Predicting GVHD_000038:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 134.63it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000038
+
+Predicting GVHD_000039:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 240.29it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000039
+
+Predicting GVHD_000040:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 185.48it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000040
+
+Predicting GVHD_000041:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 119.54it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000041
+
+Predicting GVHD_000042:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 219.83it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000042
+
+Predicting GVHD_000043:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 240.64it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000043
+
+Predicting GVHD_000044:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 204.90it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000044
+
+Predicting GVHD_000045:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 228.35it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000045
+
+Predicting GVHD_000046:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 110.65it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000046
+
+Predicting GVHD_000047:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 214.97it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000047
+
+Predicting GVHD_000048:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 230.74it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000048
+
+Predicting GVHD_000049:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 220.20it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000049
+
+Predicting GVHD_000050:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 260.24it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000050
+
+Predicting GVHD_000051:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 253.39it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000051
+
+Predicting GVHD_000052:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 258.30it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000052
+
+Predicting GVHD_000053:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 228.76it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000053
+
+Predicting GVHD_000054:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 251.07it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000054
+
+Predicting GVHD_000055:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 258.80it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000055
+
+Predicting GVHD_000056:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 258.40it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000056
+
+Predicting GVHD_000057:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 245.02it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000057
+
+Predicting GVHD_000058:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 190.88it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000058
+
+Predicting GVHD_000059:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 258.70it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000059
+
+Predicting GVHD_000060:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 199.33it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000060
+
+Predicting GVHD_000061:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 254.49it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000061
+
+Predicting GVHD_000062:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 254.20it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000062
+
+Predicting GVHD_000063:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 250.26it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000063
+
+Predicting GVHD_000064:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 247.16it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000064
+
+Predicting GVHD_000065:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 259.50it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000065
+
+Predicting GVHD_000066:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 226.98it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000066
+
+Predicting GVHD_000067:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 252.47it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000067
+
+Predicting GVHD_000068:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 212.57it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000068
+
+Predicting GVHD_000069:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 244.91it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000069
+
+Predicting GVHD_000070:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 251.32it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000070
+
+Predicting GVHD_000071:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 247.57it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000071
+
+Predicting GVHD_000072:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 197.77it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000072
+
+Predicting GVHD_000073:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 209.17it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000073
+
+Predicting GVHD_000074:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 223.96it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000074
+
+Predicting GVHD_000075:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 240.06it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000075
+
+Predicting GVHD_000076:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 226.35it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000076
+
+Predicting GVHD_000077:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 246.07it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000077
+
+Predicting GVHD_000078:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 231.07it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000078
+
+Predicting GVHD_000079:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 248.89it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000079
+
+Predicting GVHD_000080:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 238.77it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000080
+
+Predicting GVHD_000081:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 232.05it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000081
+
+Predicting GVHD_000082:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 235.32it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000082
+
+Predicting GVHD_000083:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 247.77it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000083
+
+Predicting GVHD_000404:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 230.20it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000404
+
+Predicting GVHD_000405:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 227.36it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000405
+
+Predicting GVHD_000406:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 245.71it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000406
+
+Predicting GVHD_000407:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 210.54it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000407
+
+Predicting GVHD_000408:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 223.65it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000408
+
+Predicting GVHD_000409:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 260.02it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000409
+
+Predicting GVHD_000410:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 240.47it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000410
+
+Predicting GVHD_000411:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 241.25it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000411
+
+Predicting GVHD_000412:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 245.05it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000412
+
+Predicting GVHD_000413:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 141.21it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000413
+
+Predicting GVHD_000414:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 255.66it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000414
+
+Predicting GVHD_000415:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 220.22it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000415
+
+Predicting GVHD_000416:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 218.60it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000416
+
+Predicting GVHD_000417:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 252.43it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000417
+
+Predicting GVHD_000418:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 259.07it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000418
+
+Predicting GVHD_000419:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 245.93it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000419
+
+Predicting GVHD_000420:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 236.94it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000420
+
+Predicting GVHD_000421:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 219.06it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000421
+
+Predicting GVHD_000422:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 161.27it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000422
+
+Predicting GVHD_000423:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 222.47it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000423
+
+Predicting GVHD_000424:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 192.95it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000424
+
+Predicting GVHD_000425:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 134.22it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000425
+
+Predicting GVHD_000426:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 161.46it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000426
+
+Predicting GVHD_000427:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 229.72it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000427
+
+Predicting GVHD_000428:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 236.19it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000428
+
+Predicting GVHD_000429:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 238.42it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000429
+
+Predicting GVHD_000430:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 246.93it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000430
+
+Predicting GVHD_000586:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 234.24it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000586
+
+Predicting GVHD_000587:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 236.47it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000587
+
+Predicting GVHD_000588:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 232.45it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000588
+
+Predicting GVHD_000589:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 251.99it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000589
+
+Predicting GVHD_000590:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 238.57it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000590
+
+Predicting GVHD_000591:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 218.57it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000591
+
+Predicting GVHD_000592:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 215.63it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000592
+
+Predicting GVHD_000593:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 227.51it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000593
+
+Predicting GVHD_000594:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 232.80it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000594
+
+Predicting GVHD_000595:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 233.35it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000595
+
+Predicting GVHD_000596:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 224.65it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000596
+
+Predicting GVHD_000597:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 192.78it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000597
+
+Predicting GVHD_000598:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 236.23it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000598
+
+Predicting GVHD_000599:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 187.92it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000599
+
+Predicting GVHD_000600:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 227.56it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000600
+
+Predicting GVHD_000601:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 223.95it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000601
+
+Predicting GVHD_000602:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 240.64it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000602
+
+Predicting GVHD_000603:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 183.15it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000603
+
+Predicting GVHD_000604:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 234.42it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000604
+
+Predicting GVHD_000605:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 214.31it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000605
+
+Predicting GVHD_000606:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 187.26it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000606
+
+Predicting GVHD_000607:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 186.12it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000607
+
+Predicting GVHD_000608:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 215.88it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000608
+
+Predicting GVHD_000609:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 238.91it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000609
+
+Predicting GVHD_000610:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 93.37it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000610
+
+Predicting GVHD_000611:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 242.07it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000611
+
+Predicting GVHD_000612:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 235.00it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000612
+
+Predicting GVHD_000613:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 260.95it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000613
+
+Predicting GVHD_000614:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 223.49it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000614
+
+Predicting GVHD_000615:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 223.27it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000615
+
+Predicting GVHD_000616:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 204.06it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000616
+
+Predicting GVHD_000617:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 197.56it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000617
+
+Predicting GVHD_000618:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 157.49it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000618
+
+Predicting GVHD_000619:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 231.55it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000619
+
+Predicting GVHD_000620:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 219.14it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000620
+
+Predicting GVHD_000621:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 190.93it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000621
+
+Predicting GVHD_000622:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 187.00it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000622
+
+Predicting GVHD_000623:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 228.60it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000623
+
+Predicting GVHD_000624:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 202.56it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000624
+
+Predicting GVHD_000625:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 194.51it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000625
+
+Predicting GVHD_000626:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 221.23it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000626
+
+Predicting GVHD_000627:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 212.45it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000627
+
+Predicting GVHD_000628:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 212.19it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000628
+
+Predicting GVHD_000629:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 119.42it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000629
+
+Predicting GVHD_000630:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 213.39it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000630
+
+Predicting GVHD_000631:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 187.31it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000631
+
+Predicting GVHD_000632:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 233.68it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000632
+
+Predicting GVHD_000633:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 214.70it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000633
+
+Predicting GVHD_000634:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 225.61it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000634
+
+Predicting GVHD_000635:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 220.56it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000635
+
+Predicting GVHD_000636:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 231.14it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000636
+
+Predicting GVHD_000637:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 231.08it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000637
+
+Predicting GVHD_000638:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 117.74it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000638
+
+Predicting GVHD_000639:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 233.35it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000639
+
+Predicting GVHD_000640:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 205.59it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000640
+
+Predicting GVHD_000641:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 228.19it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000641
+
+Predicting GVHD_000642:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 246.75it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000642
+
+Predicting GVHD_000643:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 215.43it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000643
+
+Predicting GVHD_000644:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 243.54it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000644
+
+Predicting GVHD_000645:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 226.65it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000645
+
+Predicting GVHD_000646:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 139.06it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000646
+
+Predicting GVHD_000647:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 190.67it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000647
+
+Predicting GVHD_000648:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 228.11it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000648
+
+Predicting GVHD_000649:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 210.00it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000649
+
+Predicting GVHD_000650:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 230.76it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000650
+
+Predicting GVHD_000651:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 113.26it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000651
+
+Predicting GVHD_000652:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 215.63it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000652
+
+Predicting GVHD_000653:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 233.46it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000653
+
+Predicting GVHD_000654:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 244.91it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000654
+
+Predicting GVHD_000655:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 254.60it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000655
+
+Predicting GVHD_000656:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 143.07it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000656
+
+Predicting GVHD_000657:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 240.35it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000657
+
+Predicting GVHD_000658:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 243.57it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000658
+
+Predicting GVHD_000659:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 206.70it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000659
+
+Predicting GVHD_000660:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 141.22it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000660
+
+Predicting GVHD_000661:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 212.48it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000661
+
+Predicting GVHD_000662:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 242.26it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000662
+
+Predicting GVHD_000663:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 164.70it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000663
+
+Predicting GVHD_000664:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 241.33it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000664
+
+Predicting GVHD_000665:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 243.66it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000665
+
+Predicting GVHD_000666:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 212.70it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000666
+
+Predicting GVHD_000667:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 212.81it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000667
+
+Predicting GVHD_000668:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 116.66it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000668
+
+Predicting GVHD_000669:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 213.55it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000669
+
+Predicting GVHD_000670:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 236.78it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000670
+
+Predicting GVHD_000671:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 238.11it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000671
+
+Predicting GVHD_000672:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 258.40it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000672
+
+Predicting GVHD_000673:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 156.22it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000673
+
+Predicting GVHD_000674:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 208.08it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000674
+
+Predicting GVHD_000675:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 211.34it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000675
+
+Predicting GVHD_000676:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 200.88it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000676
+
+Predicting GVHD_000677:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 221.86it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000677
+
+Predicting GVHD_000678:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 220.73it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000678
+
+Predicting GVHD_000679:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 235.08it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000679
+
+Predicting GVHD_000680:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 243.08it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000680
+
+Predicting GVHD_000681:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 244.25it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000681
+
+Predicting GVHD_000682:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 232.10it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000682
+
+Predicting GVHD_000683:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 226.07it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000683
+
+Predicting GVHD_000903:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 233.50it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000903
+
+Predicting GVHD_000904:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 235.97it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000904
+
+Predicting GVHD_000905:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 234.15it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000905
+
+Predicting GVHD_000906:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 236.67it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000906
+
+Predicting GVHD_000907:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 234.17it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000907
+
+Predicting GVHD_000908:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 228.14it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000908
+
+Predicting GVHD_000909:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 232.36it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000909
+
+Predicting GVHD_000910:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 140.65it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000910
+
+Predicting GVHD_000911:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 215.69it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000911
+
+Predicting GVHD_000912:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 209.82it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000912
+
+Predicting GVHD_000913:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 231.91it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000913
+
+Predicting GVHD_000914:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 234.11it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000914
+
+Predicting GVHD_000915:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 232.18it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000915
+
+Predicting GVHD_000916:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 226.94it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000916
+
+Predicting GVHD_000917:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 250.68it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000917
+
+Predicting GVHD_000918:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 230.15it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000918
+
+Predicting GVHD_000919:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 234.02it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000919
+
+Predicting GVHD_000920:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 237.60it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000920
+
+Predicting GVHD_000921:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 258.99it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000921
+
+Predicting GVHD_000922:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 179.75it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000922
+
+Predicting GVHD_000923:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 238.53it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000923
+
+Predicting GVHD_000924:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 241.19it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000924
+
+Predicting GVHD_000925:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 238.34it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000925
+
+Predicting GVHD_000926:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 174.90it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000926
+
+Predicting GVHD_000927:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 225.94it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000927
+
+Predicting GVHD_000928:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 198.45it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000928
+
+Predicting GVHD_000929:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 239.73it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000929
+
+Predicting GVHD_000930:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 194.84it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000930
+
+Predicting GVHD_000931:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 230.54it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000931
+
+Predicting GVHD_000932:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 192.98it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000932
+
+Predicting GVHD_000933:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 244.39it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000933
+
+Predicting GVHD_000934:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 231.01it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000934
+
+Predicting GVHD_000935:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 229.65it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000935
+
+Predicting GVHD_000936:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 101.15it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000936
+
+Predicting GVHD_000937:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 213.26it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000937
+
+Predicting GVHD_000938:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 203.25it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000938
+
+Predicting GVHD_000939:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 187.47it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000939
+
+Predicting GVHD_000940:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 242.31it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000940
+
+Predicting GVHD_000941:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 215.29it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000941
+
+Predicting GVHD_000942:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 206.85it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000942
+
+Predicting GVHD_000943:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 232.49it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000943
+
+Predicting GVHD_000944:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 258.81it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000944
+
+Predicting GVHD_000945:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 133.73it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000945
+
+Predicting GVHD_000946:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 182.48it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000946
+
+Predicting GVHD_000947:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 249.32it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000947
+
+Predicting GVHD_000948:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 231.83it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000948
+
+Predicting GVHD_000949:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 208.56it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000949
+
+Predicting GVHD_000950:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 214.96it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000950
+
+Predicting GVHD_000951:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 236.11it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000951
+
+Predicting GVHD_000952:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 228.77it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000952
+
+Predicting GVHD_000953:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 231.24it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000953
+
+Predicting GVHD_000954:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 239.40it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000954
+
+Predicting GVHD_000955:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 111.13it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000955
+
+Predicting GVHD_000956:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 247.96it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000956
+
+Predicting GVHD_000957:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 235.98it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000957
+
+Predicting GVHD_000958:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 187.85it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_000958
+
+Predicting GVHD_001077:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 236.18it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001077
+
+Predicting GVHD_001078:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 120.47it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001078
+
+Predicting GVHD_001079:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 222.20it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001079
+
+Predicting GVHD_001080:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 234.78it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001080
+
+Predicting GVHD_001081:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 199.79it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001081
+
+Predicting GVHD_001082:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 222.31it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001082
+
+Predicting GVHD_001083:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 220.82it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001083
+
+Predicting GVHD_001084:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 217.52it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001084
+
+Predicting GVHD_001085:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 211.73it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001085
+
+Predicting GVHD_001086:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 223.49it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001086
+
+Predicting GVHD_001087:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 212.12it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001087
+
+Predicting GVHD_001088:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 233.89it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001088
+
+Predicting GVHD_001089:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 232.81it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001089
+
+Predicting GVHD_001090:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 192.95it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001090
+
+Predicting GVHD_001091:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 245.53it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001091
+
+Predicting GVHD_001092:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 230.70it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001092
+
+Predicting GVHD_001093:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 251.53it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001093
+
+Predicting GVHD_001094:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 227.37it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001094
+
+Predicting GVHD_001095:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 234.53it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001095
+
+Predicting GVHD_001096:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 241.30it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001096
+
+Predicting GVHD_001097:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 138.83it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001097
+
+Predicting GVHD_001098:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 229.37it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001098
+
+Predicting GVHD_001099:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 245.87it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001099
+
+Predicting GVHD_001100:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 153.19it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001100
+
+Predicting GVHD_001101:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 226.82it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001101
+
+Predicting GVHD_001102:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 201.99it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001102
+
+Predicting GVHD_001103:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 209.20it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001103
+
+Predicting GVHD_001104:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 161.98it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001104
+
+Predicting GVHD_001105:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 243.78it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001105
+
+Predicting GVHD_001106:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 95.91it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001106
+
+Predicting GVHD_001107:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 218.89it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001107
+
+Predicting GVHD_001108:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 239.28it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001108
+
+Predicting GVHD_001109:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 245.47it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001109
+
+Predicting GVHD_001110:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 232.55it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001110
+
+Predicting GVHD_001111:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 197.48it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001111
+
+Predicting GVHD_001112:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 232.87it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001112
+
+Predicting GVHD_001113:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 205.69it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001113
+
+Predicting GVHD_001114:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 230.99it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001114
+
+Predicting GVHD_001115:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 249.53it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001115
+
+Predicting GVHD_001116:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 197.35it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001116
+
+Predicting GVHD_001117:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 231.32it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001117
+
+Predicting GVHD_001118:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 227.25it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001118
+
+Predicting GVHD_001119:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 258.08it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001119
+
+Predicting GVHD_001120:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 183.74it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001120
+
+Predicting GVHD_001121:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 214.24it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001121
+
+Predicting GVHD_001122:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 186.31it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001122
+
+Predicting GVHD_001123:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 216.85it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001123
+
+Predicting GVHD_001124:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 238.90it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001124
+
+Predicting GVHD_001125:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 221.09it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001125
+
+Predicting GVHD_001126:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 199.17it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001126
+
+Predicting GVHD_001127:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 213.34it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001127
+
+Predicting GVHD_001128:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 230.17it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001128
+
+Predicting GVHD_001129:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 197.01it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001129
+
+Predicting GVHD_001130:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 216.03it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001130
+
+Predicting GVHD_001131:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 234.34it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001131
+
+Predicting GVHD_001132:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 244.85it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001132
+
+Predicting GVHD_001133:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 228.09it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001133
+
+Predicting GVHD_001134:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 245.53it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001134
+
+Predicting GVHD_001135:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 122.20it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001135
+
+Predicting GVHD_001136:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 212.78it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001136
+
+Predicting GVHD_001137:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 206.47it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001137
+
+Predicting GVHD_001138:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 232.24it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001138
+
+Predicting GVHD_001139:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 236.14it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001139
+
+Predicting GVHD_001140:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 202.62it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001140
+
+Predicting GVHD_001141:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 253.74it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001141
+
+Predicting GVHD_001142:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 190.11it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001142
+
+Predicting GVHD_001143:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 241.96it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001143
+
+Predicting GVHD_001144:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 231.21it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001144
+
+Predicting GVHD_001145:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 220.28it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001145
+
+Predicting GVHD_001146:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 214.78it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001146
+
+Predicting GVHD_001147:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 237.52it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001147
+
+Predicting GVHD_001148:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 170.49it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001148
+
+Predicting GVHD_001149:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 247.96it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001149
+
+Predicting GVHD_001150:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 232.45it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001150
+
+Predicting GVHD_001151:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 234.78it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001151
+
+Predicting GVHD_001152:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 186.65it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001152
+
+Predicting GVHD_001153:
+perform_everything_on_device: True
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 240.14it/s]
+sending off prediction to background worker for resampling and export
+done with GVHD_001153
+GPU prediction completed. Waiting for remaining segmentation exports to finish...
+Collecting results:   0%|          | 0/342 [00:00<?, ?it/s]Collecting results: 100%|██████████| 342/342 [00:00<00:00, 187118.70it/s]
+Segmentation export complete.

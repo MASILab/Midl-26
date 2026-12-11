@@ -1,0 +1,14 @@
+python -u make_hands_patches.py \
+  --images /workspace/dataset/Hands \
+  --metadata /workspace/dataset/Hands/HandInfo.csv \
+  --out /workspace/dataset/hands_patches_parallel \
+  --sam-checkpoint /workspace/models/sam_vit_b_01ec64.pth \
+  --sam-model vit_b \
+  --device cpu \
+  --patch-size 256 \
+  --max-per-photo 4 \
+  --min-distance 64 \
+  --erosion-px 20 \
+  --workers 16 \
+  --threads-per-worker 1 \
+  --save-masks

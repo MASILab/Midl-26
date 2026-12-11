@@ -1,0 +1,108 @@
+[upsample] resize, kept from last.pt
+[unlabeled train] kept 3326 patches; dropped 0 for leakage
+[unlabeled val] kept 428 patches; dropped 0 for leakage
+[unlabeled test] kept 470 patches; dropped 0 for leakage
+[resume] last.pt @ epoch 1 (optimizer + best trackers restored); continuing to 200
+XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torchvision/models/_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torchvision/models/_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+[W1203 23:38:18.986260083 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2183135232 bytes (free: 1542651904, total: 101973491712).
+[W1203 23:38:32.131841800 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 1890779136, total: 101973491712).
+[W1203 23:38:46.427053889 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2045968384, total: 101973491712).
+[W1203 23:38:54.847348077 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2029191168, total: 101973491712).
+[W1203 23:38:55.169619656 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2228420608, total: 101973491712).
+[W1203 23:38:55.194106057 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2228420608, total: 101973491712).
+[W1203 23:38:55.194357937 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2228420608, total: 101973491712).
+[W1203 23:38:55.195657750 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2228420608, total: 101973491712).
+[W1203 23:38:55.195891723 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2228420608, total: 101973491712).
+[W1203 23:38:55.196433882 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2228420608, total: 101973491712).
+[W1203 23:38:55.196570969 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2228420608, total: 101973491712).
+[W1203 23:38:55.196942099 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2228420608, total: 101973491712).
+[W1203 23:38:55.197084514 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2228420608, total: 101973491712).
+[W1203 23:38:55.197436816 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2228420608, total: 101973491712).
+[W1203 23:38:55.197563407 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2228420608, total: 101973491712).
+[W1203 23:38:55.197871342 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2228420608, total: 101973491712).
+[W1203 23:38:55.197997853 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2228420608, total: 101973491712).
+[W1203 23:38:55.198302293 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2228420608, total: 101973491712).
+[W1203 23:38:55.198427131 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2228420608, total: 101973491712).
+[W1203 23:38:55.198694375 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2228420608, total: 101973491712).
+[W1203 23:38:55.198830550 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2228420608, total: 101973491712).
+[W1203 23:38:55.301388837 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2226323456, total: 101973491712).
+[W1203 23:38:55.361659927 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2230517760, total: 101973491712).
+[W1203 23:38:55.362628169 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2230517760, total: 101973491712).
+[W1203 23:38:55.362829152 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2230517760, total: 101973491712).
+[W1203 23:38:55.363779277 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2230517760, total: 101973491712).
+[W1203 23:38:55.363976124 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 2230517760, total: 101973491712).
+epoch 002 train=5.5592 val=2.9297 psnr=20.40 u_psnr=18.040296399343994 u_change=0.08405829806412969 loc=0.9701765281397967 dice=0.9014041480116957 usage=0.0844 lap=0.870 AUROC=0.4949822448664505 cls=0.5638235569000244 rec_lpips=0.3375508964061737 inj_lpips=0.5384817336286817 inj_dice=0.49390973363603863 inj_rate=None pig_con=0.9134958934783936
+epoch 003 train=5.4325 val=2.8297 psnr=22.12 u_psnr=19.907351675736205 u_change=0.07204481586813927 loc=1.0089484415129633 dice=0.8638234326219935 usage=0.0803 lap=0.876 AUROC=0.4942221588817235 cls=0.541642940044403 rec_lpips=0.2912202847003937 inj_lpips=0.5117702484130859 inj_dice=0.5041366645268032 inj_rate=None pig_con=0.9053178024291992
+epoch 004 train=5.3391 val=2.7516 psnr=23.68 u_psnr=21.219461692117957 u_change=0.06945607757994107 loc=0.9971406090970645 dice=0.7315992595642571 usage=0.0772 lap=0.873 AUROC=0.5000890725763352 cls=0.5224830806255341 rec_lpips=0.2720263087749481 inj_lpips=0.49308180809020996 inj_dice=0.5081743342535836 inj_rate=None pig_con=0.9001192569732666
+epoch 005 train=5.2647 val=2.6983 psnr=24.96 u_psnr=22.116496750621092 u_change=0.07069946027227811 loc=0.9722278475556061 dice=0.6375297148396649 usage=0.0770 lap=0.860 AUROC=0.5126067386373084 cls=0.5079986071586609 rec_lpips=0.24359702289104462 inj_lpips=0.4939865129334586 inj_dice=0.5113770578588758 inj_rate=None pig_con=0.9013976287841797
+epoch 006 train=5.2124 val=2.6553 psnr=25.82 u_psnr=22.915747968927256 u_change=0.07063403512750353 loc=0.9663844829556864 dice=0.5647506319631742 usage=0.0760 lap=0.850 AUROC=0.5251244046982815 cls=0.49686721682548524 rec_lpips=0.2174307668209076 inj_lpips=0.4912285932472774 inj_dice=0.5139670244285038 inj_rate=None pig_con=0.9005730724334717
+[W1203 23:43:06.969057601 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2183135232 bytes (free: 18022400, total: 101973491712).
+[W1203 23:43:07.119841188 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2183135232 bytes (free: 573767680, total: 101973491712).
+Traceback (most recent call last):
+  File "XXXX-27/XXXX-1/XXXX-18/try10/train.py", line 516, in <module>
+    main()
+  File "XXXX-27/XXXX-1/XXXX-18/try10/train.py", line 370, in main
+    ou = model(xu, masks=None, tex_pair=a.w_tcons > 0)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-18/try10/model.py", line 428, in forward
+    recon, base, gate_logit, delta, resid, h = self.decode(
+                                               ^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-18/try10/model.py", line 386, in decode
+    gate_logit, delta = self._disease_head(h, z)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-18/try10/model.py", line 374, in _disease_head
+    out = self.res_head(hz)
+          ^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torch/nn/modules/container.py", line 259, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torch/nn/modules/conv.py", line 565, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torch/nn/modules/conv.py", line 549, in _conv_forward
+    F.pad(
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torch/nn/functional.py", line 5849, in pad
+    return torch._C._nn.pad(input, pad, mode, value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.03 GiB. GPU 0 has a total capacity of 94.97 GiB of which 547.19 MiB is free. Process 15547 has 29.07 GiB memory in use. Including non-PyTorch memory, this process has 65.34 GiB memory in use. Of the allocated memory 45.50 GiB is allocated by PyTorch, and 19.15 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+[upsample] resize, kept from last.pt
+[unlabeled train] kept 3326 patches; dropped 0 for leakage
+[unlabeled val] kept 428 patches; dropped 0 for leakage
+[unlabeled test] kept 470 patches; dropped 0 for leakage
+[resume] last.pt @ epoch 6 (optimizer + best trackers restored); continuing to 200
+XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torchvision/models/_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torchvision/models/_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+[W1204 00:34:19.574494036 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 1637023744, total: 101973491712).
+[upsample] resize, kept from last.pt
+[unlabeled train] kept 3326 patches; dropped 0 for leakage
+[unlabeled val] kept 428 patches; dropped 0 for leakage
+[unlabeled test] kept 470 patches; dropped 0 for leakage
+[resume] last.pt @ epoch 6 (optimizer + best trackers restored); continuing to 200
+XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torchvision/models/_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torchvision/models/_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+[W1204 00:34:38.375614813 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 1637023744, total: 101973491712).

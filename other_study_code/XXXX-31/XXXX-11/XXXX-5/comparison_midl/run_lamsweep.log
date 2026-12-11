@@ -1,0 +1,280 @@
+sweep GPU 2
+===== band b68 dE[6,10] 2026-11-27 09:19:17 =====
+[checkpoint] matched 78/78 tensors from /XXXX-31/XXXX-11/XXXX-5/oct_NIH/try4_unsupervised/minimal_lpips/best_dice.pt
+generated 8/848
+generated 16/848
+generated 24/848
+generated 32/848
+generated 40/848
+generated 48/848
+generated 56/848
+generated 64/848
+generated 72/848
+generated 80/848
+generated 88/848
+generated 96/848
+generated 104/848
+generated 112/848
+generated 120/848
+generated 128/848
+generated 136/848
+generated 144/848
+generated 152/848
+generated 160/848
+generated 168/848
+generated 176/848
+generated 184/848
+generated 192/848
+generated 200/848
+generated 208/848
+generated 216/848
+generated 224/848
+generated 232/848
+generated 240/848
+generated 248/848
+generated 256/848
+generated 264/848
+generated 272/848
+generated 280/848
+generated 288/848
+generated 296/848
+generated 304/848
+generated 312/848
+generated 320/848
+generated 328/848
+generated 336/848
+generated 344/848
+generated 352/848
+generated 360/848
+generated 368/848
+generated 376/848
+generated 384/848
+generated 392/848
+generated 400/848
+generated 408/848
+generated 416/848
+generated 424/848
+generated 432/848
+generated 440/848
+generated 448/848
+generated 456/848
+generated 464/848
+generated 472/848
+generated 480/848
+generated 488/848
+generated 496/848
+generated 504/848
+generated 512/848
+generated 520/848
+generated 528/848
+generated 536/848
+generated 544/848
+generated 552/848
+generated 560/848
+generated 568/848
+generated 576/848
+generated 584/848
+generated 592/848
+generated 600/848
+generated 608/848
+generated 616/848
+generated 624/848
+generated 632/848
+generated 640/848
+generated 648/848
+generated 656/848
+generated 664/848
+generated 672/848
+generated 680/848
+generated 688/848
+generated 696/848
+generated 704/848
+generated 712/848
+generated 720/848
+generated 728/848
+generated 736/848
+generated 744/848
+generated 752/848
+generated 760/848
+generated 768/848
+generated 776/848
+generated 784/848
+generated 792/848
+generated 800/848
+generated 808/848
+generated 816/848
+generated 824/848
+generated 832/848
+generated 840/848
+generated 848/848
+done: 848 -> /XXXX-31/XXXX-11/XXXX-5/comparison_midl/try4lpips_lamb68_augmented_20pct; achieved dE mean 7.89
+b68: original 6079 + augmented 848
+train: 5088 patches, 39 patients, labels={0: 4187, 1: 901}
+val: 790 patches, 8 patients, labels={0: 663, 1: 127}
+test: 1049 patches, 9 patients, labels={1: 342, 0: 707}
+Epoch 001 train_BCE=0.4491 val_BCE=1.1772 val_AUROC=0.6076056103846748 val_AUPRC=0.2842718035763827
+Epoch 002 train_BCE=0.1715 val_BCE=1.2315 val_AUROC=0.7178418308571156 val_AUPRC=0.4033066644139687
+Epoch 003 train_BCE=0.1021 val_BCE=1.0789 val_AUROC=0.7340174107195876 val_AUPRC=0.4200412349029521
+Epoch 004 train_BCE=0.0705 val_BCE=1.6189 val_AUROC=0.6583294735216922 val_AUPRC=0.3165219628975787
+Epoch 005 train_BCE=0.0667 val_BCE=1.5872 val_AUROC=0.6514649469721262 val_AUPRC=0.3621029019545987
+Epoch 006 train_BCE=0.0423 val_BCE=1.9069 val_AUROC=0.6422370280637998 val_AUPRC=0.25382891837461274
+Epoch 007 train_BCE=0.0490 val_BCE=1.6106 val_AUROC=0.7218441586204439 val_AUPRC=0.3720933652018362
+Epoch 008 train_BCE=0.0475 val_BCE=2.0191 val_AUROC=0.6511205330102968 val_AUPRC=0.3285310018321709
+Epoch 009 train_BCE=0.0432 val_BCE=1.5759 val_AUROC=0.7469032434294129 val_AUPRC=0.4174796219681276
+Epoch 010 train_BCE=0.0353 val_BCE=1.4257 val_AUROC=0.7368202277882686 val_AUPRC=0.43895692494325633
+Epoch 011 train_BCE=0.0294 val_BCE=1.6963 val_AUROC=0.6815833541169345 val_AUPRC=0.36364742013007845
+Epoch 012 train_BCE=0.0081 val_BCE=2.0371 val_AUROC=0.6702295697200746 val_AUPRC=0.3621604707828785
+Epoch 013 train_BCE=0.0162 val_BCE=2.1554 val_AUROC=0.6617973658270091 val_AUPRC=0.31487854326330644
+Epoch 014 train_BCE=0.0199 val_BCE=2.0812 val_AUROC=0.7056923314449947 val_AUPRC=0.43884396673447307
+Epoch 015 train_BCE=0.0680 val_BCE=1.7993 val_AUROC=0.6727473545444829 val_AUPRC=0.31320047634323644
+Epoch 016 train_BCE=0.0413 val_BCE=1.6582 val_AUROC=0.7208109167349557 val_AUPRC=0.4005377235991123
+Epoch 017 train_BCE=0.0113 val_BCE=1.7975 val_AUROC=0.7423308511775395 val_AUPRC=0.48327190344195653
+Epoch 018 train_BCE=0.0107 val_BCE=1.6632 val_AUROC=0.8052398427572118 val_AUPRC=0.5348095066305412
+Epoch 019 train_BCE=0.0058 val_BCE=1.7008 val_AUROC=0.7575088181850572 val_AUPRC=0.40362702557925034
+Epoch 020 train_BCE=0.0146 val_BCE=1.8704 val_AUROC=0.7571168988491824 val_AUPRC=0.39026452142847334
+val {'n': 790, 'threshold': 0.5, 'TP': 33, 'TN': 646, 'FP': 17, 'FN': 94, 'TPR_recall_sensitivity': 0.25984251968503935, 'FPR': 0.02564102564102564, 'TNR_specificity': 0.9743589743589743, 'FNR': 0.7401574803149606, 'precision': 0.66, 'accuracy': 0.859493670886076, 'balanced_accuracy': 0.6171007470220069, 'auroc': 0.8052398427572118, 'auprc': 0.5348095066305412}
+val_patient_max {'n': 8, 'threshold': 0.5, 'TP': 2, 'TN': 4, 'FP': 2, 'FN': 0, 'TPR_recall_sensitivity': 1.0, 'FPR': 0.3333333333333333, 'TNR_specificity': 0.6666666666666666, 'FNR': 0.0, 'precision': 0.5, 'accuracy': 0.75, 'balanced_accuracy': 0.8333333333333333, 'auroc': 1.0, 'auprc': 1.0}
+test {'n': 1049, 'threshold': 0.5, 'TP': 168, 'TN': 665, 'FP': 42, 'FN': 174, 'TPR_recall_sensitivity': 0.49122807017543857, 'FPR': 0.0594059405940594, 'TNR_specificity': 0.9405940594059405, 'FNR': 0.5087719298245614, 'precision': 0.8, 'accuracy': 0.7940896091515729, 'balanced_accuracy': 0.7159110647906896, 'auroc': 0.8086077404732954, 'auprc': 0.7224377783919279}
+test_patient_max {'n': 9, 'threshold': 0.5, 'TP': 5, 'TN': 2, 'FP': 2, 'FN': 0, 'TPR_recall_sensitivity': 1.0, 'FPR': 0.5, 'TNR_specificity': 0.5, 'FNR': 0.0, 'precision': 0.7142857142857143, 'accuracy': 0.7777777777777778, 'balanced_accuracy': 0.75, 'auroc': 1.0, 'auprc': 1.0}
+Saved results to /XXXX-31/XXXX-11/XXXX-5/comparison_midl/disease_resnet_aug20_try4lpips_b68_256
+b68 VAL auroc 0.8052 auprc 0.5348 | TEST auroc 0.8086 auprc 0.7224
+===== band b1418 dE[14,18] 2026-11-27 09:21:29 =====
+[checkpoint] matched 78/78 tensors from /XXXX-31/XXXX-11/XXXX-5/oct_NIH/try4_unsupervised/minimal_lpips/best_dice.pt
+generated 8/848
+generated 16/848
+generated 24/848
+generated 32/848
+generated 40/848
+generated 48/848
+generated 56/848
+generated 64/848
+generated 72/848
+generated 80/848
+generated 88/848
+generated 96/848
+generated 104/848
+generated 112/848
+generated 120/848
+generated 128/848
+generated 136/848
+generated 144/848
+generated 152/848
+generated 160/848
+generated 168/848
+generated 176/848
+generated 184/848
+generated 192/848
+generated 200/848
+generated 208/848
+generated 216/848
+generated 224/848
+generated 232/848
+generated 240/848
+generated 248/848
+generated 256/848
+generated 264/848
+generated 272/848
+generated 280/848
+generated 288/848
+generated 296/848
+generated 304/848
+generated 312/848
+generated 320/848
+generated 328/848
+generated 336/848
+generated 344/848
+generated 352/848
+generated 360/848
+generated 368/848
+generated 376/848
+generated 384/848
+generated 392/848
+generated 400/848
+generated 408/848
+generated 416/848
+generated 424/848
+generated 432/848
+generated 440/848
+generated 448/848
+generated 456/848
+generated 464/848
+generated 472/848
+generated 480/848
+generated 488/848
+generated 496/848
+generated 504/848
+generated 512/848
+generated 520/848
+generated 528/848
+generated 536/848
+generated 544/848
+generated 552/848
+generated 560/848
+generated 568/848
+generated 576/848
+generated 584/848
+generated 592/848
+generated 600/848
+generated 608/848
+generated 616/848
+generated 624/848
+generated 632/848
+generated 640/848
+generated 648/848
+generated 656/848
+generated 664/848
+generated 672/848
+generated 680/848
+generated 688/848
+generated 696/848
+generated 704/848
+generated 712/848
+generated 720/848
+generated 728/848
+generated 736/848
+generated 744/848
+generated 752/848
+generated 760/848
+generated 768/848
+generated 776/848
+generated 784/848
+generated 792/848
+generated 800/848
+generated 808/848
+generated 816/848
+generated 824/848
+generated 832/848
+generated 840/848
+generated 848/848
+done: 848 -> /XXXX-31/XXXX-11/XXXX-5/comparison_midl/try4lpips_lamb1418_augmented_20pct; achieved dE mean 12.22
+b1418: original 6079 + augmented 848
+train: 5088 patches, 39 patients, labels={0: 4187, 1: 901}
+val: 790 patches, 8 patients, labels={0: 663, 1: 127}
+test: 1049 patches, 9 patients, labels={1: 342, 0: 707}
+Epoch 001 train_BCE=0.4675 val_BCE=1.2391 val_AUROC=0.6109903682854123 val_AUPRC=0.3236026879098261
+Epoch 002 train_BCE=0.1798 val_BCE=1.1332 val_AUROC=0.7018681488343368 val_AUPRC=0.28683020214723715
+Epoch 003 train_BCE=0.1333 val_BCE=1.1319 val_AUROC=0.7262740347501812 val_AUPRC=0.37646604279937546
+Epoch 004 train_BCE=0.0640 val_BCE=1.7718 val_AUROC=0.6155271315067518 val_AUPRC=0.2700898289871754
+Epoch 005 train_BCE=0.0552 val_BCE=1.3263 val_AUROC=0.7179962233227632 val_AUPRC=0.45170780711309044
+Epoch 006 train_BCE=0.0624 val_BCE=1.3834 val_AUROC=0.7161078847044571 val_AUPRC=0.3701775240525071
+Epoch 007 train_BCE=0.0579 val_BCE=1.2310 val_AUROC=0.7566537214522393 val_AUPRC=0.3952392618238428
+Epoch 008 train_BCE=0.0423 val_BCE=1.6576 val_AUROC=0.7277229486585669 val_AUPRC=0.3913558115456981
+Epoch 009 train_BCE=0.0358 val_BCE=1.5956 val_AUROC=0.6752413866818684 val_AUPRC=0.3289087490821646
+Epoch 010 train_BCE=0.0277 val_BCE=1.6628 val_AUROC=0.7312383463379295 val_AUPRC=0.39516643974704724
+Epoch 011 train_BCE=0.0234 val_BCE=1.3987 val_AUROC=0.7743375969406538 val_AUPRC=0.49213772063347094
+Epoch 012 train_BCE=0.0250 val_BCE=1.8410 val_AUROC=0.7526513936889111 val_AUPRC=0.440742288509201
+Epoch 013 train_BCE=0.0596 val_BCE=1.7052 val_AUROC=0.6464412536668211 val_AUPRC=0.26687979067144313
+Epoch 014 train_BCE=0.0141 val_BCE=1.6180 val_AUROC=0.7447892542843909 val_AUPRC=0.3628077530992209
+Epoch 015 train_BCE=0.0154 val_BCE=1.6056 val_AUROC=0.6963931544756 val_AUPRC=0.3353459727656187
+Epoch 016 train_BCE=0.0143 val_BCE=2.3378 val_AUROC=0.6679136827353594 val_AUPRC=0.31158653478651027
+Epoch 017 train_BCE=0.0099 val_BCE=1.9410 val_AUROC=0.7071412453533807 val_AUPRC=0.4052118309052857
+Epoch 018 train_BCE=0.0051 val_BCE=2.0542 val_AUROC=0.7045878314984383 val_AUPRC=0.43654044845280665
+Epoch 019 train_BCE=0.0176 val_BCE=2.0880 val_AUROC=0.7303476205745776 val_AUPRC=0.421278763139676
+Epoch 020 train_BCE=0.1233 val_BCE=1.7223 val_AUROC=0.6798137789337418 val_AUPRC=0.28001983719764667
+val {'n': 790, 'threshold': 0.5, 'TP': 28, 'TN': 651, 'FP': 12, 'FN': 99, 'TPR_recall_sensitivity': 0.2204724409448819, 'FPR': 0.01809954751131222, 'TNR_specificity': 0.9819004524886877, 'FNR': 0.7795275590551181, 'precision': 0.7, 'accuracy': 0.859493670886076, 'balanced_accuracy': 0.6011864467167848, 'auroc': 0.7743375969406538, 'auprc': 0.49213772063347105}
+val_patient_max {'n': 8, 'threshold': 0.5, 'TP': 2, 'TN': 3, 'FP': 3, 'FN': 0, 'TPR_recall_sensitivity': 1.0, 'FPR': 0.5, 'TNR_specificity': 0.5, 'FNR': 0.0, 'precision': 0.4, 'accuracy': 0.625, 'balanced_accuracy': 0.75, 'auroc': 1.0, 'auprc': 1.0}
+test {'n': 1049, 'threshold': 0.5, 'TP': 159, 'TN': 670, 'FP': 37, 'FN': 183, 'TPR_recall_sensitivity': 0.4649122807017544, 'FPR': 0.05233380480905234, 'TNR_specificity': 0.9476661951909476, 'FNR': 0.5350877192982456, 'precision': 0.8112244897959183, 'accuracy': 0.7902764537654909, 'balanced_accuracy': 0.706289237946351, 'auroc': 0.8463195943654516, 'auprc': 0.7623381023608102}
+test_patient_max {'n': 9, 'threshold': 0.5, 'TP': 5, 'TN': 3, 'FP': 1, 'FN': 0, 'TPR_recall_sensitivity': 1.0, 'FPR': 0.25, 'TNR_specificity': 0.75, 'FNR': 0.0, 'precision': 0.8333333333333334, 'accuracy': 0.8888888888888888, 'balanced_accuracy': 0.875, 'auroc': 1.0, 'auprc': 1.0}
+Saved results to /XXXX-31/XXXX-11/XXXX-5/comparison_midl/disease_resnet_aug20_try4lpips_b1418_256
+b1418 VAL auroc 0.7743 auprc 0.4921 | TEST auroc 0.8463 auprc 0.7623
+SWEEP_DONE

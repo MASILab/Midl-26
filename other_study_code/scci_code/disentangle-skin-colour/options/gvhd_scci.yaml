@@ -1,0 +1,41 @@
+hardware:
+  n_GPUs: 1
+data:
+  patch_size: 256
+  train:
+    enabled: true
+    type: 'Single_Dataset'
+    n_threads: 4
+    batch_size: 8
+    crop_size: 256
+    list_type: 'unpaired_csv'
+    use_lmdb: false
+    db_basedir: ''
+    root: '/XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease'
+    csv: '/XXXX-31/XXXX-11/XXXX-5/scci/gvhd_train.csv'
+    csv_A_column: 'name'
+    csv_B_column: null
+    use_ghelri: true
+    ghelri_scale: 2
+    input_noise_level: 0.04
+    csv_path_is_relative: false
+    suppress_crop: false
+    grayscale_method: 'random'
+train:
+  epochs: 50
+network:
+  netE:
+    type: 'DummyMoCo'
+  netG:
+    in_dim: 3
+loss:
+  lambda_bpp_g: 0.003
+  lambda_diver: 0.05
+  lambda_color: 0.1
+log:
+  save: 'gvhd_scci'
+  overwrite: false
+  save_every: 5
+  save_every_step: 5000
+  visualize_every: 500
+  print_every: 20

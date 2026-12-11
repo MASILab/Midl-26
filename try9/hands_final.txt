@@ -1,0 +1,15 @@
+CUDA_VISIBLE_DEVICES=1 python train.py \
+    --data_root  /XXXX-31/XXXX-11/XXXX-1/workspace/dataset/hands_fake_disease\
+    --out /XXXX-31/XXXX-11/XXXX-1/workspace-2/experiments/hands_pigrec_try9_soft_dice_rmmd \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 2 --disease_hw 32 \
+    --decolour rmmd --lesion_dropout_p 0.0 \
+    --w_tcons 0.0 \
+    --w_rec 1 --rec_lesion_boost 0.0 \
+    --w_pig 0.2 \
+    --w_dcon 0.2 --dcon_target pooled \
+    --w_con 0 --w_tone 0.0 \
+    --w_gate 1.2 --gate_dice_mix 0 \
+    --inject_ratio 0.5 \
+    --unsup_ramp 10 --w_unsup 1 --unlab_ratio 2 --unlab_min_skin 1 \
+    --lr 8e-6 --batch_sets 32 --epochs 250 --resume > XXXX-27/XXXX-1/XXXX-18/try9/hands/hands_rmmd_minimal_soft_dice.txt 2>&1
+

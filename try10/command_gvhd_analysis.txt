@@ -1,0 +1,70 @@
+# Inference + factor analysis for the three try10 GVHD runs (try10/experiments.txt):
+#   soft_dice_rmmd                 lesion transplantation on      (run 1)
+#   soft_dice_rmmd_no_injection    same, transplant loss off      (run 2)
+#   soft_dice_rmmd_dis_grad        + dense dcon, --no_detach_mu   (run 2.5)
+# Reference: try9 soft_dice_rmmd (latent re-injection), inferred here in step 0 (its
+# compare_ablation inference folder was never written).
+# Same steps and settings as inference/analysis/factor_analysis_composite/command_gvhd_ablation.txt.
+set -euo pipefail          # stop at the first failing step
+source XXXX-27/XXXX-1/XXXX-30/bin/activate
+
+BASE=XXXX-27/XXXX-1/XXXX-18
+INF=$BASE/inference
+DATA=/XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease
+RUNDIR=/XXXX-31/XXXX-11/XXXX-1/workspace-2/try10
+OUT=XXXX-27/XXXX-1/visuals/try10_gvhd
+REF_CKPT=/XXXX-31/XXXX-11/XXXX-1/workspace-2/gvhd_experiments_ablation/try9_soft_dice_rmmd/best_auroc.pt
+REF=$OUT/try9_soft_dice_rmmd/inference                                     # try9 soft_dice_rmmd
+RUNS="soft_dice_rmmd soft_dice_rmmd_no_injection soft_dice_rmmd_dis_grad"
+export CUDA_VISIBLE_DEVICES=1
+mkdir -p $OUT/evaluation
+
+# --- 0. inference for the try9 reference (same settings; --resume skips done patches) --
+cd $INF
+ls "$REF_CKPT"            # stops here if the try9 checkpoint is not at this path
+python -u vae_inference.py --ckpt $REF_CKPT \
+  --model_script $BASE/try9/model.py --data-root $DATA --out $REF \
+  --splits test --batch-size 1000 --workers 8 --device auto --seed 42 --resume
+
+# --- 1. inference on the test split (best_auroc.pt, as for the other GVHD runs) ----
+# Check the "[name] epoch N" line each prints: a small N means an early checkpoint.
+for RUN in $RUNS; do
+  python -u vae_inference.py --ckpt $RUNDIR/$RUN/best_auroc.pt \
+    --model_script $BASE/try10/model.py --data-root $DATA --out $OUT/$RUN/inference \
+    --splits test --batch-size 1000 --workers 8 --device auto --seed 42 --resume
+done
+
+# --- 2. latent plots and swap grids per run (test only) ----------------------------
+for RUN in $RUNS; do
+  python $INF/swaps/inference_plot_latents.py \
+    --inference_dir $OUT/$RUN/inference --splits test
+  python $INF/swaps/inference_swap.py \
+    --inference_dir $OUT/$RUN/inference --split test --n 20
+done
+
+# --- 3. unpaired evaluation (reference + three try10 runs side by side) -------------
+cd $INF/analysis/factor_analysis_composite
+python -u eval_unpaired.py \
+  --run try9_soft_dice_rmmd=$REF \
+  --run try10_soft_dice_rmmd=$OUT/soft_dice_rmmd/inference \
+  --run try10_no_injection=$OUT/soft_dice_rmmd_no_injection/inference \
+  --run try10_dis_grad=$OUT/soft_dice_rmmd_dis_grad/inference \
+  --out $OUT/evaluation \
+  2>&1 | tee $OUT/eval.log
+
+# --- 4. factor swaps (same pairs for every run, sampled from the first --run) ------
+python -u factor_swaps.py \
+  --run try9_soft_dice_rmmd=$REF \
+  --run try10_soft_dice_rmmd=$OUT/soft_dice_rmmd/inference \
+  --run try10_no_injection=$OUT/soft_dice_rmmd_no_injection/inference \
+  --run try10_dis_grad=$OUT/soft_dice_rmmd_dis_grad/inference \
+  --out $OUT/factor_swaps \
+  --splits test --pairs 5000 --min_ita_gap 10 --fig_rows 3 --gallery_n 10 \
+  2>&1 | tee $OUT/factor_swaps.log
+
+# --- 5. LaTeX table per run ----------------------------------------------------------
+for RUN in try9_soft_dice_rmmd try10_soft_dice_rmmd try10_no_injection try10_dis_grad; do
+  python make_swap_table.py --csv $OUT/factor_swaps/summary.csv --run $RUN
+done
+
+cat $OUT/evaluation/summary.txt $OUT/factor_swaps/summary.txt

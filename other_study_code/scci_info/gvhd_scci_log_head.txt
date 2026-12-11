@@ -1,0 +1,60 @@
+{
+  "debug": false,
+  "seed": 1,
+  "hardware": {
+    "n_GPUs": 1
+  },
+  "data": {
+    "patch_size": 192,
+    "train": {
+      "enabled": true,
+      "type": "Single_Dataset",
+      "n_threads": 4,
+      "batch_size": 16,
+      "crop_size": 256,
+      "list_type": "unpaired_csv",
+      "use_lmdb": false,
+      "db_basedir": "",
+      "root": "/XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease",
+      "csv": "/XXXX-31/XXXX-11/XXXX-5/scci/gvhd_train.csv",
+      "csv_A_column": "name",
+      "csv_B_column": null,
+      "use_ghelri": true,
+      "ghelri_scale": 2,
+      "input_noise_level": 0.04,
+      "csv_path_is_relative": false,
+      "suppress_crop": false,
+      "grayscale_method": "random",
+      "patch_size": 192
+    },
+    "test": {
+      "enabled": true,
+      "type": "Single_Dataset",
+      "n_threads": 8,
+      "batch_size": 16,
+      "crop_size": 256,
+      "list_type": "paired_csv",
+      "use_lmdb": false,
+      "db_basedir": "",
+      "root": "/tmp/wm_simulated",
+      "csv": "/tmp/wm_simulated/train.csv",
+      "csv_A_column": "name",
+      "csv_B_column": "ref_name",
+      "csv_path_is_relative": true,
+      "suppress_crop": false
+    }
+  },
+  "network": {
+    "precision": "single",
+    "add_random_state": true,
+    "positional_embedding": true,
+    "netG": {
+      "type": "sft-1-wrapper",
+      "kernel_size": 3,
+      "scale": 1,
+      "hf": false,
+      "n_feats_map": 16,
+      "channels_map": 4,
+      "proj_dim_noise": 8,
+      "in_dim": 3
+    },

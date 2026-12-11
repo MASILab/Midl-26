@@ -1,0 +1,1724 @@
+{
+ "n_test": 342,
+ "test_patch_dice_mean": 0.8875457902119548,
+ "test_patient_dice_micro_mean": 0.8882287626828071,
+ "per_patient_micro": {
+  "NIH-000007": 0.9114724016526741,
+  "NIH-000018": 0.773767577095217,
+  "NIH-000028": 0.9417251017539257,
+  "NIH-000060": 0.9539336879802306,
+  "NIH-000126": 0.8602450449319885
+ },
+ "per_patch": [
+  {
+   "case_id": "GVHD_000000",
+   "patient_id": "NIH-000007",
+   "dice": 0.9999923705472606
+  },
+  {
+   "case_id": "GVHD_000001",
+   "patient_id": "NIH-000007",
+   "dice": 0.7142322318772044
+  },
+  {
+   "case_id": "GVHD_000002",
+   "patient_id": "NIH-000007",
+   "dice": 0.9106560106560107
+  },
+  {
+   "case_id": "GVHD_000003",
+   "patient_id": "NIH-000007",
+   "dice": 0.8318470820045095
+  },
+  {
+   "case_id": "GVHD_000004",
+   "patient_id": "NIH-000007",
+   "dice": 1.0
+  },
+  {
+   "case_id": "GVHD_000005",
+   "patient_id": "NIH-000007",
+   "dice": 0.9723289349145371
+  },
+  {
+   "case_id": "GVHD_000006",
+   "patient_id": "NIH-000007",
+   "dice": 1.0
+  },
+  {
+   "case_id": "GVHD_000007",
+   "patient_id": "NIH-000007",
+   "dice": 0.9999923705472606
+  },
+  {
+   "case_id": "GVHD_000008",
+   "patient_id": "NIH-000007",
+   "dice": 0.8512189677835371
+  },
+  {
+   "case_id": "GVHD_000009",
+   "patient_id": "NIH-000007",
+   "dice": 0.9078669978500908
+  },
+  {
+   "case_id": "GVHD_000010",
+   "patient_id": "NIH-000007",
+   "dice": 0.9999923705472606
+  },
+  {
+   "case_id": "GVHD_000011",
+   "patient_id": "NIH-000007",
+   "dice": 0.9912219912219912
+  },
+  {
+   "case_id": "GVHD_000012",
+   "patient_id": "NIH-000007",
+   "dice": 0.9875873788282548
+  },
+  {
+   "case_id": "GVHD_000013",
+   "patient_id": "NIH-000007",
+   "dice": 0.9348848926124866
+  },
+  {
+   "case_id": "GVHD_000014",
+   "patient_id": "NIH-000007",
+   "dice": 0.8134743120509692
+  },
+  {
+   "case_id": "GVHD_000015",
+   "patient_id": "NIH-000007",
+   "dice": 0.7916397467373045
+  },
+  {
+   "case_id": "GVHD_000016",
+   "patient_id": "NIH-000007",
+   "dice": 0.8204145180305443
+  },
+  {
+   "case_id": "GVHD_000017",
+   "patient_id": "NIH-000007",
+   "dice": 0.6999861031148875
+  },
+  {
+   "case_id": "GVHD_000018",
+   "patient_id": "NIH-000007",
+   "dice": 0.9823650565421832
+  },
+  {
+   "case_id": "GVHD_000019",
+   "patient_id": "NIH-000007",
+   "dice": 0.9822692925566728
+  },
+  {
+   "case_id": "GVHD_000020",
+   "patient_id": "NIH-000007",
+   "dice": 0.9289916653047884
+  },
+  {
+   "case_id": "GVHD_000021",
+   "patient_id": "NIH-000007",
+   "dice": 0.7317019642269286
+  },
+  {
+   "case_id": "GVHD_000022",
+   "patient_id": "NIH-000007",
+   "dice": 0.9999542215372408
+  },
+  {
+   "case_id": "GVHD_000023",
+   "patient_id": "NIH-000007",
+   "dice": 0.5698480070704536
+  },
+  {
+   "case_id": "GVHD_000024",
+   "patient_id": "NIH-000007",
+   "dice": 0.9008913821874502
+  },
+  {
+   "case_id": "GVHD_000025",
+   "patient_id": "NIH-000007",
+   "dice": 0.8572701671835454
+  },
+  {
+   "case_id": "GVHD_000026",
+   "patient_id": "NIH-000007",
+   "dice": 0.841024090492748
+  },
+  {
+   "case_id": "GVHD_000027",
+   "patient_id": "NIH-000007",
+   "dice": 0.9999618515720967
+  },
+  {
+   "case_id": "GVHD_000028",
+   "patient_id": "NIH-000007",
+   "dice": 0.9998855459838085
+  },
+  {
+   "case_id": "GVHD_000029",
+   "patient_id": "NIH-000007",
+   "dice": 0.9984258707380068
+  },
+  {
+   "case_id": "GVHD_000030",
+   "patient_id": "NIH-000007",
+   "dice": 0.9998168609974971
+  },
+  {
+   "case_id": "GVHD_000031",
+   "patient_id": "NIH-000007",
+   "dice": 0.9999847409781033
+  },
+  {
+   "case_id": "GVHD_000032",
+   "patient_id": "NIH-000007",
+   "dice": 0.9208743130524482
+  },
+  {
+   "case_id": "GVHD_000033",
+   "patient_id": "NIH-000007",
+   "dice": 1.0
+  },
+  {
+   "case_id": "GVHD_000034",
+   "patient_id": "NIH-000007",
+   "dice": 0.9011809933102227
+  },
+  {
+   "case_id": "GVHD_000035",
+   "patient_id": "NIH-000007",
+   "dice": 0.8692672297391677
+  },
+  {
+   "case_id": "GVHD_000036",
+   "patient_id": "NIH-000007",
+   "dice": 0.7266951986090678
+  },
+  {
+   "case_id": "GVHD_000037",
+   "patient_id": "NIH-000007",
+   "dice": 0.6951115578767947
+  },
+  {
+   "case_id": "GVHD_000038",
+   "patient_id": "NIH-000007",
+   "dice": 0.6975451597962019
+  },
+  {
+   "case_id": "GVHD_000039",
+   "patient_id": "NIH-000007",
+   "dice": 0.4164310954063604
+  },
+  {
+   "case_id": "GVHD_000040",
+   "patient_id": "NIH-000007",
+   "dice": 0.6185934255873022
+  },
+  {
+   "case_id": "GVHD_000041",
+   "patient_id": "NIH-000007",
+   "dice": 0.8023255813953488
+  },
+  {
+   "case_id": "GVHD_000042",
+   "patient_id": "NIH-000007",
+   "dice": 0.9715450621812041
+  },
+  {
+   "case_id": "GVHD_000043",
+   "patient_id": "NIH-000007",
+   "dice": 0.7994479747057066
+  },
+  {
+   "case_id": "GVHD_000044",
+   "patient_id": "NIH-000007",
+   "dice": 0.7376044997495859
+  },
+  {
+   "case_id": "GVHD_000045",
+   "patient_id": "NIH-000007",
+   "dice": 0.9956399469743991
+  },
+  {
+   "case_id": "GVHD_000046",
+   "patient_id": "NIH-000007",
+   "dice": 0.9907856183376407
+  },
+  {
+   "case_id": "GVHD_000047",
+   "patient_id": "NIH-000007",
+   "dice": 0.9961471656402968
+  },
+  {
+   "case_id": "GVHD_000048",
+   "patient_id": "NIH-000007",
+   "dice": 0.9292544945742989
+  },
+  {
+   "case_id": "GVHD_000049",
+   "patient_id": "NIH-000007",
+   "dice": 0.9618699109717074
+  },
+  {
+   "case_id": "GVHD_000050",
+   "patient_id": "NIH-000007",
+   "dice": 0.8482295830953741
+  },
+  {
+   "case_id": "GVHD_000051",
+   "patient_id": "NIH-000007",
+   "dice": 0.8926168293404318
+  },
+  {
+   "case_id": "GVHD_000052",
+   "patient_id": "NIH-000007",
+   "dice": 0.9397956790073526
+  },
+  {
+   "case_id": "GVHD_000053",
+   "patient_id": "NIH-000007",
+   "dice": 0.890592995107748
+  },
+  {
+   "case_id": "GVHD_000054",
+   "patient_id": "NIH-000007",
+   "dice": 0.9973609124358396
+  },
+  {
+   "case_id": "GVHD_000055",
+   "patient_id": "NIH-000007",
+   "dice": 0.9718437186673022
+  },
+  {
+   "case_id": "GVHD_000056",
+   "patient_id": "NIH-000007",
+   "dice": 0.8183891660727014
+  },
+  {
+   "case_id": "GVHD_000057",
+   "patient_id": "NIH-000007",
+   "dice": 0.8699483746067597
+  },
+  {
+   "case_id": "GVHD_000058",
+   "patient_id": "NIH-000007",
+   "dice": 0.9998931770666423
+  },
+  {
+   "case_id": "GVHD_000059",
+   "patient_id": "NIH-000007",
+   "dice": 1.0
+  },
+  {
+   "case_id": "GVHD_000060",
+   "patient_id": "NIH-000007",
+   "dice": 0.9785353038800053
+  },
+  {
+   "case_id": "GVHD_000061",
+   "patient_id": "NIH-000007",
+   "dice": 0.9985406590719814
+  },
+  {
+   "case_id": "GVHD_000062",
+   "patient_id": "NIH-000007",
+   "dice": 0.9669853329445237
+  },
+  {
+   "case_id": "GVHD_000063",
+   "patient_id": "NIH-000007",
+   "dice": 0.8911399065973821
+  },
+  {
+   "case_id": "GVHD_000064",
+   "patient_id": "NIH-000007",
+   "dice": 0.9699940663654206
+  },
+  {
+   "case_id": "GVHD_000065",
+   "patient_id": "NIH-000007",
+   "dice": 0.9843293322549906
+  },
+  {
+   "case_id": "GVHD_000066",
+   "patient_id": "NIH-000007",
+   "dice": 0.8375024238898584
+  },
+  {
+   "case_id": "GVHD_000067",
+   "patient_id": "NIH-000007",
+   "dice": 0.6304750288589288
+  },
+  {
+   "case_id": "GVHD_000068",
+   "patient_id": "NIH-000007",
+   "dice": 0.7456437166380169
+  },
+  {
+   "case_id": "GVHD_000069",
+   "patient_id": "NIH-000007",
+   "dice": 0.9047109616780652
+  },
+  {
+   "case_id": "GVHD_000070",
+   "patient_id": "NIH-000007",
+   "dice": 0.9904773663821709
+  },
+  {
+   "case_id": "GVHD_000071",
+   "patient_id": "NIH-000007",
+   "dice": 0.9999237002334773
+  },
+  {
+   "case_id": "GVHD_000072",
+   "patient_id": "NIH-000007",
+   "dice": 0.9977059309332273
+  },
+  {
+   "case_id": "GVHD_000073",
+   "patient_id": "NIH-000007",
+   "dice": 0.999969481490524
+  },
+  {
+   "case_id": "GVHD_000074",
+   "patient_id": "NIH-000007",
+   "dice": 0.9981272978819357
+  },
+  {
+   "case_id": "GVHD_000075",
+   "patient_id": "NIH-000007",
+   "dice": 0.9997634328187361
+  },
+  {
+   "case_id": "GVHD_000076",
+   "patient_id": "NIH-000007",
+   "dice": 0.7206122070493611
+  },
+  {
+   "case_id": "GVHD_000077",
+   "patient_id": "NIH-000007",
+   "dice": 0.992737863779231
+  },
+  {
+   "case_id": "GVHD_000078",
+   "patient_id": "NIH-000007",
+   "dice": 0.8944762611651387
+  },
+  {
+   "case_id": "GVHD_000079",
+   "patient_id": "NIH-000007",
+   "dice": 0.992644967913
+  },
+  {
+   "case_id": "GVHD_000080",
+   "patient_id": "NIH-000007",
+   "dice": 0.9433213083795366
+  },
+  {
+   "case_id": "GVHD_000081",
+   "patient_id": "NIH-000007",
+   "dice": 0.5116786083322925
+  },
+  {
+   "case_id": "GVHD_000082",
+   "patient_id": "NIH-000007",
+   "dice": 0.8482047136153535
+  },
+  {
+   "case_id": "GVHD_000083",
+   "patient_id": "NIH-000007",
+   "dice": 0.9579845294028795
+  },
+  {
+   "case_id": "GVHD_000404",
+   "patient_id": "NIH-000018",
+   "dice": 0.7448972958918356
+  },
+  {
+   "case_id": "GVHD_000405",
+   "patient_id": "NIH-000018",
+   "dice": 0.6862200806578327
+  },
+  {
+   "case_id": "GVHD_000406",
+   "patient_id": "NIH-000018",
+   "dice": 0.805267477430426
+  },
+  {
+   "case_id": "GVHD_000407",
+   "patient_id": "NIH-000018",
+   "dice": 0.816552976333077
+  },
+  {
+   "case_id": "GVHD_000408",
+   "patient_id": "NIH-000018",
+   "dice": 0.7241171749598716
+  },
+  {
+   "case_id": "GVHD_000409",
+   "patient_id": "NIH-000018",
+   "dice": 0.6638711327026336
+  },
+  {
+   "case_id": "GVHD_000410",
+   "patient_id": "NIH-000018",
+   "dice": 0.8141536144158217
+  },
+  {
+   "case_id": "GVHD_000411",
+   "patient_id": "NIH-000018",
+   "dice": 0.9998473888227574
+  },
+  {
+   "case_id": "GVHD_000412",
+   "patient_id": "NIH-000018",
+   "dice": 0.9933103432385312
+  },
+  {
+   "case_id": "GVHD_000413",
+   "patient_id": "NIH-000018",
+   "dice": 0.9999771112925253
+  },
+  {
+   "case_id": "GVHD_000414",
+   "patient_id": "NIH-000018",
+   "dice": 0.9863003101962513
+  },
+  {
+   "case_id": "GVHD_000415",
+   "patient_id": "NIH-000018",
+   "dice": 0.8399923476520537
+  },
+  {
+   "case_id": "GVHD_000416",
+   "patient_id": "NIH-000018",
+   "dice": 0.9768761945385492
+  },
+  {
+   "case_id": "GVHD_000417",
+   "patient_id": "NIH-000018",
+   "dice": 0.9939125962431584
+  },
+  {
+   "case_id": "GVHD_000418",
+   "patient_id": "NIH-000018",
+   "dice": 0.554842241465114
+  },
+  {
+   "case_id": "GVHD_000419",
+   "patient_id": "NIH-000018",
+   "dice": 0.5657112747680959
+  },
+  {
+   "case_id": "GVHD_000420",
+   "patient_id": "NIH-000018",
+   "dice": 0.4364079890227169
+  },
+  {
+   "case_id": "GVHD_000421",
+   "patient_id": "NIH-000018",
+   "dice": 0.6339342265529841
+  },
+  {
+   "case_id": "GVHD_000422",
+   "patient_id": "NIH-000018",
+   "dice": 0.5615018733558313
+  },
+  {
+   "case_id": "GVHD_000423",
+   "patient_id": "NIH-000018",
+   "dice": 0.5763528929971333
+  },
+  {
+   "case_id": "GVHD_000424",
+   "patient_id": "NIH-000018",
+   "dice": 0.7028558099236896
+  },
+  {
+   "case_id": "GVHD_000425",
+   "patient_id": "NIH-000018",
+   "dice": 0.6859964653290362
+  },
+  {
+   "case_id": "GVHD_000426",
+   "patient_id": "NIH-000018",
+   "dice": 0.6447429845946366
+  },
+  {
+   "case_id": "GVHD_000427",
+   "patient_id": "NIH-000018",
+   "dice": 0.637432919208998
+  },
+  {
+   "case_id": "GVHD_000428",
+   "patient_id": "NIH-000018",
+   "dice": 0.6103064066852367
+  },
+  {
+   "case_id": "GVHD_000429",
+   "patient_id": "NIH-000018",
+   "dice": 0.6441271204638179
+  },
+  {
+   "case_id": "GVHD_000430",
+   "patient_id": "NIH-000018",
+   "dice": 0.7085170928187218
+  },
+  {
+   "case_id": "GVHD_000586",
+   "patient_id": "NIH-000028",
+   "dice": 0.9406934454053181
+  },
+  {
+   "case_id": "GVHD_000587",
+   "patient_id": "NIH-000028",
+   "dice": 0.9999923705472606
+  },
+  {
+   "case_id": "GVHD_000588",
+   "patient_id": "NIH-000028",
+   "dice": 0.9586468256175169
+  },
+  {
+   "case_id": "GVHD_000589",
+   "patient_id": "NIH-000028",
+   "dice": 0.9972688673832384
+  },
+  {
+   "case_id": "GVHD_000590",
+   "patient_id": "NIH-000028",
+   "dice": 0.9978410387687753
+  },
+  {
+   "case_id": "GVHD_000591",
+   "patient_id": "NIH-000028",
+   "dice": 0.9999923705472606
+  },
+  {
+   "case_id": "GVHD_000592",
+   "patient_id": "NIH-000028",
+   "dice": 0.9816546849077925
+  },
+  {
+   "case_id": "GVHD_000593",
+   "patient_id": "NIH-000028",
+   "dice": 0.9999771112925253
+  },
+  {
+   "case_id": "GVHD_000594",
+   "patient_id": "NIH-000028",
+   "dice": 0.8478746803526404
+  },
+  {
+   "case_id": "GVHD_000595",
+   "patient_id": "NIH-000028",
+   "dice": 0.9882952769935035
+  },
+  {
+   "case_id": "GVHD_000596",
+   "patient_id": "NIH-000028",
+   "dice": 0.918289029553276
+  },
+  {
+   "case_id": "GVHD_000597",
+   "patient_id": "NIH-000028",
+   "dice": 0.9874577997397258
+  },
+  {
+   "case_id": "GVHD_000598",
+   "patient_id": "NIH-000028",
+   "dice": 0.7598682965598154
+  },
+  {
+   "case_id": "GVHD_000599",
+   "patient_id": "NIH-000028",
+   "dice": 0.9936736072722806
+  },
+  {
+   "case_id": "GVHD_000600",
+   "patient_id": "NIH-000028",
+   "dice": 0.9999847409781033
+  },
+  {
+   "case_id": "GVHD_000601",
+   "patient_id": "NIH-000028",
+   "dice": 0.9586692647348004
+  },
+  {
+   "case_id": "GVHD_000602",
+   "patient_id": "NIH-000028",
+   "dice": 0.868158753171439
+  },
+  {
+   "case_id": "GVHD_000603",
+   "patient_id": "NIH-000028",
+   "dice": 0.9925752847678048
+  },
+  {
+   "case_id": "GVHD_000604",
+   "patient_id": "NIH-000028",
+   "dice": 0.9278451710006462
+  },
+  {
+   "case_id": "GVHD_000605",
+   "patient_id": "NIH-000028",
+   "dice": 0.957205254071428
+  },
+  {
+   "case_id": "GVHD_000606",
+   "patient_id": "NIH-000028",
+   "dice": 0.6755434395630106
+  },
+  {
+   "case_id": "GVHD_000607",
+   "patient_id": "NIH-000028",
+   "dice": 0.9999847409781033
+  },
+  {
+   "case_id": "GVHD_000608",
+   "patient_id": "NIH-000028",
+   "dice": 0.990568661660219
+  },
+  {
+   "case_id": "GVHD_000609",
+   "patient_id": "NIH-000028",
+   "dice": 0.9965411222136817
+  },
+  {
+   "case_id": "GVHD_000610",
+   "patient_id": "NIH-000028",
+   "dice": 0.9985425200595266
+  },
+  {
+   "case_id": "GVHD_000611",
+   "patient_id": "NIH-000028",
+   "dice": 0.9967427752835066
+  },
+  {
+   "case_id": "GVHD_000612",
+   "patient_id": "NIH-000028",
+   "dice": 0.9893453134703951
+  },
+  {
+   "case_id": "GVHD_000613",
+   "patient_id": "NIH-000028",
+   "dice": 0.9562679878464289
+  },
+  {
+   "case_id": "GVHD_000614",
+   "patient_id": "NIH-000028",
+   "dice": 0.657709323283631
+  },
+  {
+   "case_id": "GVHD_000615",
+   "patient_id": "NIH-000028",
+   "dice": 0.9916424890659508
+  },
+  {
+   "case_id": "GVHD_000616",
+   "patient_id": "NIH-000028",
+   "dice": 0.9967002878472303
+  },
+  {
+   "case_id": "GVHD_000617",
+   "patient_id": "NIH-000028",
+   "dice": 1.0
+  },
+  {
+   "case_id": "GVHD_000618",
+   "patient_id": "NIH-000028",
+   "dice": 0.14352039666441288
+  },
+  {
+   "case_id": "GVHD_000619",
+   "patient_id": "NIH-000028",
+   "dice": 1.0
+  },
+  {
+   "case_id": "GVHD_000620",
+   "patient_id": "NIH-000028",
+   "dice": 0.9728543664973983
+  },
+  {
+   "case_id": "GVHD_000621",
+   "patient_id": "NIH-000028",
+   "dice": 0.9937431385645301
+  },
+  {
+   "case_id": "GVHD_000622",
+   "patient_id": "NIH-000028",
+   "dice": 1.0
+  },
+  {
+   "case_id": "GVHD_000623",
+   "patient_id": "NIH-000028",
+   "dice": 0.9109731880987396
+  },
+  {
+   "case_id": "GVHD_000624",
+   "patient_id": "NIH-000028",
+   "dice": 0.9941316107625376
+  },
+  {
+   "case_id": "GVHD_000625",
+   "patient_id": "NIH-000028",
+   "dice": 0.8221952644111965
+  },
+  {
+   "case_id": "GVHD_000626",
+   "patient_id": "NIH-000028",
+   "dice": 0.9901444106548634
+  },
+  {
+   "case_id": "GVHD_000627",
+   "patient_id": "NIH-000028",
+   "dice": 0.9921957295647293
+  },
+  {
+   "case_id": "GVHD_000628",
+   "patient_id": "NIH-000028",
+   "dice": 0.9974605311467385
+  },
+  {
+   "case_id": "GVHD_000629",
+   "patient_id": "NIH-000028",
+   "dice": 0.955588908299092
+  },
+  {
+   "case_id": "GVHD_000630",
+   "patient_id": "NIH-000028",
+   "dice": 0.9921147398485036
+  },
+  {
+   "case_id": "GVHD_000631",
+   "patient_id": "NIH-000028",
+   "dice": 0.9982880899975544
+  },
+  {
+   "case_id": "GVHD_000632",
+   "patient_id": "NIH-000028",
+   "dice": 0.9999847409781033
+  },
+  {
+   "case_id": "GVHD_000633",
+   "patient_id": "NIH-000028",
+   "dice": 0.9974848510644884
+  },
+  {
+   "case_id": "GVHD_000634",
+   "patient_id": "NIH-000028",
+   "dice": 0.9891003713628413
+  },
+  {
+   "case_id": "GVHD_000635",
+   "patient_id": "NIH-000028",
+   "dice": 0.8800806582533729
+  },
+  {
+   "case_id": "GVHD_000636",
+   "patient_id": "NIH-000028",
+   "dice": 1.0
+  },
+  {
+   "case_id": "GVHD_000637",
+   "patient_id": "NIH-000028",
+   "dice": 0.9944919219970235
+  },
+  {
+   "case_id": "GVHD_000638",
+   "patient_id": "NIH-000028",
+   "dice": 0.9848078327190197
+  },
+  {
+   "case_id": "GVHD_000639",
+   "patient_id": "NIH-000028",
+   "dice": 0.9999771112925253
+  },
+  {
+   "case_id": "GVHD_000640",
+   "patient_id": "NIH-000028",
+   "dice": 0.9925819958690638
+  },
+  {
+   "case_id": "GVHD_000641",
+   "patient_id": "NIH-000028",
+   "dice": 0.9998931770666423
+  },
+  {
+   "case_id": "GVHD_000642",
+   "patient_id": "NIH-000028",
+   "dice": 0.9870726425618479
+  },
+  {
+   "case_id": "GVHD_000643",
+   "patient_id": "NIH-000028",
+   "dice": 1.0
+  },
+  {
+   "case_id": "GVHD_000644",
+   "patient_id": "NIH-000028",
+   "dice": 0.9161687621421503
+  },
+  {
+   "case_id": "GVHD_000645",
+   "patient_id": "NIH-000028",
+   "dice": 0.9753815717706225
+  },
+  {
+   "case_id": "GVHD_000646",
+   "patient_id": "NIH-000028",
+   "dice": 0.9788747613730505
+  },
+  {
+   "case_id": "GVHD_000647",
+   "patient_id": "NIH-000028",
+   "dice": 0.9994121913050117
+  },
+  {
+   "case_id": "GVHD_000648",
+   "patient_id": "NIH-000028",
+   "dice": 0.7957788593351796
+  },
+  {
+   "case_id": "GVHD_000649",
+   "patient_id": "NIH-000028",
+   "dice": 0.9628261920422218
+  },
+  {
+   "case_id": "GVHD_000650",
+   "patient_id": "NIH-000028",
+   "dice": 0.6869754501961424
+  },
+  {
+   "case_id": "GVHD_000651",
+   "patient_id": "NIH-000028",
+   "dice": 0.723938084083939
+  },
+  {
+   "case_id": "GVHD_000652",
+   "patient_id": "NIH-000028",
+   "dice": 0.9861148713981822
+  },
+  {
+   "case_id": "GVHD_000653",
+   "patient_id": "NIH-000028",
+   "dice": 0.99818855810754
+  },
+  {
+   "case_id": "GVHD_000654",
+   "patient_id": "NIH-000028",
+   "dice": 0.6552262758104205
+  },
+  {
+   "case_id": "GVHD_000655",
+   "patient_id": "NIH-000028",
+   "dice": 0.9383283055960411
+  },
+  {
+   "case_id": "GVHD_000656",
+   "patient_id": "NIH-000028",
+   "dice": 0.8653230891385069
+  },
+  {
+   "case_id": "GVHD_000657",
+   "patient_id": "NIH-000028",
+   "dice": 0.7218348659638995
+  },
+  {
+   "case_id": "GVHD_000658",
+   "patient_id": "NIH-000028",
+   "dice": 0.9989689698099086
+  },
+  {
+   "case_id": "GVHD_000659",
+   "patient_id": "NIH-000028",
+   "dice": 0.8569933637386307
+  },
+  {
+   "case_id": "GVHD_000660",
+   "patient_id": "NIH-000028",
+   "dice": 1.0
+  },
+  {
+   "case_id": "GVHD_000661",
+   "patient_id": "NIH-000028",
+   "dice": 0.9999923705472606
+  },
+  {
+   "case_id": "GVHD_000662",
+   "patient_id": "NIH-000028",
+   "dice": 0.9650440206877492
+  },
+  {
+   "case_id": "GVHD_000663",
+   "patient_id": "NIH-000028",
+   "dice": 0.42587542795363087
+  },
+  {
+   "case_id": "GVHD_000664",
+   "patient_id": "NIH-000028",
+   "dice": 0.8648320197261239
+  },
+  {
+   "case_id": "GVHD_000665",
+   "patient_id": "NIH-000028",
+   "dice": 0.6427329660892697
+  },
+  {
+   "case_id": "GVHD_000666",
+   "patient_id": "NIH-000028",
+   "dice": 1.0
+  },
+  {
+   "case_id": "GVHD_000667",
+   "patient_id": "NIH-000028",
+   "dice": 0.9998244931285244
+  },
+  {
+   "case_id": "GVHD_000668",
+   "patient_id": "NIH-000028",
+   "dice": 0.730448090819272
+  },
+  {
+   "case_id": "GVHD_000669",
+   "patient_id": "NIH-000028",
+   "dice": 0.9999008080330233
+  },
+  {
+   "case_id": "GVHD_000670",
+   "patient_id": "NIH-000028",
+   "dice": 0.9999771112925253
+  },
+  {
+   "case_id": "GVHD_000671",
+   "patient_id": "NIH-000028",
+   "dice": 1.0
+  },
+  {
+   "case_id": "GVHD_000672",
+   "patient_id": "NIH-000028",
+   "dice": 0.9692842426434739
+  },
+  {
+   "case_id": "GVHD_000673",
+   "patient_id": "NIH-000028",
+   "dice": 0.9972995509451572
+  },
+  {
+   "case_id": "GVHD_000674",
+   "patient_id": "NIH-000028",
+   "dice": 0.9999084388829543
+  },
+  {
+   "case_id": "GVHD_000675",
+   "patient_id": "NIH-000028",
+   "dice": 0.9999465913859535
+  },
+  {
+   "case_id": "GVHD_000676",
+   "patient_id": "NIH-000028",
+   "dice": 0.9999923705472606
+  },
+  {
+   "case_id": "GVHD_000677",
+   "patient_id": "NIH-000028",
+   "dice": 0.9999771112925253
+  },
+  {
+   "case_id": "GVHD_000678",
+   "patient_id": "NIH-000028",
+   "dice": 1.0
+  },
+  {
+   "case_id": "GVHD_000679",
+   "patient_id": "NIH-000028",
+   "dice": 0.9999847409781033
+  },
+  {
+   "case_id": "GVHD_000680",
+   "patient_id": "NIH-000028",
+   "dice": 0.04245365028687035
+  },
+  {
+   "case_id": "GVHD_000681",
+   "patient_id": "NIH-000028",
+   "dice": 1.0
+  },
+  {
+   "case_id": "GVHD_000682",
+   "patient_id": "NIH-000028",
+   "dice": 0.9937740382769977
+  },
+  {
+   "case_id": "GVHD_000683",
+   "patient_id": "NIH-000028",
+   "dice": 0.9996489246409109
+  },
+  {
+   "case_id": "GVHD_000903",
+   "patient_id": "NIH-000060",
+   "dice": 0.9825091696495647
+  },
+  {
+   "case_id": "GVHD_000904",
+   "patient_id": "NIH-000060",
+   "dice": 0.9920872326845736
+  },
+  {
+   "case_id": "GVHD_000905",
+   "patient_id": "NIH-000060",
+   "dice": 0.9132231772245283
+  },
+  {
+   "case_id": "GVHD_000906",
+   "patient_id": "NIH-000060",
+   "dice": 0.9608991295273276
+  },
+  {
+   "case_id": "GVHD_000907",
+   "patient_id": "NIH-000060",
+   "dice": 0.9793795059281785
+  },
+  {
+   "case_id": "GVHD_000908",
+   "patient_id": "NIH-000060",
+   "dice": 0.9462521637263301
+  },
+  {
+   "case_id": "GVHD_000909",
+   "patient_id": "NIH-000060",
+   "dice": 0.915182414089916
+  },
+  {
+   "case_id": "GVHD_000910",
+   "patient_id": "NIH-000060",
+   "dice": 0.9999084388829543
+  },
+  {
+   "case_id": "GVHD_000911",
+   "patient_id": "NIH-000060",
+   "dice": 0.9979194394725167
+  },
+  {
+   "case_id": "GVHD_000912",
+   "patient_id": "NIH-000060",
+   "dice": 0.984377880956771
+  },
+  {
+   "case_id": "GVHD_000913",
+   "patient_id": "NIH-000060",
+   "dice": 0.9980200744574316
+  },
+  {
+   "case_id": "GVHD_000914",
+   "patient_id": "NIH-000060",
+   "dice": 0.8257499507123365
+  },
+  {
+   "case_id": "GVHD_000915",
+   "patient_id": "NIH-000060",
+   "dice": 0.9881859135563476
+  },
+  {
+   "case_id": "GVHD_000916",
+   "patient_id": "NIH-000060",
+   "dice": 0.9863164590347053
+  },
+  {
+   "case_id": "GVHD_000917",
+   "patient_id": "NIH-000060",
+   "dice": 0.6831218529707955
+  },
+  {
+   "case_id": "GVHD_000918",
+   "patient_id": "NIH-000060",
+   "dice": 0.9999008080330233
+  },
+  {
+   "case_id": "GVHD_000919",
+   "patient_id": "NIH-000060",
+   "dice": 0.9806954165725897
+  },
+  {
+   "case_id": "GVHD_000920",
+   "patient_id": "NIH-000060",
+   "dice": 0.9960970699144326
+  },
+  {
+   "case_id": "GVHD_000921",
+   "patient_id": "NIH-000060",
+   "dice": 0.9268005109226083
+  },
+  {
+   "case_id": "GVHD_000922",
+   "patient_id": "NIH-000060",
+   "dice": 0.9787876487605746
+  },
+  {
+   "case_id": "GVHD_000923",
+   "patient_id": "NIH-000060",
+   "dice": 0.9126340852338247
+  },
+  {
+   "case_id": "GVHD_000924",
+   "patient_id": "NIH-000060",
+   "dice": 0.9998702834687726
+  },
+  {
+   "case_id": "GVHD_000925",
+   "patient_id": "NIH-000060",
+   "dice": 0.6934905014997632
+  },
+  {
+   "case_id": "GVHD_000926",
+   "patient_id": "NIH-000060",
+   "dice": 0.96792839529894
+  },
+  {
+   "case_id": "GVHD_000927",
+   "patient_id": "NIH-000060",
+   "dice": 0.9265104546310781
+  },
+  {
+   "case_id": "GVHD_000928",
+   "patient_id": "NIH-000060",
+   "dice": 0.9810073419611747
+  },
+  {
+   "case_id": "GVHD_000929",
+   "patient_id": "NIH-000060",
+   "dice": 0.9713388792968137
+  },
+  {
+   "case_id": "GVHD_000930",
+   "patient_id": "NIH-000060",
+   "dice": 0.8291183906095067
+  },
+  {
+   "case_id": "GVHD_000931",
+   "patient_id": "NIH-000060",
+   "dice": 0.8429889217460388
+  },
+  {
+   "case_id": "GVHD_000932",
+   "patient_id": "NIH-000060",
+   "dice": 0.9093275075987842
+  },
+  {
+   "case_id": "GVHD_000933",
+   "patient_id": "NIH-000060",
+   "dice": 0.9821547827977697
+  },
+  {
+   "case_id": "GVHD_000934",
+   "patient_id": "NIH-000060",
+   "dice": 0.9993969143389342
+  },
+  {
+   "case_id": "GVHD_000935",
+   "patient_id": "NIH-000060",
+   "dice": 0.9999237002334773
+  },
+  {
+   "case_id": "GVHD_000936",
+   "patient_id": "NIH-000060",
+   "dice": 0.8875339112607478
+  },
+  {
+   "case_id": "GVHD_000937",
+   "patient_id": "NIH-000060",
+   "dice": 0.9998855459838085
+  },
+  {
+   "case_id": "GVHD_000938",
+   "patient_id": "NIH-000060",
+   "dice": 0.9968698101222229
+  },
+  {
+   "case_id": "GVHD_000939",
+   "patient_id": "NIH-000060",
+   "dice": 0.9941694769429316
+  },
+  {
+   "case_id": "GVHD_000940",
+   "patient_id": "NIH-000060",
+   "dice": 0.9999008080330233
+  },
+  {
+   "case_id": "GVHD_000941",
+   "patient_id": "NIH-000060",
+   "dice": 0.9925972594109309
+  },
+  {
+   "case_id": "GVHD_000942",
+   "patient_id": "NIH-000060",
+   "dice": 0.9367111461256914
+  },
+  {
+   "case_id": "GVHD_000943",
+   "patient_id": "NIH-000060",
+   "dice": 0.9999771112925253
+  },
+  {
+   "case_id": "GVHD_000944",
+   "patient_id": "NIH-000060",
+   "dice": 0.9400728110075973
+  },
+  {
+   "case_id": "GVHD_000945",
+   "patient_id": "NIH-000060",
+   "dice": 0.9446371535529072
+  },
+  {
+   "case_id": "GVHD_000946",
+   "patient_id": "NIH-000060",
+   "dice": 1.0
+  },
+  {
+   "case_id": "GVHD_000947",
+   "patient_id": "NIH-000060",
+   "dice": 0.7956775391142933
+  },
+  {
+   "case_id": "GVHD_000948",
+   "patient_id": "NIH-000060",
+   "dice": 0.9692891010521401
+  },
+  {
+   "case_id": "GVHD_000949",
+   "patient_id": "NIH-000060",
+   "dice": 1.0
+  },
+  {
+   "case_id": "GVHD_000950",
+   "patient_id": "NIH-000060",
+   "dice": 0.9999313307340745
+  },
+  {
+   "case_id": "GVHD_000951",
+   "patient_id": "NIH-000060",
+   "dice": 0.9944687804466402
+  },
+  {
+   "case_id": "GVHD_000952",
+   "patient_id": "NIH-000060",
+   "dice": 0.9958692252763642
+  },
+  {
+   "case_id": "GVHD_000953",
+   "patient_id": "NIH-000060",
+   "dice": 0.9923119503044467
+  },
+  {
+   "case_id": "GVHD_000954",
+   "patient_id": "NIH-000060",
+   "dice": 0.8053053566928325
+  },
+  {
+   "case_id": "GVHD_000955",
+   "patient_id": "NIH-000060",
+   "dice": 0.8682542697774017
+  },
+  {
+   "case_id": "GVHD_000956",
+   "patient_id": "NIH-000060",
+   "dice": 0.9999465913859535
+  },
+  {
+   "case_id": "GVHD_000957",
+   "patient_id": "NIH-000060",
+   "dice": 0.9948998236387614
+  },
+  {
+   "case_id": "GVHD_000958",
+   "patient_id": "NIH-000060",
+   "dice": 0.9914843442945107
+  },
+  {
+   "case_id": "GVHD_001077",
+   "patient_id": "NIH-000126",
+   "dice": 0.9944615384615385
+  },
+  {
+   "case_id": "GVHD_001078",
+   "patient_id": "NIH-000126",
+   "dice": 0.8214697288928725
+  },
+  {
+   "case_id": "GVHD_001079",
+   "patient_id": "NIH-000126",
+   "dice": 0.9685787766968579
+  },
+  {
+   "case_id": "GVHD_001080",
+   "patient_id": "NIH-000126",
+   "dice": 0.9884357598303808
+  },
+  {
+   "case_id": "GVHD_001081",
+   "patient_id": "NIH-000126",
+   "dice": 0.7249745660819434
+  },
+  {
+   "case_id": "GVHD_001082",
+   "patient_id": "NIH-000126",
+   "dice": 0.9129758237167772
+  },
+  {
+   "case_id": "GVHD_001083",
+   "patient_id": "NIH-000126",
+   "dice": 0.9779852841228096
+  },
+  {
+   "case_id": "GVHD_001084",
+   "patient_id": "NIH-000126",
+   "dice": 0.8029954505955119
+  },
+  {
+   "case_id": "GVHD_001085",
+   "patient_id": "NIH-000126",
+   "dice": 0.9999542215372408
+  },
+  {
+   "case_id": "GVHD_001086",
+   "patient_id": "NIH-000126",
+   "dice": 0.9409264631022697
+  },
+  {
+   "case_id": "GVHD_001087",
+   "patient_id": "NIH-000126",
+   "dice": 0.9070502397331666
+  },
+  {
+   "case_id": "GVHD_001088",
+   "patient_id": "NIH-000126",
+   "dice": 0.9555932716595351
+  },
+  {
+   "case_id": "GVHD_001089",
+   "patient_id": "NIH-000126",
+   "dice": 0.9584544666659353
+  },
+  {
+   "case_id": "GVHD_001090",
+   "patient_id": "NIH-000126",
+   "dice": 0.9753676096966096
+  },
+  {
+   "case_id": "GVHD_001091",
+   "patient_id": "NIH-000126",
+   "dice": 0.9244225834046194
+  },
+  {
+   "case_id": "GVHD_001092",
+   "patient_id": "NIH-000126",
+   "dice": 0.8536613351079698
+  },
+  {
+   "case_id": "GVHD_001093",
+   "patient_id": "NIH-000126",
+   "dice": 0.9571820180240145
+  },
+  {
+   "case_id": "GVHD_001094",
+   "patient_id": "NIH-000126",
+   "dice": 0.9238630919640164
+  },
+  {
+   "case_id": "GVHD_001095",
+   "patient_id": "NIH-000126",
+   "dice": 0.6566371681415929
+  },
+  {
+   "case_id": "GVHD_001096",
+   "patient_id": "NIH-000126",
+   "dice": 0.9258662369057212
+  },
+  {
+   "case_id": "GVHD_001097",
+   "patient_id": "NIH-000126",
+   "dice": 0.9019384488481254
+  },
+  {
+   "case_id": "GVHD_001098",
+   "patient_id": "NIH-000126",
+   "dice": 0.9208238664427542
+  },
+  {
+   "case_id": "GVHD_001099",
+   "patient_id": "NIH-000126",
+   "dice": 0.8487355176280055
+  },
+  {
+   "case_id": "GVHD_001100",
+   "patient_id": "NIH-000126",
+   "dice": 0.8785226155920737
+  },
+  {
+   "case_id": "GVHD_001101",
+   "patient_id": "NIH-000126",
+   "dice": 0.8343592855904283
+  },
+  {
+   "case_id": "GVHD_001102",
+   "patient_id": "NIH-000126",
+   "dice": 0.7984984688333499
+  },
+  {
+   "case_id": "GVHD_001103",
+   "patient_id": "NIH-000126",
+   "dice": 0.8461394827747176
+  },
+  {
+   "case_id": "GVHD_001104",
+   "patient_id": "NIH-000126",
+   "dice": 0.8695048989855199
+  },
+  {
+   "case_id": "GVHD_001105",
+   "patient_id": "NIH-000126",
+   "dice": 0.869102416570771
+  },
+  {
+   "case_id": "GVHD_001106",
+   "patient_id": "NIH-000126",
+   "dice": 0.8826150926498497
+  },
+  {
+   "case_id": "GVHD_001107",
+   "patient_id": "NIH-000126",
+   "dice": 0.8220950591450655
+  },
+  {
+   "case_id": "GVHD_001108",
+   "patient_id": "NIH-000126",
+   "dice": 0.8749214058062138
+  },
+  {
+   "case_id": "GVHD_001109",
+   "patient_id": "NIH-000126",
+   "dice": 0.9071982416508945
+  },
+  {
+   "case_id": "GVHD_001110",
+   "patient_id": "NIH-000126",
+   "dice": 0.8979811048995435
+  },
+  {
+   "case_id": "GVHD_001111",
+   "patient_id": "NIH-000126",
+   "dice": 0.8818212336346343
+  },
+  {
+   "case_id": "GVHD_001112",
+   "patient_id": "NIH-000126",
+   "dice": 0.7599672979970024
+  },
+  {
+   "case_id": "GVHD_001113",
+   "patient_id": "NIH-000126",
+   "dice": 0.9433467866030054
+  },
+  {
+   "case_id": "GVHD_001114",
+   "patient_id": "NIH-000126",
+   "dice": 0.8887634595345606
+  },
+  {
+   "case_id": "GVHD_001115",
+   "patient_id": "NIH-000126",
+   "dice": 0.4961623896122659
+  },
+  {
+   "case_id": "GVHD_001116",
+   "patient_id": "NIH-000126",
+   "dice": 0.8610104316873871
+  },
+  {
+   "case_id": "GVHD_001117",
+   "patient_id": "NIH-000126",
+   "dice": 0.8009943739369357
+  },
+  {
+   "case_id": "GVHD_001118",
+   "patient_id": "NIH-000126",
+   "dice": 0.8791398971100732
+  },
+  {
+   "case_id": "GVHD_001119",
+   "patient_id": "NIH-000126",
+   "dice": 0.8009467132880755
+  },
+  {
+   "case_id": "GVHD_001120",
+   "patient_id": "NIH-000126",
+   "dice": 0.7630714695303134
+  },
+  {
+   "case_id": "GVHD_001121",
+   "patient_id": "NIH-000126",
+   "dice": 0.8562817936989697
+  },
+  {
+   "case_id": "GVHD_001122",
+   "patient_id": "NIH-000126",
+   "dice": 0.9037845782373629
+  },
+  {
+   "case_id": "GVHD_001123",
+   "patient_id": "NIH-000126",
+   "dice": 0.87515986790616
+  },
+  {
+   "case_id": "GVHD_001124",
+   "patient_id": "NIH-000126",
+   "dice": 0.6213408876298395
+  },
+  {
+   "case_id": "GVHD_001125",
+   "patient_id": "NIH-000126",
+   "dice": 0.8649582493521452
+  },
+  {
+   "case_id": "GVHD_001126",
+   "patient_id": "NIH-000126",
+   "dice": 0.8870115709128635
+  },
+  {
+   "case_id": "GVHD_001127",
+   "patient_id": "NIH-000126",
+   "dice": 0.746682738761492
+  },
+  {
+   "case_id": "GVHD_001128",
+   "patient_id": "NIH-000126",
+   "dice": 0.9669081234342533
+  },
+  {
+   "case_id": "GVHD_001129",
+   "patient_id": "NIH-000126",
+   "dice": 0.8553912821820036
+  },
+  {
+   "case_id": "GVHD_001130",
+   "patient_id": "NIH-000126",
+   "dice": 0.8246867994197548
+  },
+  {
+   "case_id": "GVHD_001131",
+   "patient_id": "NIH-000126",
+   "dice": 0.9204852744662717
+  },
+  {
+   "case_id": "GVHD_001132",
+   "patient_id": "NIH-000126",
+   "dice": 0.6279713603818615
+  },
+  {
+   "case_id": "GVHD_001133",
+   "patient_id": "NIH-000126",
+   "dice": 0.6674587262691517
+  },
+  {
+   "case_id": "GVHD_001134",
+   "patient_id": "NIH-000126",
+   "dice": 0.4783081226504178
+  },
+  {
+   "case_id": "GVHD_001135",
+   "patient_id": "NIH-000126",
+   "dice": 0.8094157872242496
+  },
+  {
+   "case_id": "GVHD_001136",
+   "patient_id": "NIH-000126",
+   "dice": 0.8148687288796465
+  },
+  {
+   "case_id": "GVHD_001137",
+   "patient_id": "NIH-000126",
+   "dice": 0.6178181958306038
+  },
+  {
+   "case_id": "GVHD_001138",
+   "patient_id": "NIH-000126",
+   "dice": 0.7447072738024837
+  },
+  {
+   "case_id": "GVHD_001139",
+   "patient_id": "NIH-000126",
+   "dice": 0.8950885655907701
+  },
+  {
+   "case_id": "GVHD_001140",
+   "patient_id": "NIH-000126",
+   "dice": 0.9374260653166376
+  },
+  {
+   "case_id": "GVHD_001141",
+   "patient_id": "NIH-000126",
+   "dice": 0.8038851070894902
+  },
+  {
+   "case_id": "GVHD_001142",
+   "patient_id": "NIH-000126",
+   "dice": 0.6107675518370317
+  },
+  {
+   "case_id": "GVHD_001143",
+   "patient_id": "NIH-000126",
+   "dice": 0.8530998730427423
+  },
+  {
+   "case_id": "GVHD_001144",
+   "patient_id": "NIH-000126",
+   "dice": 0.9186052701623636
+  },
+  {
+   "case_id": "GVHD_001145",
+   "patient_id": "NIH-000126",
+   "dice": 0.8882803466951812
+  },
+  {
+   "case_id": "GVHD_001146",
+   "patient_id": "NIH-000126",
+   "dice": 0.8613042388422011
+  },
+  {
+   "case_id": "GVHD_001147",
+   "patient_id": "NIH-000126",
+   "dice": 0.8970890376126447
+  },
+  {
+   "case_id": "GVHD_001148",
+   "patient_id": "NIH-000126",
+   "dice": 0.7094358959759726
+  },
+  {
+   "case_id": "GVHD_001149",
+   "patient_id": "NIH-000126",
+   "dice": 0.8385772521100074
+  },
+  {
+   "case_id": "GVHD_001150",
+   "patient_id": "NIH-000126",
+   "dice": 0.789399953303759
+  },
+  {
+   "case_id": "GVHD_001151",
+   "patient_id": "NIH-000126",
+   "dice": 0.8456401040688786
+  },
+  {
+   "case_id": "GVHD_001152",
+   "patient_id": "NIH-000126",
+   "dice": 0.8149508678482873
+  },
+  {
+   "case_id": "GVHD_001153",
+   "patient_id": "NIH-000126",
+   "dice": 0.5967616513159032
+  }
+ ]
+}

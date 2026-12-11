@@ -1,0 +1,167 @@
+train patches (diseased): 5732 | val: 1450
+epoch 1 step 0/44 g_loss=4.0462 l1=0.1664 perc=1.3718 adv=2.0394 fm=0.8061
+[epoch 1] val hole-L1=0.2290 hole-PSNR=16.52
+epoch 2 step 0/44 g_loss=1.8481 l1=0.0586 perc=0.7750 adv=0.7101 fm=0.4156
+[epoch 2] val hole-L1=0.2072 hole-PSNR=16.93
+epoch 3 step 0/44 g_loss=1.7482 l1=0.0556 perc=0.6708 adv=0.6810 fm=0.4532
+[epoch 3] val hole-L1=0.1617 hole-PSNR=18.87
+epoch 4 step 0/44 g_loss=1.5521 l1=0.0431 perc=0.6245 adv=0.7272 fm=0.4242
+[epoch 4] val hole-L1=0.2415 hole-PSNR=16.05
+epoch 5 step 0/44 g_loss=1.3698 l1=0.0389 perc=0.6290 adv=0.6927 fm=0.2830
+[epoch 5] val hole-L1=0.1902 hole-PSNR=17.90
+epoch 6 step 0/44 g_loss=1.3212 l1=0.0376 perc=0.5887 adv=0.6496 fm=0.2913
+[epoch 6] val hole-L1=0.1306 hole-PSNR=20.63
+epoch 7 step 0/44 g_loss=1.3490 l1=0.0409 perc=0.5765 adv=0.6912 fm=0.2941
+[epoch 7] val hole-L1=0.1335 hole-PSNR=20.43
+epoch 8 step 0/44 g_loss=1.3549 l1=0.0366 perc=0.6021 adv=0.6678 fm=0.3196
+[epoch 8] val hole-L1=0.1623 hole-PSNR=18.77
+epoch 9 step 0/44 g_loss=1.4181 l1=0.0378 perc=0.6058 adv=0.7627 fm=0.3578
+[epoch 9] val hole-L1=0.1446 hole-PSNR=19.73
+epoch 10 step 0/44 g_loss=1.3615 l1=0.0345 perc=0.5899 adv=1.0036 fm=0.3259
+[epoch 10] val hole-L1=0.1678 hole-PSNR=18.47
+epoch 11 step 0/44 g_loss=1.4127 l1=0.0355 perc=0.6533 adv=0.7845 fm=0.3259
+[epoch 11] val hole-L1=0.1194 hole-PSNR=21.22
+epoch 12 step 0/44 g_loss=1.3382 l1=0.0333 perc=0.6355 adv=0.6675 fm=0.3029
+[epoch 12] val hole-L1=0.1416 hole-PSNR=19.92
+epoch 13 step 0/44 g_loss=1.1869 l1=0.0291 perc=0.5474 adv=0.6424 fm=0.2840
+[epoch 13] val hole-L1=0.1473 hole-PSNR=19.64
+epoch 14 step 0/44 g_loss=1.4352 l1=0.0373 perc=0.6343 adv=0.7689 fm=0.3508
+[epoch 14] val hole-L1=0.1362 hole-PSNR=20.23
+epoch 15 step 0/44 g_loss=1.1356 l1=0.0279 perc=0.5577 adv=0.6391 fm=0.2354
+[epoch 15] val hole-L1=0.1401 hole-PSNR=19.99
+epoch 16 step 0/44 g_loss=1.5439 l1=0.0523 perc=0.6794 adv=0.7743 fm=0.2639
+[epoch 16] val hole-L1=0.1170 hole-PSNR=21.36
+epoch 17 step 0/44 g_loss=1.0568 l1=0.0251 perc=0.5505 adv=0.6792 fm=0.1878
+[epoch 17] val hole-L1=0.1172 hole-PSNR=21.40
+epoch 18 step 0/44 g_loss=1.2074 l1=0.0336 perc=0.5794 adv=0.7889 fm=0.2136
+[epoch 18] val hole-L1=0.1164 hole-PSNR=21.68
+epoch 19 step 0/44 g_loss=1.1330 l1=0.0266 perc=0.5782 adv=0.7933 fm=0.2090
+[epoch 19] val hole-L1=0.1108 hole-PSNR=21.87
+epoch 20 step 0/44 g_loss=0.9954 l1=0.0250 perc=0.5192 adv=0.6680 fm=0.1592
+[epoch 20] val hole-L1=0.1205 hole-PSNR=21.09
+epoch 21 step 0/44 g_loss=0.9773 l1=0.0224 perc=0.5296 adv=0.5170 fm=0.1718
+[epoch 21] val hole-L1=0.1091 hole-PSNR=21.97
+epoch 22 step 0/44 g_loss=1.0755 l1=0.0272 perc=0.5303 adv=0.8515 fm=0.1882
+[epoch 22] val hole-L1=0.1085 hole-PSNR=22.19
+epoch 23 step 0/44 g_loss=1.0308 l1=0.0247 perc=0.5471 adv=0.6891 fm=0.1681
+[epoch 23] val hole-L1=0.1023 hole-PSNR=22.53
+epoch 24 step 0/44 g_loss=1.0500 l1=0.0266 perc=0.5233 adv=0.8356 fm=0.1775
+[epoch 24] val hole-L1=0.1265 hole-PSNR=20.80
+epoch 25 step 0/44 g_loss=0.9537 l1=0.0219 perc=0.4842 adv=0.5617 fm=0.1946
+[epoch 25] val hole-L1=0.1091 hole-PSNR=21.90
+epoch 26 step 0/44 g_loss=1.0849 l1=0.0244 perc=0.5630 adv=0.7423 fm=0.2039
+[epoch 26] val hole-L1=0.1234 hole-PSNR=21.01
+epoch 27 step 0/44 g_loss=0.9837 l1=0.0209 perc=0.5118 adv=0.9819 fm=0.1643
+[epoch 27] val hole-L1=0.1030 hole-PSNR=22.55
+epoch 28 step 0/44 g_loss=0.9557 l1=0.0228 perc=0.5007 adv=0.7805 fm=0.1494
+[epoch 28] val hole-L1=0.0975 hole-PSNR=22.86
+epoch 29 step 0/44 g_loss=0.9548 l1=0.0201 perc=0.4656 adv=1.0245 fm=0.1854
+[epoch 29] val hole-L1=0.1631 hole-PSNR=19.01
+epoch 30 step 0/44 g_loss=1.0312 l1=0.0210 perc=0.5072 adv=0.7226 fm=0.2418
+[epoch 30] val hole-L1=0.1619 hole-PSNR=19.02
+epoch 31 step 0/44 g_loss=1.1080 l1=0.0294 perc=0.4998 adv=0.9780 fm=0.2161
+[epoch 31] val hole-L1=0.1446 hole-PSNR=19.67
+epoch 32 step 0/44 g_loss=1.1931 l1=0.0270 perc=0.5795 adv=0.7842 fm=0.2650
+[epoch 32] val hole-L1=0.0967 hole-PSNR=22.89
+epoch 33 step 0/44 g_loss=1.0565 l1=0.0236 perc=0.4856 adv=1.0865 fm=0.2260
+[epoch 33] val hole-L1=0.0998 hole-PSNR=22.69
+epoch 34 step 0/44 g_loss=1.2009 l1=0.0309 perc=0.5706 adv=0.9344 fm=0.2282
+[epoch 34] val hole-L1=0.1035 hole-PSNR=22.27
+epoch 35 step 0/44 g_loss=1.0080 l1=0.0192 perc=0.5110 adv=0.7594 fm=0.2295
+[epoch 35] val hole-L1=0.1012 hole-PSNR=22.46
+epoch 36 step 0/44 g_loss=1.0580 l1=0.0241 perc=0.5221 adv=0.8901 fm=0.2057
+[epoch 36] val hole-L1=0.1135 hole-PSNR=21.55
+epoch 37 step 0/44 g_loss=1.0559 l1=0.0205 perc=0.5332 adv=0.8371 fm=0.2337
+[epoch 37] val hole-L1=0.1033 hole-PSNR=22.35
+epoch 38 step 0/44 g_loss=1.0720 l1=0.0250 perc=0.5101 adv=1.2595 fm=0.1864
+[epoch 38] val hole-L1=0.1177 hole-PSNR=21.32
+epoch 39 step 0/44 g_loss=1.1128 l1=0.0317 perc=0.5400 adv=0.5287 fm=0.2027
+[epoch 39] val hole-L1=0.0951 hole-PSNR=23.05
+epoch 40 step 0/44 g_loss=1.0287 l1=0.0238 perc=0.5402 adv=0.7290 fm=0.1778
+[epoch 40] val hole-L1=0.1054 hole-PSNR=22.16
+epoch 41 step 0/44 g_loss=1.1736 l1=0.0312 perc=0.5412 adv=1.2570 fm=0.1951
+[epoch 41] val hole-L1=0.1108 hole-PSNR=21.64
+epoch 42 step 0/44 g_loss=0.9891 l1=0.0207 perc=0.5227 adv=0.5564 fm=0.2041
+[epoch 42] val hole-L1=0.0979 hole-PSNR=22.76
+epoch 43 step 0/44 g_loss=1.1065 l1=0.0222 perc=0.5395 adv=1.4663 fm=0.1983
+[epoch 43] val hole-L1=0.1028 hole-PSNR=22.40
+epoch 44 step 0/44 g_loss=1.0268 l1=0.0216 perc=0.5200 adv=0.8684 fm=0.2043
+[epoch 44] val hole-L1=0.1098 hole-PSNR=21.82
+epoch 45 step 0/44 g_loss=1.0720 l1=0.0278 perc=0.5196 adv=0.6838 fm=0.2059
+[epoch 45] val hole-L1=0.1271 hole-PSNR=20.62
+epoch 46 step 0/44 g_loss=1.0513 l1=0.0244 perc=0.5258 adv=0.8485 fm=0.1964
+[epoch 46] val hole-L1=0.1102 hole-PSNR=21.78
+epoch 47 step 0/44 g_loss=1.0582 l1=0.0239 perc=0.5133 adv=1.1340 fm=0.1929
+[epoch 47] val hole-L1=0.2300 hole-PSNR=16.40
+epoch 48 step 0/44 g_loss=0.9681 l1=0.0190 perc=0.4955 adv=0.9034 fm=0.1923
+[epoch 48] val hole-L1=0.0926 hole-PSNR=23.21
+epoch 49 step 0/44 g_loss=1.0498 l1=0.0211 perc=0.5452 adv=0.9315 fm=0.2000
+[epoch 49] val hole-L1=0.1149 hole-PSNR=21.41
+epoch 50 step 0/44 g_loss=0.9911 l1=0.0194 perc=0.5315 adv=0.8180 fm=0.1838
+[epoch 50] val hole-L1=0.0946 hole-PSNR=23.05
+epoch 51 step 0/44 g_loss=1.0662 l1=0.0227 perc=0.5446 adv=0.8356 fm=0.2114
+[epoch 51] val hole-L1=0.0984 hole-PSNR=22.85
+epoch 52 step 0/44 g_loss=0.9098 l1=0.0219 perc=0.4612 adv=0.7827 fm=0.1508
+[epoch 52] val hole-L1=0.0977 hole-PSNR=22.92
+epoch 53 step 0/44 g_loss=0.9811 l1=0.0239 perc=0.4846 adv=0.6628 fm=0.1914
+[epoch 53] val hole-L1=0.1149 hole-PSNR=21.46
+epoch 54 step 0/44 g_loss=0.9748 l1=0.0206 perc=0.4933 adv=0.9051 fm=0.1845
+[epoch 54] val hole-L1=0.1043 hole-PSNR=22.23
+epoch 55 step 0/44 g_loss=0.9683 l1=0.0198 perc=0.5041 adv=0.9977 fm=0.1667
+[epoch 55] val hole-L1=0.0948 hole-PSNR=23.03
+epoch 56 step 0/44 g_loss=1.0421 l1=0.0224 perc=0.5327 adv=0.9306 fm=0.1920
+[epoch 56] val hole-L1=0.1124 hole-PSNR=21.58
+epoch 57 step 0/44 g_loss=0.9676 l1=0.0212 perc=0.4907 adv=0.9466 fm=0.1703
+[epoch 57] val hole-L1=0.0982 hole-PSNR=22.77
+epoch 58 step 0/44 g_loss=0.9733 l1=0.0212 perc=0.5133 adv=0.7500 fm=0.1731
+[epoch 58] val hole-L1=0.1185 hole-PSNR=21.31
+epoch 59 step 0/44 g_loss=0.9785 l1=0.0190 perc=0.5228 adv=0.7639 fm=0.1892
+[epoch 59] val hole-L1=0.3840 hole-PSNR=12.44
+epoch 60 step 0/44 g_loss=1.2169 l1=0.0291 perc=0.6044 adv=1.0605 fm=0.2152
+[epoch 60] val hole-L1=0.0979 hole-PSNR=22.88
+epoch 61 step 0/44 g_loss=0.9887 l1=0.0198 perc=0.5224 adv=0.7300 fm=0.1950
+[epoch 61] val hole-L1=0.1354 hole-PSNR=20.31
+epoch 62 step 0/44 g_loss=0.9949 l1=0.0216 perc=0.5093 adv=0.6860 fm=0.2007
+[epoch 62] val hole-L1=0.2223 hole-PSNR=16.71
+epoch 63 step 0/44 g_loss=1.0056 l1=0.0204 perc=0.5407 adv=0.6250 fm=0.1980
+[epoch 63] val hole-L1=0.1069 hole-PSNR=22.21
+epoch 64 step 0/44 g_loss=0.9939 l1=0.0212 perc=0.5121 adv=0.9569 fm=0.1743
+[epoch 64] val hole-L1=0.0903 hole-PSNR=23.43
+epoch 65 step 0/44 g_loss=0.9693 l1=0.0227 perc=0.4952 adv=0.7306 fm=0.1739
+[epoch 65] val hole-L1=0.0998 hole-PSNR=22.67
+epoch 66 step 0/44 g_loss=1.0860 l1=0.0264 perc=0.5698 adv=0.6236 fm=0.1898
+[epoch 66] val hole-L1=0.2094 hole-PSNR=16.87
+epoch 67 step 0/44 g_loss=0.9408 l1=0.0206 perc=0.4800 adv=0.8622 fm=0.1683
+[epoch 67] val hole-L1=0.3696 hole-PSNR=12.66
+epoch 68 step 0/44 g_loss=1.0457 l1=0.0223 perc=0.5590 adv=0.7180 fm=0.1920
+[epoch 68] val hole-L1=0.0916 hole-PSNR=23.31
+epoch 69 step 0/44 g_loss=0.9182 l1=0.0198 perc=0.4686 adv=0.9351 fm=0.1581
+[epoch 69] val hole-L1=0.1452 hole-PSNR=19.80
+epoch 70 step 0/44 g_loss=1.0808 l1=0.0280 perc=0.5490 adv=0.6876 fm=0.1830
+[epoch 70] val hole-L1=0.0930 hole-PSNR=23.16
+epoch 71 step 0/44 g_loss=0.9243 l1=0.0181 perc=0.5036 adv=0.6497 fm=0.1751
+[epoch 71] val hole-L1=0.1050 hole-PSNR=22.25
+epoch 72 step 0/44 g_loss=1.1137 l1=0.0309 perc=0.5410 adv=0.7149 fm=0.1920
+[epoch 72] val hole-L1=0.0948 hole-PSNR=23.06
+epoch 73 step 0/44 g_loss=0.9477 l1=0.0181 perc=0.4933 adv=1.0009 fm=0.1730
+[epoch 73] val hole-L1=0.2262 hole-PSNR=16.55
+epoch 74 step 0/44 g_loss=0.8760 l1=0.0178 perc=0.4583 adv=0.7660 fm=0.1626
+[epoch 74] val hole-L1=0.0939 hole-PSNR=23.13
+epoch 75 step 0/44 g_loss=1.0230 l1=0.0227 perc=0.5306 adv=0.8223 fm=0.1832
+[epoch 75] val hole-L1=0.1087 hole-PSNR=22.09
+epoch 76 step 0/44 g_loss=0.9720 l1=0.0213 perc=0.4988 adv=0.9008 fm=0.1702
+[epoch 76] val hole-L1=0.0946 hole-PSNR=23.16
+epoch 77 step 0/44 g_loss=0.9856 l1=0.0225 perc=0.4856 adv=1.0525 fm=0.1696
+[epoch 77] val hole-L1=0.0921 hole-PSNR=23.31
+epoch 78 step 0/44 g_loss=0.9517 l1=0.0204 perc=0.4865 adv=0.9412 fm=0.1673
+[epoch 78] val hole-L1=0.0940 hole-PSNR=23.06
+epoch 79 step 0/44 g_loss=1.0221 l1=0.0210 perc=0.5269 adv=1.0478 fm=0.1802
+[epoch 79] val hole-L1=0.0914 hole-PSNR=23.28
+epoch 80 step 0/44 g_loss=0.9068 l1=0.0179 perc=0.4737 adv=0.8608 fm=0.1677
+Traceback (most recent call last):
+  File "/workspace/code/skin-disease-diffusion/hands/train_inpainter.py", line 229, in <module>
+    main()
+  File "/workspace/code/skin-disease-diffusion/hands/train_inpainter.py", line 185, in main
+    logs = {"l1": l1.item()}
+                  ^^^^^^^^^
+KeyboardInterrupt

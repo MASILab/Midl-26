@@ -1,0 +1,477 @@
+RUN COMPARISON FROM SAVED INFERENCE OUTPUTS
+Splits computed: test (pooled columns are unprefixed; per-split columns use a "<split>__" prefix).
+The category wins below are read off: pooled test.
+No re-inference: pixel metrics come from the saved recon/ and base/ PNGs,
+codes from latents/*.npz, and the pigmentation swap from a decode-only pass.
+
+Lesion removal = base (pseudo-healthy output) vs healthy_reference, the
+pixel-aligned clean counterpart of each diseased patch. Inside-lesion
+variants are mask-weighted; whole-image variants also expose leakage,
+since ground truth and input agree exactly outside the mask.
+DICE thresholds |input - base| per image with Otsu and scores it against
+the annotation. FID compares baseline outputs with their paired references.
+Probes are out-of-fold, grouped by patient_id, fitted on the evaluated rows
+themselves; the train split is not used. Pigmentation swap error is the
+distance between the SWAPPED OUTPUT tone and the DONOR image tone, over
+non-lesion pixels, in RGB and in CIELAB (CIEDE2000, plus ITA).
+base/recon come from a float decode of the saved latents when a
+checkpoint is available, and from the saved 8-bit PNGs under --no_swap;
+the input image, reference and mask are always the 8-bit dataset files.
+This pooled analysis is retrospective model selection, not an untouched
+test estimate.
+
+LPIPS backbone: alex (spatial map, mask-weighted inside lesion).
+FID Inception backend: pytorch_fid.
+try7: residual metrics from a float decode of the saved latents; decode vs saved PNG L1 = 0.000980.
+try7_base: residual metrics from a float decode of the saved latents; decode vs saved PNG L1 = 0.000980.
+lama_patch_zero: residual metrics read from 8-bit PNGs (--no_swap).
+lama_patch_guided: residual metrics read from 8-bit PNGs (--no_swap).
+lama_whole: residual metrics read from 8-bit PNGs (--no_swap).
+cgddi_whole: residual metrics read from 8-bit PNGs (--no_swap).
+[note] healthy residual usage is below one 8-bit step (1/255) for try7, try7_base: the healthy residual is smaller than PNG resolution, so residual selectivity and residual dependence are only meaningful from the float decode, not from the saved PNGs.
+
+Metrics outside the categories below are reported but take no part in the category wins.
+
+LPIPS inside lesion: lama_whole  (lpips_inside_lesion=0.245398)
+L1 inside lesion: lama_whole  (l1_inside_lesion=0.032358)
+Gram matrix inside lesion: lama_whole  (gram_inside_lesion=0.145198)
+LPIPS whole image: lama_whole  (lpips_image=0.159256)
+L1 whole image: lama_whole  (l1_image=0.019638)
+Gram matrix whole image: lama_whole  (gram_image=0.087273)
+GMSD inside lesion: try7  (gmsd_inside_lesion=0.070280)
+GMSD whole image: try7  (gmsd_image=0.057892)
+Modified Hausdorff inside lesion: lama_whole  (mhd_inside_lesion=0.555531)
+Modified Hausdorff outside lesion: lama_whole  (mhd_outside_lesion=0.029404)
+DICE on input-output diff: lama_whole  (dice_input_base=0.656802)
+FID baseline vs real references: lama_whole  (fid_base_vs_reference=42.537745)
+Pigmentation swap RGB tone error: try7_base  (pig_swap_rgb_error=0.017972)
+Pigmentation swap CIELAB error: try7_base  (pig_swap_lab_de2000=2.494676)
+Disease discrimination: try7  (disease_probe_auc=0.999944)
+Pigmentation leakage (chance proximity): try7  (pig_leakage_distance=0.415397)
+Residual selectivity: try7  (residual_selectivity_ratio=301.235481)
+
+CATEGORY WINS (descriptive; categories are correlated):
+  lama_whole: 10 / 17
+  try7: 5 / 17
+  try7_base: 2 / 17
+  lama_patch_zero: 0 / 17
+  lama_patch_guided: 0 / 17
+  cgddi_whole: 0 / 17
+
+ALL METRICS PER RUN:
+
+try7  (/workspace-global/experiments/try7_nooverlap)
+  checkpoint: /workspace-2/experiments/hands_pigrec_try7/best_pig.pt
+  epoch: 199
+  splits: test
+  splits_requested: test
+  n: 1875
+  n_healthy: 1313
+  n_diseased: 562
+  lpips_inside_lesion: 0.273982
+  l1_inside_lesion: 0.044123
+  gram_inside_lesion: 0.294926
+  gmsd_inside_lesion: 0.070280
+  lpips_image: 0.208265
+  l1_image: 0.040350
+  gram_image: 0.271212
+  gmsd_image: 0.057892
+  mhd_inside_lesion: 2.493065
+  mhd_outside_lesion: 0.172232
+  n_paired_reference: 562
+  dice_input_base: 0.580914
+  dice_threshold_mean: 0.064746
+  n_dice: 562
+  disease_residual_localization: 1.469562
+  disease_residual_inside_mean: 0.046390
+  disease_residual_outside_mean: 0.031567
+  healthy_residual_usage: 0.000134
+  diseased_residual_usage: 0.040299
+  residual_selectivity_ratio: 301.235481
+  fid_base_vs_reference: 159.391160
+  fid_n: 562
+  recon_l1_all: 0.024187
+  recon_psnr_all: 29.472594
+  recon_l1_healthy: 0.021580
+  recon_l1_diseased: 0.030278
+  base_l1_healthy: 0.021574
+  healthy_residual_dependence: -0.000006
+  healthy_residual_dependence_abs: 0.000006
+  healthy_red_shift: 0.000021
+  diseased_red_shift: -0.032167
+  pig_consistency_cosine: 0.860122
+  pig_consistency_n: 1875
+  decode_vs_png_recon_l1: 0.000980
+  decode_vs_png_base_l1: 0.000980
+  healthy_residual_usage_below_quant: True
+  pig_probe_auc: 0.915397
+  pig_probe_auc_pooled: 0.915397
+  disease_probe_auc: 0.999944
+  disease_probe_auc_pooled: 0.999961
+  texture_probe_auc: 0.607712
+  texture_probe_auc_pooled: 0.770853
+  pig_leakage_distance: 0.415397
+  pig_leakage_distance_pooled: 0.415397
+  disease_pig_probe_gap: 0.084547
+  test__n: 1875
+  test__n_healthy: 1313
+  test__n_diseased: 562
+  test__lpips_inside_lesion: 0.273982
+  test__l1_inside_lesion: 0.044123
+  test__gram_inside_lesion: 0.294926
+  test__gmsd_inside_lesion: 0.070280
+  test__lpips_image: 0.208265
+  test__l1_image: 0.040350
+  test__gram_image: 0.271212
+  test__gmsd_image: 0.057892
+  test__mhd_inside_lesion: 2.493065
+  test__mhd_outside_lesion: 0.172232
+  test__n_paired_reference: 562
+  test__dice_input_base: 0.580914
+  test__dice_threshold_mean: 0.064746
+  test__n_dice: 562
+  test__disease_residual_localization: 1.469562
+  test__disease_residual_inside_mean: 0.046390
+  test__disease_residual_outside_mean: 0.031567
+  test__healthy_residual_usage: 0.000134
+  test__diseased_residual_usage: 0.040299
+  test__residual_selectivity_ratio: 301.235481
+  test__fid_base_vs_reference: 159.391160
+  test__fid_n: 562
+  test__recon_l1_all: 0.024187
+  test__recon_psnr_all: 29.472594
+  test__recon_l1_healthy: 0.021580
+  test__recon_l1_diseased: 0.030278
+  test__base_l1_healthy: 0.021574
+  test__healthy_residual_dependence: -0.000006
+  test__healthy_residual_dependence_abs: 0.000006
+  test__healthy_red_shift: 0.000021
+  test__diseased_red_shift: -0.032167
+  test__pig_consistency_cosine: 0.860122
+  test__pig_consistency_n: 1875
+  test__decode_vs_png_recon_l1: 0.000980
+  test__decode_vs_png_base_l1: 0.000980
+  test__healthy_residual_usage_below_quant: True
+  test__pig_probe_auc: 0.915397
+  test__pig_probe_auc_pooled: 0.915397
+  test__disease_probe_auc: 0.999944
+  test__disease_probe_auc_pooled: 0.999961
+  test__texture_probe_auc: 0.607712
+  test__texture_probe_auc_pooled: 0.770853
+  test__pig_leakage_distance: 0.415397
+  test__pig_leakage_distance_pooled: 0.415397
+  test__disease_pig_probe_gap: 0.084547
+  residual_source: float_decode
+  pig_swap_rgb_error: 0.019244
+  pig_swap_rgb_error_preswap: 0.191114
+  pig_swap_lab_de2000: 2.572015
+  pig_swap_lab_de2000_preswap: 16.889579
+  pig_swap_ita_error_deg: 2.990238
+  pig_swap_n: 512
+  tex_swap_gram_error: 0.394113
+  tex_swap_lpips_error: 0.251468
+  tex_swap_n: 512
+
+try7_base  (/workspace-global/experiments/try7_base_nooverlap)
+  checkpoint: /workspace-2/experiments/hands_pigrec_try7_baseline/best_pig.pt
+  epoch: 164
+  splits: test
+  splits_requested: test
+  n: 1875
+  n_healthy: 1313
+  n_diseased: 562
+  lpips_inside_lesion: 0.280614
+  l1_inside_lesion: 0.044746
+  gram_inside_lesion: 0.295579
+  gmsd_inside_lesion: 0.074579
+  lpips_image: 0.215381
+  l1_image: 0.040661
+  gram_image: 0.276001
+  gmsd_image: 0.062532
+  mhd_inside_lesion: 2.702588
+  mhd_outside_lesion: 0.174261
+  n_paired_reference: 562
+  dice_input_base: 0.574177
+  dice_threshold_mean: 0.065875
+  n_dice: 562
+  disease_residual_localization: 2.023024
+  disease_residual_inside_mean: 0.055612
+  disease_residual_outside_mean: 0.027489
+  healthy_residual_usage: 0.000582
+  diseased_residual_usage: 0.044057
+  residual_selectivity_ratio: 75.658263
+  fid_base_vs_reference: 149.900771
+  fid_n: 562
+  recon_l1_all: 0.027450
+  recon_psnr_all: 28.114795
+  recon_l1_healthy: 0.023399
+  recon_l1_diseased: 0.036916
+  base_l1_healthy: 0.023275
+  healthy_residual_dependence: -0.000123
+  healthy_residual_dependence_abs: 0.000123
+  healthy_red_shift: 0.000120
+  diseased_red_shift: -0.038757
+  pig_consistency_cosine: 0.855511
+  pig_consistency_n: 1875
+  decode_vs_png_recon_l1: 0.000980
+  decode_vs_png_base_l1: 0.000980
+  healthy_residual_usage_below_quant: True
+  pig_probe_auc: 0.925011
+  pig_probe_auc_pooled: 0.925011
+  disease_probe_auc: 0.999756
+  disease_probe_auc_pooled: 0.999978
+  texture_probe_auc: 0.563675
+  texture_probe_auc_pooled: 0.790876
+  pig_leakage_distance: 0.425011
+  pig_leakage_distance_pooled: 0.425011
+  disease_pig_probe_gap: 0.074745
+  test__n: 1875
+  test__n_healthy: 1313
+  test__n_diseased: 562
+  test__lpips_inside_lesion: 0.280614
+  test__l1_inside_lesion: 0.044746
+  test__gram_inside_lesion: 0.295579
+  test__gmsd_inside_lesion: 0.074579
+  test__lpips_image: 0.215381
+  test__l1_image: 0.040661
+  test__gram_image: 0.276001
+  test__gmsd_image: 0.062532
+  test__mhd_inside_lesion: 2.702588
+  test__mhd_outside_lesion: 0.174261
+  test__n_paired_reference: 562
+  test__dice_input_base: 0.574177
+  test__dice_threshold_mean: 0.065875
+  test__n_dice: 562
+  test__disease_residual_localization: 2.023024
+  test__disease_residual_inside_mean: 0.055612
+  test__disease_residual_outside_mean: 0.027489
+  test__healthy_residual_usage: 0.000582
+  test__diseased_residual_usage: 0.044057
+  test__residual_selectivity_ratio: 75.658263
+  test__fid_base_vs_reference: 149.900771
+  test__fid_n: 562
+  test__recon_l1_all: 0.027450
+  test__recon_psnr_all: 28.114795
+  test__recon_l1_healthy: 0.023399
+  test__recon_l1_diseased: 0.036916
+  test__base_l1_healthy: 0.023275
+  test__healthy_residual_dependence: -0.000123
+  test__healthy_residual_dependence_abs: 0.000123
+  test__healthy_red_shift: 0.000120
+  test__diseased_red_shift: -0.038757
+  test__pig_consistency_cosine: 0.855511
+  test__pig_consistency_n: 1875
+  test__decode_vs_png_recon_l1: 0.000980
+  test__decode_vs_png_base_l1: 0.000980
+  test__healthy_residual_usage_below_quant: True
+  test__pig_probe_auc: 0.925011
+  test__pig_probe_auc_pooled: 0.925011
+  test__disease_probe_auc: 0.999756
+  test__disease_probe_auc_pooled: 0.999978
+  test__texture_probe_auc: 0.563675
+  test__texture_probe_auc_pooled: 0.790876
+  test__pig_leakage_distance: 0.425011
+  test__pig_leakage_distance_pooled: 0.425011
+  test__disease_pig_probe_gap: 0.074745
+  residual_source: float_decode
+  pig_swap_rgb_error: 0.017972
+  pig_swap_rgb_error_preswap: 0.190735
+  pig_swap_lab_de2000: 2.494676
+  pig_swap_lab_de2000_preswap: 16.616754
+  pig_swap_ita_error_deg: 3.079760
+  pig_swap_n: 512
+  tex_swap_gram_error: 0.430212
+  tex_swap_lpips_error: 0.271582
+  tex_swap_n: 512
+
+lama_patch_zero  (/workspace-global/experiments/lama_patch_nooverlap)
+  checkpoint: 
+  epoch: 
+  splits: test
+  splits_requested: test
+  run_type: inpaint_external (zero_output)
+  n: 562
+  n_healthy: 0
+  n_diseased: 562
+  lpips_inside_lesion: 0.284871
+  l1_inside_lesion: 0.044467
+  gram_inside_lesion: 0.174386
+  gmsd_inside_lesion: 0.095189
+  lpips_image: 0.191188
+  l1_image: 0.029036
+  gram_image: 0.109803
+  gmsd_image: 0.078529
+  mhd_inside_lesion: 0.622802
+  mhd_outside_lesion: 0.029981
+  n_paired_reference: 562
+  dice_input_base: 0.646304
+  dice_threshold_mean: 0.069715
+  n_dice: 562
+  fid_base_vs_reference: 52.773853
+  fid_n: 562
+  test__n: 562
+  test__n_healthy: 0
+  test__n_diseased: 562
+  test__lpips_inside_lesion: 0.284871
+  test__l1_inside_lesion: 0.044467
+  test__gram_inside_lesion: 0.174386
+  test__gmsd_inside_lesion: 0.095189
+  test__lpips_image: 0.191188
+  test__l1_image: 0.029036
+  test__gram_image: 0.109803
+  test__gmsd_image: 0.078529
+  test__mhd_inside_lesion: 0.622802
+  test__mhd_outside_lesion: 0.029981
+  test__n_paired_reference: 562
+  test__dice_input_base: 0.646304
+  test__dice_threshold_mean: 0.069715
+  test__n_dice: 562
+  test__fid_base_vs_reference: 52.773853
+  test__fid_n: 562
+  residual_source: n/a (external pseudo-healthy run)
+  pig_swap_n: 0
+  tex_swap_n: 0
+
+lama_patch_guided  (/workspace-global/experiments/lama_patch_nooverlap)
+  checkpoint: 
+  epoch: 
+  splits: test
+  splits_requested: test
+  run_type: inpaint_external (guided_output)
+  n: 364
+  n_healthy: 0
+  n_diseased: 364
+  lpips_inside_lesion: 0.285172
+  l1_inside_lesion: 0.045058
+  gram_inside_lesion: 0.174328
+  gmsd_inside_lesion: 0.101855
+  lpips_image: 0.189219
+  l1_image: 0.028707
+  gram_image: 0.107926
+  gmsd_image: 0.083946
+  mhd_inside_lesion: 0.849382
+  mhd_outside_lesion: 0.037678
+  n_paired_reference: 364
+  dice_input_base: 0.626424
+  dice_threshold_mean: 0.071767
+  n_dice: 364
+  fid_base_vs_reference: 58.447801
+  fid_n: 364
+  test__n: 364
+  test__n_healthy: 0
+  test__n_diseased: 364
+  test__lpips_inside_lesion: 0.285172
+  test__l1_inside_lesion: 0.045058
+  test__gram_inside_lesion: 0.174328
+  test__gmsd_inside_lesion: 0.101855
+  test__lpips_image: 0.189219
+  test__l1_image: 0.028707
+  test__gram_image: 0.107926
+  test__gmsd_image: 0.083946
+  test__mhd_inside_lesion: 0.849382
+  test__mhd_outside_lesion: 0.037678
+  test__n_paired_reference: 364
+  test__dice_input_base: 0.626424
+  test__dice_threshold_mean: 0.071767
+  test__n_dice: 364
+  test__fid_base_vs_reference: 58.447801
+  test__fid_n: 364
+  residual_source: n/a (external pseudo-healthy run)
+  pig_swap_n: 0
+  tex_swap_n: 0
+
+lama_whole  (/workspace-global/experiments/lama_whole_hand_patches)
+  checkpoint: 
+  epoch: 
+  splits: test
+  splits_requested: test
+  run_type: inpaint_external (pseudo_healthy_output)
+  n: 562
+  n_healthy: 0
+  n_diseased: 562
+  lpips_inside_lesion: 0.245398
+  l1_inside_lesion: 0.032358
+  gram_inside_lesion: 0.145198
+  gmsd_inside_lesion: 0.088768
+  lpips_image: 0.159256
+  l1_image: 0.019638
+  gram_image: 0.087273
+  gmsd_image: 0.072953
+  mhd_inside_lesion: 0.555531
+  mhd_outside_lesion: 0.029404
+  n_paired_reference: 562
+  dice_input_base: 0.656802
+  dice_threshold_mean: 0.066690
+  n_dice: 562
+  fid_base_vs_reference: 42.537745
+  fid_n: 562
+  test__n: 562
+  test__n_healthy: 0
+  test__n_diseased: 562
+  test__lpips_inside_lesion: 0.245398
+  test__l1_inside_lesion: 0.032358
+  test__gram_inside_lesion: 0.145198
+  test__gmsd_inside_lesion: 0.088768
+  test__lpips_image: 0.159256
+  test__l1_image: 0.019638
+  test__gram_image: 0.087273
+  test__gmsd_image: 0.072953
+  test__mhd_inside_lesion: 0.555531
+  test__mhd_outside_lesion: 0.029404
+  test__n_paired_reference: 562
+  test__dice_input_base: 0.656802
+  test__dice_threshold_mean: 0.066690
+  test__n_dice: 562
+  test__fid_base_vs_reference: 42.537745
+  test__fid_n: 562
+  residual_source: n/a (external pseudo-healthy run)
+  pig_swap_n: 0
+  tex_swap_n: 0
+
+cgddi_whole  (/workspace-global/experiments/cgddi_whole_hand_patches)
+  checkpoint: 
+  epoch: 
+  splits: test
+  splits_requested: test
+  run_type: inpaint_external (pseudo_healthy_output)
+  n: 562
+  n_healthy: 0
+  n_diseased: 562
+  lpips_inside_lesion: 0.495611
+  l1_inside_lesion: 0.088861
+  gram_inside_lesion: 0.309794
+  gmsd_inside_lesion: 0.129714
+  lpips_image: 0.432273
+  l1_image: 0.071032
+  gram_image: 0.274459
+  gmsd_image: 0.117924
+  mhd_inside_lesion: 2.545069
+  mhd_outside_lesion: 0.375000
+  n_paired_reference: 562
+  dice_input_base: 0.583431
+  dice_threshold_mean: 0.118472
+  n_dice: 562
+  fid_base_vs_reference: 124.296145
+  fid_n: 562
+  test__n: 562
+  test__n_healthy: 0
+  test__n_diseased: 562
+  test__lpips_inside_lesion: 0.495611
+  test__l1_inside_lesion: 0.088861
+  test__gram_inside_lesion: 0.309794
+  test__gmsd_inside_lesion: 0.129714
+  test__lpips_image: 0.432273
+  test__l1_image: 0.071032
+  test__gram_image: 0.274459
+  test__gmsd_image: 0.117924
+  test__mhd_inside_lesion: 2.545069
+  test__mhd_outside_lesion: 0.375000
+  test__n_paired_reference: 562
+  test__dice_input_base: 0.583431
+  test__dice_threshold_mean: 0.118472
+  test__n_dice: 562
+  test__fid_base_vs_reference: 124.296145
+  test__fid_n: 562
+  residual_source: n/a (external pseudo-healthy run)
+  pig_swap_n: 0
+  tex_swap_n: 0

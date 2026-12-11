@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/workspace/code/skin-disease-diffusion/hands/train_mfsnet.py", line 18, in <module>
+    import torch
+  File "/usr/local/lib/python3.12/dist-packages/torch/__init__.py", line 415, in <module>
+    _load_global_deps()
+  File "/usr/local/lib/python3.12/dist-packages/torch/__init__.py", line 335, in _load_global_deps
+    _preload_cuda_deps("cuda_nvrtc", "libnvrtc.so.*[0-9]")
+  File "/usr/local/lib/python3.12/dist-packages/torch/__init__.py", line 305, in _preload_cuda_deps
+    ctypes.CDLL(lib_path)
+  File "/usr/lib/python3.12/ctypes/__init__.py", line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

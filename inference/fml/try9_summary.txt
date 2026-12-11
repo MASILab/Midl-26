@@ -1,0 +1,277 @@
+RUN COMPARISON FROM SAVED INFERENCE OUTPUTS
+Splits computed: test (pooled columns are unprefixed; per-split columns use a "<split>__" prefix).
+The category wins below are read off: pooled test.
+No re-inference: pixel metrics come from the saved recon/ and base/ PNGs,
+codes from latents/*.npz, and the pigmentation swap from a decode-only pass.
+
+Lesion removal = base (pseudo-healthy output) vs healthy_reference, the
+pixel-aligned clean counterpart of each diseased patch. Inside-lesion
+variants are mask-weighted; whole-image variants also expose leakage,
+since ground truth and input agree exactly outside the mask.
+DICE thresholds |input - base| per image with Otsu and scores it against
+the annotation. FID compares baseline outputs with their paired references.
+Probes are out-of-fold, grouped by patient_id, fitted on the evaluated rows
+themselves; the train split is not used. Pigmentation swap error is the
+distance between the SWAPPED OUTPUT tone and the DONOR image tone, over
+non-lesion pixels, in RGB and in CIELAB (CIEDE2000, plus ITA).
+base/recon come from a float decode of the saved latents when a
+checkpoint is available, and from the saved 8-bit PNGs under --no_swap;
+the input image, reference and mask are always the 8-bit dataset files.
+This pooled analysis is retrospective model selection, not an untouched
+test estimate.
+
+LPIPS backbone: alex (spatial map, mask-weighted inside lesion).
+FID Inception backend: pytorch_fid.
+try9_nodrop_notcons_last: residual metrics from a float decode of the saved latents; decode vs saved PNG L1 = 0.000981.
+try9_soft_dice_rmmd_last: residual metrics from a float decode of the saved latents; decode vs saved PNG L1 = 0.000980.
+[note] healthy residual usage is below one 8-bit step (1/255) for try9_nodrop_notcons_last, try9_soft_dice_rmmd_last: the healthy residual is smaller than PNG resolution, so residual selectivity and residual dependence are only meaningful from the float decode, not from the saved PNGs.
+
+Metrics outside the categories below are reported but take no part in the category wins.
+
+LPIPS inside lesion: try9_nodrop_notcons_last  (lpips_inside_lesion=0.262727)
+L1 inside lesion: try9_nodrop_notcons_last  (l1_inside_lesion=0.040717)
+Gram matrix inside lesion: try9_nodrop_notcons_last  (gram_inside_lesion=0.273726)
+LPIPS whole image: try9_nodrop_notcons_last  (lpips_image=0.200674)
+L1 whole image: try9_nodrop_notcons_last  (l1_image=0.039170)
+Gram matrix whole image: try9_nodrop_notcons_last  (gram_image=0.256309)
+GMSD inside lesion: try9_nodrop_notcons_last  (gmsd_inside_lesion=0.065504)
+GMSD whole image: try9_nodrop_notcons_last  (gmsd_image=0.053123)
+Modified Hausdorff inside lesion: try9_nodrop_notcons_last  (mhd_inside_lesion=2.404181)
+Modified Hausdorff outside lesion: try9_soft_dice_rmmd_last  (mhd_outside_lesion=0.135279)
+DICE on input-output diff: try9_soft_dice_rmmd_last  (dice_input_base=0.588258)
+FID baseline vs real references: try9_soft_dice_rmmd_last  (fid_base_vs_reference=380.331873)
+Pigmentation swap RGB tone error: try9_nodrop_notcons_last  (pig_swap_rgb_error=0.019091)
+Pigmentation swap CIELAB error: try9_nodrop_notcons_last  (pig_swap_lab_de2000=2.363867)
+Disease discrimination: try9_nodrop_notcons_last  (disease_probe_auc=0.999947)
+Pigmentation leakage (chance proximity): try9_nodrop_notcons_last  (pig_leakage_distance=0.431093)
+Residual selectivity: try9_nodrop_notcons_last  (residual_selectivity_ratio=217.040983)
+
+CATEGORY WINS (descriptive; categories are correlated):
+  try9_nodrop_notcons_last: 14 / 17
+  try9_soft_dice_rmmd_last: 3 / 17
+
+ALL METRICS PER RUN:
+
+try9_nodrop_notcons_last  (/XXXX-31/XXXX-11/XXXX-1/workspace-2/final_paper/hands_inpainting/try9_nodrop_notcons_last_nooverlap)
+  checkpoint: /XXXX-31/XXXX-11/XXXX-1/workspace-2/experiments/hands_pigrec_try9_nodrop_notcons/last.pt
+  epoch: 300
+  splits: test
+  splits_requested: test
+  n: 1875
+  n_healthy: 1313
+  n_diseased: 562
+  lpips_inside_lesion: 0.262727
+  l1_inside_lesion: 0.040717
+  gram_inside_lesion: 0.273726
+  gmsd_inside_lesion: 0.065504
+  lpips_image: 0.200674
+  l1_image: 0.039170
+  gram_image: 0.256309
+  gmsd_image: 0.053123
+  mhd_inside_lesion: 2.404181
+  mhd_outside_lesion: 0.171280
+  n_paired_reference: 562
+  dice_input_base: 0.588089
+  dice_threshold_mean: 0.067973
+  n_dice: 562
+  disease_residual_localization: 1.392484
+  disease_residual_inside_mean: 0.053601
+  disease_residual_outside_mean: 0.038493
+  healthy_residual_usage: 0.000218
+  diseased_residual_usage: 0.047394
+  residual_selectivity_ratio: 217.040983
+  fid_base_vs_reference: 147642835809155409389879104918587436904822919767962603615137743140156725675595845861376.000000
+  fid_n: 562
+  recon_l1_all: 0.023543
+  recon_psnr_all: 29.765759
+  recon_l1_healthy: 0.021468
+  recon_l1_diseased: 0.028391
+  base_l1_healthy: 0.021460
+  healthy_residual_dependence: -0.000008
+  healthy_residual_dependence_abs: 0.000008
+  healthy_red_shift: -0.000254
+  diseased_red_shift: -0.044485
+  pig_consistency_cosine: 0.865855
+  pig_consistency_n: 1875
+  decode_vs_png_recon_l1: 0.000981
+  decode_vs_png_base_l1: 0.000981
+  healthy_residual_usage_below_quant: True
+  pig_probe_auc: 0.931093
+  pig_probe_auc_pooled: 0.931093
+  disease_probe_auc: 0.999947
+  disease_probe_auc_pooled: 0.999972
+  texture_probe_auc: 0.578247
+  texture_probe_auc_pooled: 0.776125
+  pig_leakage_distance: 0.431093
+  pig_leakage_distance_pooled: 0.431093
+  disease_pig_probe_gap: 0.068854
+  test__n: 1875
+  test__n_healthy: 1313
+  test__n_diseased: 562
+  test__lpips_inside_lesion: 0.262727
+  test__l1_inside_lesion: 0.040717
+  test__gram_inside_lesion: 0.273726
+  test__gmsd_inside_lesion: 0.065504
+  test__lpips_image: 0.200674
+  test__l1_image: 0.039170
+  test__gram_image: 0.256309
+  test__gmsd_image: 0.053123
+  test__mhd_inside_lesion: 2.404181
+  test__mhd_outside_lesion: 0.171280
+  test__n_paired_reference: 562
+  test__dice_input_base: 0.588089
+  test__dice_threshold_mean: 0.067973
+  test__n_dice: 562
+  test__disease_residual_localization: 1.392484
+  test__disease_residual_inside_mean: 0.053601
+  test__disease_residual_outside_mean: 0.038493
+  test__healthy_residual_usage: 0.000218
+  test__diseased_residual_usage: 0.047394
+  test__residual_selectivity_ratio: 217.040983
+  test__fid_base_vs_reference: 147642835809155409389879104918587436904822919767962603615137743140156725675595845861376.000000
+  test__fid_n: 562
+  test__recon_l1_all: 0.023543
+  test__recon_psnr_all: 29.765759
+  test__recon_l1_healthy: 0.021468
+  test__recon_l1_diseased: 0.028391
+  test__base_l1_healthy: 0.021460
+  test__healthy_residual_dependence: -0.000008
+  test__healthy_residual_dependence_abs: 0.000008
+  test__healthy_red_shift: -0.000254
+  test__diseased_red_shift: -0.044485
+  test__pig_consistency_cosine: 0.865855
+  test__pig_consistency_n: 1875
+  test__decode_vs_png_recon_l1: 0.000981
+  test__decode_vs_png_base_l1: 0.000981
+  test__healthy_residual_usage_below_quant: True
+  test__pig_probe_auc: 0.931093
+  test__pig_probe_auc_pooled: 0.931093
+  test__disease_probe_auc: 0.999947
+  test__disease_probe_auc_pooled: 0.999972
+  test__texture_probe_auc: 0.578247
+  test__texture_probe_auc_pooled: 0.776125
+  test__pig_leakage_distance: 0.431093
+  test__pig_leakage_distance_pooled: 0.431093
+  test__disease_pig_probe_gap: 0.068854
+  residual_source: float_decode
+  pig_swap_rgb_error: 0.019091
+  pig_swap_rgb_error_preswap: 0.190496
+  pig_swap_lab_de2000: 2.363867
+  pig_swap_lab_de2000_preswap: 16.733656
+  pig_swap_ita_error_deg: 3.347829
+  pig_swap_n: 512
+  tex_swap_gram_error: 0.384619
+  tex_swap_lpips_error: 0.254186
+  tex_swap_n: 512
+
+try9_soft_dice_rmmd_last  (/XXXX-31/XXXX-11/XXXX-1/workspace-2/final_paper/hands_inpainting/try9_soft_dice_rmmd_last_nooverlap)
+  checkpoint: /XXXX-31/XXXX-11/XXXX-1/workspace-2/experiments/hands_pigrec_try9_soft_dice_rmmd/last.pt
+  epoch: 250
+  splits: test
+  splits_requested: test
+  n: 1875
+  n_healthy: 1313
+  n_diseased: 562
+  lpips_inside_lesion: 0.293479
+  l1_inside_lesion: 0.061762
+  gram_inside_lesion: 0.285705
+  gmsd_inside_lesion: 0.073512
+  lpips_image: 0.218535
+  l1_image: 0.045580
+  gram_image: 0.257886
+  gmsd_image: 0.059750
+  mhd_inside_lesion: 2.629974
+  mhd_outside_lesion: 0.135279
+  n_paired_reference: 562
+  dice_input_base: 0.588258
+  dice_threshold_mean: 0.054359
+  n_dice: 562
+  disease_residual_localization: 2.146759
+  disease_residual_inside_mean: 0.030387
+  disease_residual_outside_mean: 0.014155
+  healthy_residual_usage: 0.000260
+  diseased_residual_usage: 0.023717
+  residual_selectivity_ratio: 91.361106
+  fid_base_vs_reference: 380.331873
+  fid_n: 562
+  recon_l1_all: 0.023519
+  recon_psnr_all: 29.337883
+  recon_l1_healthy: 0.020670
+  recon_l1_diseased: 0.030175
+  base_l1_healthy: 0.020632
+  healthy_residual_dependence: -0.000038
+  healthy_residual_dependence_abs: 0.000038
+  healthy_red_shift: 0.000166
+  diseased_red_shift: -0.002655
+  pig_consistency_cosine: 0.872291
+  pig_consistency_n: 1875
+  decode_vs_png_recon_l1: 0.000980
+  decode_vs_png_base_l1: 0.000980
+  healthy_residual_usage_below_quant: True
+  pig_probe_auc: 0.961368
+  pig_probe_auc_pooled: 0.961368
+  disease_probe_auc: 0.999821
+  disease_probe_auc_pooled: 0.999963
+  texture_probe_auc: 0.687262
+  texture_probe_auc_pooled: 0.787465
+  pig_leakage_distance: 0.461368
+  pig_leakage_distance_pooled: 0.461368
+  disease_pig_probe_gap: 0.038453
+  test__n: 1875
+  test__n_healthy: 1313
+  test__n_diseased: 562
+  test__lpips_inside_lesion: 0.293479
+  test__l1_inside_lesion: 0.061762
+  test__gram_inside_lesion: 0.285705
+  test__gmsd_inside_lesion: 0.073512
+  test__lpips_image: 0.218535
+  test__l1_image: 0.045580
+  test__gram_image: 0.257886
+  test__gmsd_image: 0.059750
+  test__mhd_inside_lesion: 2.629974
+  test__mhd_outside_lesion: 0.135279
+  test__n_paired_reference: 562
+  test__dice_input_base: 0.588258
+  test__dice_threshold_mean: 0.054359
+  test__n_dice: 562
+  test__disease_residual_localization: 2.146759
+  test__disease_residual_inside_mean: 0.030387
+  test__disease_residual_outside_mean: 0.014155
+  test__healthy_residual_usage: 0.000260
+  test__diseased_residual_usage: 0.023717
+  test__residual_selectivity_ratio: 91.361106
+  test__fid_base_vs_reference: 380.331873
+  test__fid_n: 562
+  test__recon_l1_all: 0.023519
+  test__recon_psnr_all: 29.337883
+  test__recon_l1_healthy: 0.020670
+  test__recon_l1_diseased: 0.030175
+  test__base_l1_healthy: 0.020632
+  test__healthy_residual_dependence: -0.000038
+  test__healthy_residual_dependence_abs: 0.000038
+  test__healthy_red_shift: 0.000166
+  test__diseased_red_shift: -0.002655
+  test__pig_consistency_cosine: 0.872291
+  test__pig_consistency_n: 1875
+  test__decode_vs_png_recon_l1: 0.000980
+  test__decode_vs_png_base_l1: 0.000980
+  test__healthy_residual_usage_below_quant: True
+  test__pig_probe_auc: 0.961368
+  test__pig_probe_auc_pooled: 0.961368
+  test__disease_probe_auc: 0.999821
+  test__disease_probe_auc_pooled: 0.999963
+  test__texture_probe_auc: 0.687262
+  test__texture_probe_auc_pooled: 0.787465
+  test__pig_leakage_distance: 0.461368
+  test__pig_leakage_distance_pooled: 0.461368
+  test__disease_pig_probe_gap: 0.038453
+  residual_source: float_decode
+  pig_swap_rgb_error: 0.021430
+  pig_swap_rgb_error_preswap: 0.192113
+  pig_swap_lab_de2000: 2.712741
+  pig_swap_lab_de2000_preswap: 16.751300
+  pig_swap_ita_error_deg: 4.111586
+  pig_swap_n: 512
+  tex_swap_gram_error: 0.395860
+  tex_swap_lpips_error: 0.261233
+  tex_swap_n: 512

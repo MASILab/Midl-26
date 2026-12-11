@@ -1,0 +1,5 @@
+b1418_s1 seed1: val 0.7995 test 0.7605 auprc 0.6497 (best_ep 1)
+b1418_s2 seed2: val 0.7819 test 0.8039 auprc 0.7078 (best_ep 16)
+b1418_s3 seed3: val 0.8053 test 0.7968 auprc 0.7287 (best_ep 11)
+noaug_s1 seed1: val 0.8093 test 0.8155 auprc 0.7519 (best_ep 11)
+SEEDCHK_DONE

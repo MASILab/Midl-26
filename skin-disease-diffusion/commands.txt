@@ -1,0 +1,25 @@
+#best epoch is saved, but i am setting high num epochs to be generous 
+# TRAIN ONLY ON HEALTHY PATCHES (so it learns how to infill healthy)
+cd /workspace/code/skin-disease-diffusion/hands 
+python train_inpainter.py --data_root /workspace/dataset/hands_fake_disease \
+    --out /workspace-2/experiments/hands_lama_inpaint --patches healthy --size 256 --batch_size 128 --epochs 200  > lama_proper.txt 2>&1
+
+cd /workspace/code/skin-disease-diffusion/hands 
+python train_mfsnet.py --data_root /workspace/dataset/hands_fake_disease \
+    --out /workspace-2/experiments/hands_mfsnet_seg --batchsize 128 --epoch 100  > mfsnet.txt 2>&1
+
+# final infernece
+cd /workspace/code/skin-disease-diffusion/hands 
+python eval_inpaint.py --mfsnet_ckpt /workspace-2/experiments/hands_mfsnet_seg/MFSNet_best.pth \
+--inpainter_ckpt /workspace-2/experiments/hands_lama_inpaint/inpainter_best.pth \
+--out /workspace-2/experiments/hands_pseudo_healthy --splits test val --labels 1
+
+
+cd /workspace/code/inference/analysis
+# MFSNET LEFT TODO COMPARISON RUN
+python -u compare_runs.py \
+  --run mfs_inpaint=/workspace-2/experiments/hands_pseudo_healthy:pseudo_healthy_output \
+  --out /workspace-2/experiments/comparison_mfsnet --splits val test --batch_size 128 --workers 64 \
+  --no_swap  --data_root /workspace/dataset/hands_fake_disease \
+  --device cuda --seed 42  && sync \
+  && runpodctl stop pod 06hufz8jhwrsgd

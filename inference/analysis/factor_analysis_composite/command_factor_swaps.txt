@@ -1,0 +1,54 @@
+# Factor swaps (pigmentation / texture / disease) for the paper: table + figures per model.
+# See the docstring of factor_swaps.py (also the top of summary.txt) for the exact
+# metric definitions.
+source XXXX-27/XXXX-1/XXXX-30/bin/activate
+
+BASE=XXXX-27/XXXX-1/XXXX-18
+INF=$BASE/inference
+DATA=/XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease
+VIS=XXXX-27/XXXX-1/visuals/compare_3
+
+CK_MIN=/XXXX-31/XXXX-11/XXXX-1/oct_NIH/try4_unsupervised/minimal_with_lpips/best_auc.pt
+# tcons_lesion excluded: its checkpoints were overwritten by a restarted run
+CK_POOL=/XXXX-31/XXXX-11/XXXX-1/workspace-2/gvhd_experiments/tcons_lesion_pooled_dis/best_auroc.pt
+CK_T9=/XXXX-31/XXXX-11/XXXX-1/workspace-2/gvhd_experiments/try9_nodrop/best_auroc.pt
+CK_T9_
+INF_MIN=$VIS/minimal_lpips/inference
+INF_POOL=$VIS/tcons_lesion_pooled/inference
+INF_T9=$VIS/try9_nodrop/inference
+
+# --- 1. inference for all three models (test split) -------------------------
+# vae_inference.py finds the right model.py by itself if --model_script does not
+# fit the checkpoint, and writes the one it used to config.json.
+# --resume skips anything already done.
+cd $INF
+CUDA_VISIBLE_DEVICES=1 python -u vae_inference.py --ckpt $CK_MIN \
+  --model_script $BASE/try7/model.py --data-root $DATA --out $INF_MIN \
+  --splits test --batch-size 1000 --workers 8 --device auto --seed 42 --resume
+CUDA_VISIBLE_DEVICES=1 python -u vae_inference.py --ckpt $CK_POOL \
+  --model_script $BASE/try7/model.py --data-root $DATA --out $INF_POOL \
+  --splits test --batch-size 1000 --workers 8 --device auto --seed 42 --resume
+CUDA_VISIBLE_DEVICES=1 python -u vae_inference.py --ckpt $CK_T9 \
+  --model_script $BASE/try9/model.py --data-root $DATA --out $INF_T9 \
+  --splits test --batch-size 1000 --workers 8 --device auto --seed 42 --resume
+
+# --- 2. factor swaps on the TEST split ----------------------------------------
+# One pair per recipient, so the most pairs per swap = the number of test patches
+# that can be recipients (healthy + diseased with a mask; ~1049 in the local
+# metadata copy, 9 patients). --pairs 5000 simply means "all of them"; the log
+# prints how many each swap really got. Same pairs for every model (sampled from
+# the first --run). Check the "[name] epoch N" lines: a small N means
+# best_auroc.pt is an early, barely trained checkpoint.
+cd $INF/analysis/factor_analysis_composite
+CUDA_VISIBLE_DEVICES=1 python -u factor_swaps.py \
+  --run minimal_lpips=$INF_MIN \
+  --run tcons_lesion_pooled=$INF_POOL \
+  --run try9_nodrop=$INF_T9 \
+  --out $VIS/factor_swaps \
+  --splits test --pairs 5000 --min_ita_gap 10 --fig_rows 3 --gallery_n 10 \
+  2>&1 | tee $VIS/factor_swaps.log
+
+# --- 3. LaTeX table per model (from step 2's summary.csv) ----------------------
+for RUN in minimal_lpips tcons_lesion_pooled try9_nodrop; do
+  python make_swap_table.py --csv $VIS/factor_swaps/summary.csv --run $RUN
+done

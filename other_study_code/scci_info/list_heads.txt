@@ -1,0 +1,20 @@
+== /XXXX-31/XXXX-11/XXXX-5/scci/gvhd_train.csv (5031 lines)
+name,patient_id,split,label,source
+/XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease/NIH-000008_upper_trunk/NIH-000008_upper_00155.png,NIH-000008,train,0,labeled
+/XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease/NIH-000008_upper_trunk/NIH-000008_upper_00156.png,NIH-000008,train,0,labeled
+/XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease/NIH-000008_upper_trunk/NIH-000008_upper_00157.png,NIH-000008,train,0,labeled
+== /XXXX-31/XXXX-11/XXXX-5/scci/gvhd_train_rel.csv (5031 lines)
+name,patient_id,split,label,source
+NIH-000008_upper_trunk/NIH-000008_upper_00155.png,NIH-000008,train,0,labeled
+NIH-000008_upper_trunk/NIH-000008_upper_00156.png,NIH-000008,train,0,labeled
+NIH-000008_upper_trunk/NIH-000008_upper_00157.png,NIH-000008,train,0,labeled
+== /XXXX-31/XXXX-11/XXXX-5/comparison_midl/scci_gvhd/experiment/gvhd_latents/latents/fnames.txt (5032 lines)
+# Extracted at epoch -1 at time Mon Nov 23 16:46:17 2026
+# compress_global: True, compress_local: False, save_local: False
+NIH-000008_upper_trunk/NIH-000008_upper_00155.png
+NIH-000008_upper_trunk/NIH-000008_upper_00156.png
+== /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_unlabelled_patches/XXXX-34 (4225 lines)
+set_id,image,label,mask,patient_id,body_region,source_photo,source_mask,patch_x,patch_y,split,has_annotation,erythema_fraction,skin_fraction,source_skin_mask,patch_size
+NIH-000024_arm,NIH-000024_arm/NIH-000024_033_DSC_0847_1f7b392dde10_x655_y933_p256.png,,,NIH-000024,arm,/XXXX-31/XXXX-11/jongyeon/data/NIHdata/photo/NIH-000024/NIH-000024_033_DSC_0847.jpg,,655,933,train,0,,1.0,/XXXX-31/XXXX-11/jongyeon/data/NIHdata/skin_mask_all/NIH-000024/NIH-000024_033_DSC_0847.png,256
+NIH-000024_arm,NIH-000024_arm/NIH-000024_033_DSC_0847_1f7b392dde10_x740_y1080_p256.png,,,NIH-000024,arm,/XXXX-31/XXXX-11/jongyeon/data/NIHdata/photo/NIH-000024/NIH-000024_033_DSC_0847.jpg,,740,1080,train,0,,1.0,/XXXX-31/XXXX-11/jongyeon/data/NIHdata/skin_mask_all/NIH-000024/NIH-000024_033_DSC_0847.png,256
+NIH-000024_arm,NIH-000024_arm/NIH-000024_033_DSC_0847_1f7b392dde10_x855_y965_p256.png,,,NIH-000024,arm,/XXXX-31/XXXX-11/jongyeon/data/NIHdata/photo/NIH-000024/NIH-000024_033_DSC_0847.jpg,,855,965,train,0,,1.0,/XXXX-31/XXXX-11/jongyeon/data/NIHdata/skin_mask_all/NIH-000024/NIH-000024_033_DSC_0847.png,256

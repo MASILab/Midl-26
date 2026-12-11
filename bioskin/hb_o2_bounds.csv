@@ -1,0 +1,2 @@
+hb_min,o2_min,pass_rate,passes,trials,patches,patients,wilson_low,wilson_high,patches_with_rate_at_least_target,patch_mean_pass_rate
+0.8,0.775,0.8333333333333334,30,36,21,7,0.6810888526532568,0.9212965937143589,17,0.8095238095238095

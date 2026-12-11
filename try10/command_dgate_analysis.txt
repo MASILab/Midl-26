@@ -1,0 +1,139 @@
+# After the two GVHD runs in try10/experiments_dgate.txt finish: inference, factor swaps,
+# automatic choice of the best-disentangling config, then the final hands run with it,
+# then its hands inference + comparison against LaMa (single patch, whole hand) and cgDDI.
+#   try10_soft_dice_rmmd          run 1 (old deconv decoder): the incumbent / guard reference
+#   try10_dcon_zdgate             G1: dense dcon + mask gradient into Z_d
+#   try10_dcon_zdgate_maskgate    G2: G1 + gate trained only by the gate / mask losses
+#   try9_soft_dice_rmmd           context only (listed first: it fixes the swap pairs, so
+#                                 they are the same pairs as in the earlier table)
+# Run after both trainings have finished (each log ends at epoch 200 or an early stop).
+# The try9 / run 1 / run 2 / run 2.5 inference is reused from command_gvhd_analysis.txt
+# (same $OUT); step 0 stops if any of it is missing.
+set -euo pipefail          # stop at the first failing step
+source XXXX-27/XXXX-1/XXXX-30/bin/activate
+
+BASE=XXXX-27/XXXX-1/XXXX-18
+INF=$BASE/inference
+FA=$INF/analysis/factor_analysis_composite
+DATA=/XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease
+RUNDIR=/XXXX-31/XXXX-11/XXXX-1/workspace-2/try10
+OUT=XXXX-27/XXXX-1/visuals/try10_gvhd
+REF=$OUT/try9_soft_dice_rmmd/inference                                     # try9 soft_dice_rmmd
+G1=soft_dice_rmmd_dcon_zdgate_resize
+G2=soft_dice_rmmd_dcon_zdgate_maskgate_resize
+SWAPS=$OUT/factor_swaps_dgate
+export CUDA_VISIBLE_DEVICES=1
+
+# --- 0. inputs exist ----------------------------------------------------------------------
+ls $RUNDIR/$G1/best_auroc.pt $RUNDIR/$G2/best_auroc.pt \
+   $RUNDIR/soft_dice_rmmd/config.json $RUNDIR/$G1/config.json $RUNDIR/$G2/config.json
+ls $REF/config.json $OUT/soft_dice_rmmd/inference/config.json \
+   $OUT/soft_dice_rmmd_no_injection/inference/config.json \
+   $OUT/soft_dice_rmmd_dis_grad/inference/config.json
+
+# --- 1. inference on the test split (best_auroc.pt, same settings as the other runs) -----
+# Check the "[name] epoch N" line each prints: a small N means an early checkpoint.
+# The model is rebuilt from the checkpoint's own args (resize decoder, gate flag).
+cd $INF
+for RUN in $G1 $G2; do
+  python -u vae_inference.py --ckpt $RUNDIR/$RUN/best_auroc.pt \
+    --model_script $BASE/try10/model.py --data-root $DATA --out $OUT/$RUN/inference \
+    --splits test --batch-size 200 --workers 8 --device auto --seed 42 --resume
+done
+
+# --- 2. latent plots and swap grids for G1 and G2 (test only) -----------------------------
+for RUN in $G1 $G2; do
+  python $INF/swaps/inference_plot_latents.py \
+    --inference_dir $OUT/$RUN/inference --splits test
+  python $INF/swaps/inference_swap.py \
+    --inference_dir $OUT/$RUN/inference --split test --n 20
+done
+
+# --- 3. unpaired evaluation, same folder as before ---------------------------------------
+# --resume reuses the four earlier runs' metrics.json, so only G1 and G2 are evaluated;
+# summary.txt is rewritten with all six.
+cd $FA
+python -u eval_unpaired.py \
+  --run try9_soft_dice_rmmd=$REF \
+  --run try10_soft_dice_rmmd=$OUT/soft_dice_rmmd/inference \
+  --run try10_no_injection=$OUT/soft_dice_rmmd_no_injection/inference \
+  --run try10_dis_grad=$OUT/soft_dice_rmmd_dis_grad/inference \
+  --run try10_dcon_zdgate=$OUT/$G1/inference \
+  --run try10_dcon_zdgate_maskgate=$OUT/$G2/inference \
+  --out $OUT/evaluation --resume \
+  2>&1 | tee $OUT/eval_dgate.log
+
+# --- 4. factor swaps: new folder (the earlier $OUT/factor_swaps is left as it is) ---------
+python -u factor_swaps.py \
+  --run try9_soft_dice_rmmd=$REF \
+  --run try10_soft_dice_rmmd=$OUT/soft_dice_rmmd/inference \
+  --run try10_dcon_zdgate=$OUT/$G1/inference \
+  --run try10_dcon_zdgate_maskgate=$OUT/$G2/inference \
+  --out $SWAPS \
+  --splits test --pairs 5000 --min_ita_gap 10 --fig_rows 3 --gallery_n 10 \
+  2>&1 | tee $OUT/factor_swaps_dgate.log
+for RUN in try9_soft_dice_rmmd try10_soft_dice_rmmd try10_dcon_zdgate try10_dcon_zdgate_maskgate; do
+  python make_swap_table.py --csv $SWAPS/summary.csv --run $RUN
+done
+
+# --- 5. pick the config: lowest disease leak index that passes the guards; if a simpler ---
+# config is within noise of it, the simpler one (rules: top of select_config.py).
+# Writes $SWAPS/selection/selection.txt, selection.csv and hands_command.sh.
+python -u select_config.py \
+  --swaps $SWAPS --reference try10_soft_dice_rmmd \
+  --candidate try10_soft_dice_rmmd=$RUNDIR/soft_dice_rmmd \
+  --candidate try10_dcon_zdgate=$RUNDIR/$G1 \
+  --candidate try10_dcon_zdgate_maskgate=$RUNDIR/$G2 \
+  --gpu 1 \
+  2>&1 | tee $OUT/selection_dgate.log
+
+cat $OUT/evaluation/summary.txt $SWAPS/summary.txt $SWAPS/selection/selection.txt
+
+# --- 6. final experiment: hands with the chosen config ------------------------------------
+# hands_command.sh = the chosen run's config.json on hands_fake_disease, 250 epochs, no
+# unlabeled set, resize decoder. Read it first (it is printed at the end of
+# selection.txt). Same environment as everything else.
+bash $SWAPS/selection/hands_command.sh
+
+# --- 7. hands: inference + comparison with the usual baselines ----------------------------
+# Same setup as the try9 hands comparison (try9/experiments.txt): best_pig.pt, the
+# no-overlap hands test set, compare_runs.py. Baselines: LaMa single patch (zero and
+# guided), LaMa whole hand, cgDDI whole hand. They are NOT recomputed: their cached rows
+# are copied from comparison_nooverlap/_cache (a baseline with no cached row is computed
+# once). Own output folder; comparison_nooverlap is left as it is.
+IT=/XXXX-31/XXXX-11/XXXX-1/workspace-2/inpaint_test_info
+GX=$IT/experiments
+FD=$IT/dataset/hands_fake_disease_nooverlap
+HRUN=$SWAPS/selection/hands_run.json
+HNAME=$(python -c "import json; print(json.load(open('$HRUN'))['name'])")
+HOUT=$(python -c "import json; print(json.load(open('$HRUN'))['out'])")
+HINF=$GX/try10_${HNAME}_nooverlap
+CMP=$GX/comparison_nooverlap_try10_dgate
+ls $HOUT/best_pig.pt $FD/XXXX-34
+
+cd $INF                     # --resume: patches already inferred are skipped
+python -u vae_inference.py --ckpt $HOUT/best_pig.pt \
+  --model_script $BASE/try10/model.py --data-root $FD --out $HINF \
+  --splits test --batch-size 200 --workers 8 --device auto --seed 42 --resume
+
+mkdir -p $CMP/_cache
+for B in lama_patch_zero lama_patch_guided lama_whole cgddi_whole; do
+  SRC=$GX/comparison_nooverlap/_cache/$B.json
+  if [ -f $CMP/_cache/$B.json ]; then :
+  elif [ -f $SRC ]; then cp $SRC $CMP/_cache/
+  else echo "[note] no cached result for $B: computing it once"; fi
+done
+
+cd $INF/analysis
+python -u compare_runs.py \
+  --run try10_${HNAME}=$HINF \
+  --run lama_patch_zero=$GX/lama_patch_nooverlap:zero_output \
+  --run lama_patch_guided=$GX/lama_patch_nooverlap:guided_output \
+  --run lama_whole=$GX/lama_whole_hand_patches:pseudo_healthy_output \
+  --run cgddi_whole=$GX/cgddi_whole_hand_patches:pseudo_healthy_output \
+  --out $CMP \
+  --path_map /workspace-global=$IT \
+  --splits test --batch_size 256 --workers 16 \
+  --swap_pairs 512 --device cuda --seed 42 --resume \
+  2>&1 | tee $CMP.log
+cat $CMP/summary.txt

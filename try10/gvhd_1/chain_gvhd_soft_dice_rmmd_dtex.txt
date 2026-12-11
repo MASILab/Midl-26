@@ -1,0 +1,26 @@
+Starting GVHD spectral analysis (before training)
+Starting GVHD training on GPU 0
+Output directory: /XXXX-31/XXXX-11/XXXX-1/workspace-2/try10/soft_dice_rmmd_dtex
+[upsample] resize, kept from last.pt
+[unlabeled train] kept 3326 patches; dropped 0 for leakage
+[unlabeled val] kept 428 patches; dropped 0 for leakage
+[unlabeled test] kept 470 patches; dropped 0 for leakage
+[resume] last.pt @ epoch 6 (optimizer + best trackers restored); continuing to 200
+XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torchvision/models/_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torchvision/models/_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+[W1204 00:34:19.574494036 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 1637023744, total: 101973491712).
+Starting GVHD spectral analysis (before training)
+Starting GVHD training on GPU 0
+Output directory: /XXXX-31/XXXX-11/XXXX-1/workspace-2/try10/soft_dice_rmmd_dtex
+[upsample] resize, kept from last.pt
+[unlabeled train] kept 3326 patches; dropped 0 for leakage
+[unlabeled val] kept 428 patches; dropped 0 for leakage
+[unlabeled test] kept 470 patches; dropped 0 for leakage
+[resume] last.pt @ epoch 6 (optimizer + best trackers restored); continuing to 200
+XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torchvision/models/_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torchvision/models/_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+[W1204 00:34:38.375614813 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2451570688 bytes (free: 1637023744, total: 101973491712).

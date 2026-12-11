@@ -1,0 +1,506 @@
+[upsample] resize, kept from last.pt
+[unlabeled train] kept 3326 patches; dropped 0 for leakage
+[unlabeled val] kept 428 patches; dropped 0 for leakage
+[unlabeled test] kept 470 patches; dropped 0 for leakage
+[resume] last.pt @ epoch 9 (optimizer + best trackers restored); continuing to 200
+XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torchvision/models/_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torchvision/models/_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+epoch 010 train=5.1072 val=2.5984 psnr=27.99 u_psnr=26.930973246578027 u_change=0.07779800705611706 loc=0.8093542417771231 dice=0.480389856916713 usage=0.0527 lap=0.803 AUROC=0.4806653127635064 cls=0.5134349298477173 rec_lpips=0.22174489378929138 inj_lpips=0.4168825532708849 inj_dice=0.5192079544067383 inj_rate=None pig_con=0.8943920612335206 swap_lpips=0.2087367538894926
+epoch 011 train=5.0894 val=2.5849 psnr=28.06 u_psnr=26.831838374886917 u_change=0.07327738404273987 loc=0.8046712652734027 dice=0.5173002415754664 usage=0.0504 lap=0.788 AUROC=0.482636785786392 cls=0.5052766990661621 rec_lpips=0.21890029966831206 inj_lpips=0.41241892320769175 inj_dice=0.5186277202197483 inj_rate=None pig_con=0.8918236923217774 swap_lpips=0.2094315184014184
+epoch 012 train=5.0661 val=2.5762 psnr=28.35 u_psnr=27.35737978483875 u_change=0.07452637675617423 loc=0.8008356296705508 dice=0.5509258630707508 usage=0.0499 lap=0.805 AUROC=0.4843172883932495 cls=0.49778533577919004 rec_lpips=0.212335786819458 inj_lpips=0.4112593276160104 inj_dice=0.5171664697783334 inj_rate=None pig_con=0.8905262184143067 swap_lpips=0.20879335062844412
+epoch 013 train=5.0462 val=2.5640 psnr=28.44 u_psnr=27.552612001568924 u_change=0.07362186828894275 loc=0.8115041687892603 dice=0.5986063405284732 usage=0.0487 lap=0.805 AUROC=0.4870666619161293 cls=0.4912277293205261 rec_lpips=0.20922118306159973 inj_lpips=0.4061695081847055 inj_dice=0.5145650804042816 inj_rate=None pig_con=0.892409029006958 swap_lpips=0.20881461671420506
+epoch 014 train=5.0288 val=2.5567 psnr=28.59 u_psnr=27.673561090861373 u_change=0.07111749744841031 loc=0.8096941526216767 dice=0.6288729934241828 usage=0.0473 lap=0.800 AUROC=0.4914074654695313 cls=0.48593281626701357 rec_lpips=0.20263627350330352 inj_lpips=0.4059421292373112 inj_dice=0.513911281313215 inj_rate=None pig_con=0.886045331954956 swap_lpips=0.2092858850955963
+epoch 015 train=5.0076 val=2.5257 psnr=28.15 u_psnr=27.343783828287492 u_change=0.0728284338755267 loc=0.8166199083524733 dice=0.5289490147838443 usage=0.0490 lap=0.836 AUROC=0.495659196446598 cls=0.4813495016098022 rec_lpips=0.1949130618572235 inj_lpips=0.40475774237087797 inj_dice=0.519526481628418 inj_rate=None pig_con=0.8895453643798829 swap_lpips=0.21262580156326294
+epoch 016 train=4.9896 val=2.5289 psnr=28.41 u_psnr=27.39657222499185 u_change=0.06592482221978051 loc=0.8264954412975539 dice=0.666276678325623 usage=0.0440 lap=0.785 AUROC=0.49896081994275604 cls=0.47735557436943055 rec_lpips=0.18968660980463029 inj_lpips=0.40414364848818096 inj_dice=0.5112651671682086 inj_rate=None pig_con=0.8831473827362061 swap_lpips=0.21259064759526933
+epoch 017 train=4.9625 val=2.5205 psnr=28.34 u_psnr=27.412206459884306 u_change=0.06369766353496484 loc=0.8298738390462287 dice=0.7067405858377772 usage=0.0421 lap=0.790 AUROC=0.50345007779005 cls=0.4740406334400177 rec_lpips=0.18411336570978165 inj_lpips=0.4019861987658909 inj_dice=0.5088411058698382 inj_rate=None pig_con=0.8831287002563477 swap_lpips=0.21103294406618392
+epoch 018 train=4.9507 val=2.5106 psnr=28.00 u_psnr=27.494792709518915 u_change=0.06601469005857195 loc=0.819884928321691 dice=0.6988329211557944 usage=0.0426 lap=0.848 AUROC=0.5073930238358214 cls=0.47101096987724306 rec_lpips=0.1745320326089859 inj_lpips=0.40047179801123484 inj_dice=0.5091173095362527 inj_rate=None pig_con=0.883074312210083 swap_lpips=0.2106403453009469
+epoch 019 train=4.9400 val=2.4992 psnr=28.61 u_psnr=27.876366958740938 u_change=0.060843433652605326 loc=0.8267467465406845 dice=0.6627738006471648 usage=0.0393 lap=0.817 AUROC=0.5110568758090759 cls=0.4688737487792969 rec_lpips=0.16964700788259507 inj_lpips=0.39845401474407743 inj_dice=0.5106487487043653 inj_rate=None pig_con=0.8836757564544677 swap_lpips=0.2104118083204542
+epoch 020 train=4.9281 val=2.4763 psnr=28.32 u_psnr=27.744554031174864 u_change=0.06218152945595128 loc=0.8235333665314152 dice=0.647947412776196 usage=0.0403 lap=0.843 AUROC=0.5126661203548651 cls=0.46668110847473143 rec_lpips=0.16551643311977388 inj_lpips=0.39849257469177246 inj_dice=0.5111688034875053 inj_rate=None pig_con=0.8825319004058838 swap_lpips=0.21307413280010223
+epoch 021 train=4.9111 val=2.4882 psnr=28.36 u_psnr=27.81794085371277 u_change=0.05823111427681787 loc=0.8039731344821514 dice=0.6980142048963411 usage=0.0365 lap=0.839 AUROC=0.514691036923552 cls=0.46471988439559936 rec_lpips=0.15998220592737197 inj_lpips=0.3922662947859083 inj_dice=0.50788813829422 inj_rate=None pig_con=0.8814781951904297 swap_lpips=0.2095584613936288
+epoch 022 train=4.8958 val=2.4709 psnr=28.38 u_psnr=27.93237326339517 u_change=0.057435019207852225 loc=0.819776723505364 dice=0.6785574222174217 usage=0.0360 lap=0.840 AUROC=0.517660122801392 cls=0.4628980350494385 rec_lpips=0.15928641587495804 inj_lpips=0.3863329589366913 inj_dice=0.5081519782543182 inj_rate=None pig_con=0.8837423515319824 swap_lpips=0.20783457798617228
+epoch 023 train=4.8789 val=2.4592 psnr=28.01 u_psnr=27.628830652258145 u_change=0.05955383314618042 loc=0.8204102200261462 dice=0.659932207873487 usage=0.0367 lap=0.868 AUROC=0.5206113941639648 cls=0.4614583909511566 rec_lpips=0.15634309828281404 inj_lpips=0.3848217470305307 inj_dice=0.5078355073928833 inj_rate=None pig_con=0.878319034576416 swap_lpips=0.20868284574576787
+epoch 024 train=4.8711 val=2.4512 psnr=28.47 u_psnr=27.865403904931476 u_change=0.054066811821290424 loc=0.8279710606827271 dice=0.6356256017534752 usage=0.0354 lap=0.825 AUROC=0.5225591144998277 cls=0.4600318539142609 rec_lpips=0.15464464962482452 inj_lpips=0.3824331632682255 inj_dice=0.50938133256776 inj_rate=None pig_con=0.8788963413238525 swap_lpips=0.20949663008962358
+epoch 025 train=4.8508 val=2.4253 psnr=28.28 u_psnr=27.744669397537546 u_change=0.05346809434039252 loc=0.8038638715439306 dice=0.5868024032885634 usage=0.0339 lap=0.860 AUROC=0.5267633401028491 cls=0.4588389706611633 rec_lpips=0.15230526238679887 inj_lpips=0.3769473944391523 inj_dice=0.5160664575440543 inj_rate=None pig_con=0.8782205486297607 swap_lpips=0.20803156069346837
+epoch 026 train=4.8301 val=2.4254 psnr=28.57 u_psnr=28.07065757549305 u_change=0.053942205916557996 loc=0.8271795063679053 dice=0.5966753847017063 usage=0.0344 lap=0.847 AUROC=0.5262526573318607 cls=0.4576904940605164 rec_lpips=0.15133169710636138 inj_lpips=0.3713568023272923 inj_dice=0.5152608283928463 inj_rate=None pig_con=0.8822047328948974 swap_lpips=0.2070307582616806
+epoch 027 train=4.8246 val=2.4455 psnr=28.34 u_psnr=28.01425937373637 u_change=0.055087845506412644 loc=0.8371667679945236 dice=0.6817314399508979 usage=0.0350 lap=0.850 AUROC=0.5282122540112351 cls=0.45667688131332396 rec_lpips=0.1508552524447441 inj_lpips=0.37396688546453205 inj_dice=0.5027665581021991 inj_rate=None pig_con=0.8797821712493896 swap_lpips=0.2090333572455815
+epoch 028 train=4.8120 val=2.4388 psnr=28.19 u_psnr=27.98746469877251 u_change=0.0533603025334222 loc=0.8314649695809023 dice=0.6940709380652961 usage=0.0339 lap=0.862 AUROC=0.5277490766142919 cls=0.4556738173961639 rec_lpips=0.14988131642341615 inj_lpips=0.3677251764706203 inj_dice=0.5013841688632965 inj_rate=None pig_con=0.882526445388794 swap_lpips=0.20715032730783736
+epoch 029 train=4.8156 val=2.4429 psnr=28.37 u_psnr=28.058388431139644 u_change=0.05230144650808403 loc=0.8231320285103614 dice=0.6989268299162857 usage=0.0330 lap=0.855 AUROC=0.5324342941295235 cls=0.4548820984363556 rec_lpips=0.1477682685852051 inj_lpips=0.36694218856947763 inj_dice=0.5001202864306313 inj_rate=None pig_con=0.8794787788391113 swap_lpips=0.20740502434117453
+epoch 030 train=4.7963 val=2.4588 psnr=28.37 u_psnr=28.091503744272753 u_change=0.05230564424501998 loc=0.825437606740883 dice=0.7117273375743957 usage=0.0326 lap=0.845 AUROC=0.5354152563508747 cls=0.4540926742553711 rec_lpips=0.14847249358892442 inj_lpips=0.36676858152662006 inj_dice=0.49785103116716656 inj_rate=None pig_con=0.8722737407684327 swap_lpips=0.20639364634241378
+[W1204 03:36:19.213889172 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 22216704, total: 101973491712).
+[W1204 03:36:29.378722727 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 13828096, total: 101973491712).
+[W1204 03:36:29.558557019 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5439488, total: 101973491712).
+[W1204 03:36:29.561216113 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5439488, total: 101973491712).
+[W1204 03:36:29.564972154 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5439488, total: 101973491712).
+[W1204 03:36:29.568631850 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5439488, total: 101973491712).
+[W1204 03:36:29.570801606 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5439488, total: 101973491712).
+[W1204 03:36:29.574623496 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5439488, total: 101973491712).
+[W1204 03:36:29.576526669 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5439488, total: 101973491712).
+[W1204 03:36:29.579354949 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5439488, total: 101973491712).
+[W1204 03:36:29.581418565 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5439488, total: 101973491712).
+[W1204 03:36:29.584181416 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5439488, total: 101973491712).
+[W1204 03:36:29.588221516 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5439488, total: 101973491712).
+[W1204 03:36:29.590322268 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5439488, total: 101973491712).
+[W1204 03:36:29.592128194 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5439488, total: 101973491712).
+[W1204 03:36:29.594331811 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5439488, total: 101973491712).
+[W1204 03:36:29.596274755 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5439488, total: 101973491712).
+[W1204 03:36:29.600198749 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5439488, total: 101973491712).
+[W1204 03:36:29.601946317 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5439488, total: 101973491712).
+[W1204 03:36:29.605195142 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5439488, total: 101973491712).
+[W1204 03:36:29.606870031 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5439488, total: 101973491712).
+[W1204 03:36:29.610275233 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5439488, total: 101973491712).
+[W1204 03:36:29.615771160 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 3342336, total: 101973491712).
+[W1204 03:36:29.615861507 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 3342336, total: 101973491712).
+Traceback (most recent call last):
+  File "XXXX-27/XXXX-1/XXXX-18/try10/train.py", line 533, in <module>
+    main()
+  File "XXXX-27/XXXX-1/XXXX-18/try10/train.py", line 364, in main
+    inj, inj_parts = transplant_loss(model, o, x, y, masks, set_ids,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-18/try10/utils.py", line 580, in transplant_loss
+    s_lp = lpips_dist(x_swap, x_inj).mean()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-18/try10/utils.py", line 211, in lpips_dist
+    return _LPIPS_NETS[key](a * 2 - 1, b * 2 - 1).flatten()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/lpips/lpips.py", line 124, in forward
+    diffs[kk] = (feats0[kk]-feats1[kk])**2
+                 ~~~~~~~~~~^~~~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 16.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 3.19 MiB is free. Process 15547 has 29.07 GiB memory in use. Including non-PyTorch memory, this process has 65.87 GiB memory in use. Of the allocated memory 64.90 GiB is allocated by PyTorch, and 275.83 MiB is reserved by PyTorch but unallocated.
+[upsample] resize, kept from last.pt
+[unlabeled train] kept 3326 patches; dropped 0 for leakage
+[unlabeled val] kept 428 patches; dropped 0 for leakage
+[unlabeled test] kept 470 patches; dropped 0 for leakage
+[resume] last.pt @ epoch 30 (optimizer + best trackers restored); continuing to 200
+XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torchvision/models/_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torchvision/models/_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+[W1204 04:17:07.414927792 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 3997696, total: 101973491712).
+[W1204 04:17:07.447278671 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 14483456, total: 101973491712).
+[W1204 04:17:07.450174523 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 14483456, total: 101973491712).
+Traceback (most recent call last):
+  File "XXXX-27/XXXX-1/XXXX-18/try10/train.py", line 533, in <module>
+    main()
+  File "XXXX-27/XXXX-1/XXXX-18/try10/train.py", line 364, in main
+    inj, inj_parts = transplant_loss(model, o, x, y, masks, set_ids,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-18/try10/utils.py", line 578, in transplant_loss
+    x_swap, g_sw = _supervised_swap(model, x[h], t_h, p_h, o2['mu'], x_inj)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-18/try10/utils.py", line 516, in _supervised_swap
+    g_logit, delta = model._disease_head(h_h, mu_inj)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-18/try10/model.py", line 374, in _disease_head
+    out = self.res_head(hz)
+          ^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torch/nn/modules/container.py", line 259, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torch/nn/modules/conv.py", line 565, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torch/nn/modules/conv.py", line 549, in _conv_forward
+    F.pad(
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torch/nn/functional.py", line 5849, in pad
+    return torch._C._nn.pad(input, pad, mode, value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 294.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 93.81 MiB is free. Process 15547 has 29.07 GiB memory in use. Process 1439577 has 6.72 GiB memory in use. Including non-PyTorch memory, this process has 59.05 GiB memory in use. Of the allocated memory 58.10 GiB is allocated by PyTorch, and 256.25 MiB is reserved by PyTorch but unallocated.
+[upsample] resize, kept from last.pt
+[unlabeled train] kept 3326 patches; dropped 0 for leakage
+[unlabeled val] kept 428 patches; dropped 0 for leakage
+[unlabeled test] kept 470 patches; dropped 0 for leakage
+[resume] last.pt @ epoch 30 (optimizer + best trackers restored); continuing to 200
+XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torchvision/models/_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torchvision/models/_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+epoch 031 train=5.6245 val=2.4423 psnr=28.49 u_psnr=28.23816017365836 u_change=0.04973749044750418 loc=0.8273717995056024 dice=0.6738699777858463 usage=0.0324 lap=0.864 AUROC=0.537986484721084 cls=0.4532280433177948 rec_lpips=0.14469307601451875 inj_lpips=0.35478598730904715 inj_dice=0.5018105932644435 inj_rate=0.22337375613658325 pig_con=0.9046226215362548 swap_lpips=0.2043052933045796
+epoch 032 train=5.6137 val=2.4220 psnr=28.42 u_psnr=28.097316910584876 u_change=0.04934639696563993 loc=0.8456246705121684 dice=0.6284277429730873 usage=0.0325 lap=0.866 AUROC=0.543960285507298 cls=0.4526780581474304 rec_lpips=0.1459217396378517 inj_lpips=0.35032945019858225 inj_dice=0.5094755036490304 inj_rate=0.20619180183047833 pig_con=0.8995935916900635 swap_lpips=0.20514822006225586
+epoch 033 train=5.6006 val=2.4640 psnr=28.41 u_psnr=28.267091172352984 u_change=0.04788208047726324 loc=0.8298018632878124 dice=0.7774491460304561 usage=0.0321 lap=0.853 AUROC=0.5463771214118598 cls=0.45196489095687864 rec_lpips=0.14496609896421433 inj_lpips=0.3466923875468118 inj_dice=0.48823931387492586 inj_rate=0.21445292493571405 pig_con=0.8961269760131836 swap_lpips=0.20428064039775304
+epoch 034 train=5.5837 val=2.4739 psnr=28.46 u_psnr=28.273283120131754 u_change=0.046608071375106065 loc=0.816998482202782 dice=0.7541681499931756 usage=0.0300 lap=0.866 AUROC=0.552065889953801 cls=0.451355482339859 rec_lpips=0.1413360607624054 inj_lpips=0.345066636800766 inj_dice=0.486573189496994 inj_rate=0.2208553218971128 pig_con=0.8957016277313232 swap_lpips=0.20522940158843994
+epoch 035 train=5.5608 val=2.4999 psnr=28.32 u_psnr=28.297991334201214 u_change=0.047246882425887246 loc=0.8436028755198959 dice=0.8322610367001511 usage=0.0307 lap=0.858 AUROC=0.554702438213323 cls=0.45084177374839784 rec_lpips=0.1430048316717148 inj_lpips=0.343290844133922 inj_dice=0.47505964977400644 inj_rate=0.22189181459986645 pig_con=0.8953442859649658 swap_lpips=0.2046889386006764
+epoch 036 train=5.5539 val=2.4352 psnr=28.34 u_psnr=28.28349331731308 u_change=0.04511340068919318 loc=0.8219816165456272 dice=0.6969704290074626 usage=0.0298 lap=0.872 AUROC=0.5604090212705313 cls=0.45046664714813234 rec_lpips=0.1394711047410965 inj_lpips=0.33683331523622784 inj_dice=0.49325575147356304 inj_rate=0.21498072536095328 pig_con=0.8941983127593994 swap_lpips=0.20297717409474508
+epoch 037 train=5.5516 val=2.4162 psnr=28.26 u_psnr=28.353240606921606 u_change=0.04439998471311161 loc=0.822715742871055 dice=0.7115176155811219 usage=0.0297 lap=0.861 AUROC=0.5611869217705253 cls=0.4499620085954666 rec_lpips=0.13984650284051894 inj_lpips=0.333783711705889 inj_dice=0.4913616350718907 inj_rate=0.21142509903596796 pig_con=0.8959044456481934 swap_lpips=0.20244183923516954
+epoch 038 train=5.5430 val=2.4280 psnr=28.20 u_psnr=28.362608958455596 u_change=0.04670410310583455 loc=0.8376749052834329 dice=0.7334877900251253 usage=0.0311 lap=0.859 AUROC=0.565866201114001 cls=0.449641575217247 rec_lpips=0.13822751849889756 inj_lpips=0.335893235036305 inj_dice=0.4856868599142347 inj_rate=0.19820723536869753 pig_con=0.8946241950988769 swap_lpips=0.20515905959265573
+epoch 039 train=5.5320 val=2.4190 psnr=28.42 u_psnr=28.504212828029107 u_change=0.04294231680354902 loc=0.8166526399540791 dice=0.6978766186030831 usage=0.0297 lap=0.856 AUROC=0.5655871070414841 cls=0.4490366226434708 rec_lpips=0.13663505047559737 inj_lpips=0.3296140304633549 inj_dice=0.4937535354069301 inj_rate=0.2176428544132606 pig_con=0.8952983951568604 swap_lpips=0.20379760009901865
+epoch 040 train=5.5363 val=2.4156 psnr=28.49 u_psnr=28.61807179498622 u_change=0.04394902102649212 loc=0.8502462254844099 dice=0.6900381591376357 usage=0.0315 lap=0.841 AUROC=0.5690490611750454 cls=0.4487405687570572 rec_lpips=0.13412680953741074 inj_lpips=0.3304905465670994 inj_dice=0.49575177260807585 inj_rate=0.2387757818012134 pig_con=0.8938721942901612 swap_lpips=0.20346572995185852
+epoch 041 train=5.5218 val=2.4711 psnr=28.21 u_psnr=28.43005007378171 u_change=0.04545608628541231 loc=0.8562676003282084 dice=0.783550803116926 usage=0.0307 lap=0.865 AUROC=0.5706820584078574 cls=0.44845894575119016 rec_lpips=0.13459667950868606 inj_lpips=0.3295572102069855 inj_dice=0.4800486820084708 inj_rate=0.2197910145572994 pig_con=0.8916019248962402 swap_lpips=0.2046556919813156
+epoch 042 train=5.5113 val=2.4140 psnr=28.45 u_psnr=28.674707604183624 u_change=0.04214128678930657 loc=0.838936172719521 dice=0.701656508633471 usage=0.0295 lap=0.843 AUROC=0.5701594992933575 cls=0.4481049805879593 rec_lpips=0.13355165779590605 inj_lpips=0.32653296845299856 inj_dice=0.48693392106464933 inj_rate=0.21794651513514313 pig_con=0.893669319152832 swap_lpips=0.20196594723633357
+epoch 043 train=5.5064 val=2.4580 psnr=28.16 u_psnr=28.53361843549702 u_change=0.04342778133494513 loc=0.8475399033840226 dice=0.773666028901348 usage=0.0292 lap=0.870 AUROC=0.572154725003266 cls=0.44780842661857606 rec_lpips=0.13280812174081802 inj_lpips=0.32615246943065096 inj_dice=0.4790360501834324 inj_rate=0.22689880981393482 pig_con=0.8943952465057373 swap_lpips=0.20494959396975382
+epoch 044 train=5.5061 val=2.4451 psnr=28.23 u_psnr=28.606455907430274 u_change=0.042914332688919136 loc=0.8511247130728715 dice=0.7560063797657884 usage=0.0301 lap=0.851 AUROC=0.5710917922589993 cls=0.44736998677253725 rec_lpips=0.1329902732372284 inj_lpips=0.32648233430726187 inj_dice=0.4765236122267587 inj_rate=0.21882093147091244 pig_con=0.8946255207061767 swap_lpips=0.2059953830071858
+epoch 045 train=5.4783 val=2.3875 psnr=28.59 u_psnr=28.767845156794912 u_change=0.04035783585693155 loc=0.856705499678271 dice=0.6385780206815465 usage=0.0289 lap=0.847 AUROC=0.573657082457453 cls=0.4471307045221329 rec_lpips=0.12890548080205919 inj_lpips=0.3224625289440155 inj_dice=0.5006524537290845 inj_rate=0.22523341732828514 pig_con=0.894632158279419 swap_lpips=0.2015297817332404
+epoch 046 train=5.4869 val=2.4413 psnr=28.16 u_psnr=28.595429362421072 u_change=0.040785866390381544 loc=0.8254520222909686 dice=0.7371464620425007 usage=0.0265 lap=0.874 AUROC=0.5737580313772995 cls=0.44677127778530124 rec_lpips=0.1300733545422554 inj_lpips=0.32192123361996244 inj_dice=0.479339531489781 inj_rate=0.20865331784538602 pig_con=0.8938492584228516 swap_lpips=0.2025246641465596
+epoch 047 train=5.4625 val=2.4198 psnr=28.47 u_psnr=28.70445523888865 u_change=0.04061083934668984 loc=0.8355133251489775 dice=0.7204220201086811 usage=0.0285 lap=0.845 AUROC=0.5741261980261517 cls=0.4466108351945877 rec_lpips=0.1289596763253212 inj_lpips=0.3192043730190822 inj_dice=0.48769496168409077 inj_rate=0.21162572956603506 pig_con=0.8932478618621826 swap_lpips=0.2020167601960046
+epoch 048 train=5.4541 val=2.4605 psnr=28.24 u_psnr=28.67480495987308 u_change=0.04032491599874837 loc=0.8443564984792842 dice=0.7645496158149299 usage=0.0269 lap=0.866 AUROC=0.5734848754765383 cls=0.44645270228385925 rec_lpips=0.12641272753477095 inj_lpips=0.31933209725788664 inj_dice=0.4776992244379861 inj_rate=0.22518818695908008 pig_con=0.892685546875 swap_lpips=0.20618373155593872
+epoch 049 train=5.4854 val=2.4165 psnr=28.51 u_psnr=28.820677617589723 u_change=0.039942107163369656 loc=0.8427421982097845 dice=0.7076394426541066 usage=0.0271 lap=0.862 AUROC=0.5737105260032541 cls=0.44617156326770785 rec_lpips=0.12622643411159515 inj_lpips=0.3195068751062666 inj_dice=0.48775026202201843 inj_rate=0.20101634931305182 pig_con=0.8930636596679687 swap_lpips=0.20374167178358352
+epoch 050 train=5.4659 val=2.4209 psnr=28.63 u_psnr=28.798902545813696 u_change=0.03880826224173818 loc=0.8436627544480139 dice=0.668701633693665 usage=0.0281 lap=0.852 AUROC=0.573472999133027 cls=0.44605494499206544 rec_lpips=0.12489826142787934 inj_lpips=0.316310567515237 inj_dice=0.4942583569458553 inj_rate=0.21394874414672022 pig_con=0.8933441925048828 swap_lpips=0.20253894371645792
+epoch 051 train=5.4488 val=2.4446 psnr=28.65 u_psnr=28.975440129259695 u_change=0.03947206559990134 loc=0.8542076580077508 dice=0.7005898745979849 usage=0.0276 lap=0.844 AUROC=0.5729741927055498 cls=0.44607424914836885 rec_lpips=0.12412473291158677 inj_lpips=0.31680814708982197 inj_dice=0.4855899470193045 inj_rate=0.23273491114377975 pig_con=0.8924262142181396 swap_lpips=0.20388178314481462
+epoch 052 train=5.4343 val=2.4265 psnr=28.51 u_psnr=28.80607956571592 u_change=0.03843495236443622 loc=0.841272739668362 dice=0.7331261127952515 usage=0.0261 lap=0.853 AUROC=0.5725228916521181 cls=0.4456837475299835 rec_lpips=0.12516392797231674 inj_lpips=0.31650600688798086 inj_dice=0.4812522956303188 inj_rate=0.21222183383677318 pig_con=0.89416259765625 swap_lpips=0.20323553468499864
+epoch 053 train=5.4249 val=2.4201 psnr=28.32 u_psnr=28.76083151837782 u_change=0.03804486950061151 loc=0.8443058234500149 dice=0.7242123235867718 usage=0.0277 lap=0.841 AUROC=0.5720953432857092 cls=0.4456208121776581 rec_lpips=0.12565479218959807 inj_lpips=0.316568340573992 inj_dice=0.479990725006376 inj_rate=0.19670012431300204 pig_con=0.8932856750488282 swap_lpips=0.20343650238854544
+epoch 054 train=5.4184 val=2.3970 psnr=28.49 u_psnr=28.87174473305214 u_change=0.03744172171822616 loc=0.8348795084837911 dice=0.6551590003366545 usage=0.0261 lap=0.866 AUROC=0.5715134024536526 cls=0.44495495200157165 rec_lpips=0.12309567898511886 inj_lpips=0.3123709687164852 inj_dice=0.49561238288879395 inj_rate=0.21968098373516745 pig_con=0.892871446609497 swap_lpips=0.20062441059521266
+epoch 055 train=5.4234 val=2.3430 psnr=28.34 u_psnr=28.77702865081163 u_change=0.035471622832119465 loc=0.8504864463198561 dice=0.6190553772167897 usage=0.0254 lap=0.861 AUROC=0.570931461621596 cls=0.4447972315549851 rec_lpips=0.12329688102006912 inj_lpips=0.3124860056809017 inj_dice=0.5049420126846859 inj_rate=0.21028101994939472 pig_con=0.8947847175598145 swap_lpips=0.19907717406749725
+epoch 056 train=5.4318 val=2.4430 psnr=28.49 u_psnr=28.944818381225762 u_change=0.03834723521556173 loc=0.8320344221012549 dice=0.7143667908165399 usage=0.0259 lap=0.847 AUROC=0.5708483272170164 cls=0.44462834656238553 rec_lpips=0.12416885852813721 inj_lpips=0.3145689368247986 inj_dice=0.47608441965920584 inj_rate=0.22614090954479965 pig_con=0.8951697826385498 swap_lpips=0.20512585767677852
+epoch 057 train=5.4065 val=2.4529 psnr=28.62 u_psnr=28.91413030046178 u_change=0.037046869684542925 loc=0.8248083653116899 dice=0.7008273432573934 usage=0.0238 lap=0.852 AUROC=0.5697675799574827 cls=0.4444640064239502 rec_lpips=0.121980020403862 inj_lpips=0.31366309949329924 inj_dice=0.47822525245802744 inj_rate=0.22151750293762787 pig_con=0.8925946998596191 swap_lpips=0.20172740731920516
+epoch 058 train=5.3971 val=2.3954 psnr=28.34 u_psnr=28.861301334293103 u_change=0.036743258126080036 loc=0.836856357769357 dice=0.6911426735675241 usage=0.0245 lap=0.862 AUROC=0.5691618864384034 cls=0.4442790013551712 rec_lpips=0.12291124731302261 inj_lpips=0.31142356991767883 inj_dice=0.4845122141497476 inj_rate=0.2071653983515242 pig_con=0.8939905166625977 swap_lpips=0.20052896014281682
+epoch 059 train=5.3955 val=2.4046 psnr=28.77 u_psnr=29.097864392030537 u_change=0.03636091761291027 loc=0.8449075440288163 dice=0.6653539599396112 usage=0.0256 lap=0.843 AUROC=0.5682830370185626 cls=0.4443657678365707 rec_lpips=0.11991938233375549 inj_lpips=0.31107563631875174 inj_dice=0.4889990048749106 inj_rate=0.2205734090960544 pig_con=0.8906754302978516 swap_lpips=0.20160725712776184
+epoch 060 train=5.4090 val=2.4492 psnr=28.32 u_psnr=28.821799184608842 u_change=0.03849795340959515 loc=0.8375663048689951 dice=0.7283606491689607 usage=0.0255 lap=0.866 AUROC=0.5676773434994834 cls=0.4441174745559692 rec_lpips=0.12031760275363922 inj_lpips=0.31117871403694153 inj_dice=0.47820035900388447 inj_rate=0.20970159833845886 pig_con=0.8914034461975098 swap_lpips=0.2036515176296234
+epoch 061 train=5.3988 val=2.3291 psnr=27.79 u_psnr=28.448440941024845 u_change=0.03362153217728649 loc=0.8445502115610951 dice=0.6289191551095857 usage=0.0231 lap=0.885 AUROC=0.5668459994536881 cls=0.4439642071723938 rec_lpips=0.12220132768154145 inj_lpips=0.3094704534326281 inj_dice=0.5005916910512107 inj_rate=0.21898722114122432 pig_con=0.8936180114746094 swap_lpips=0.19764618894883565
+epoch 062 train=5.3445 val=2.3661 psnr=28.34 u_psnr=28.83870019959796 u_change=0.03587427136621305 loc=0.9112245235730008 dice=0.7328606215048963 usage=0.0265 lap=0.835 AUROC=0.566442203774302 cls=0.443999285697937 rec_lpips=0.12155437588691712 inj_lpips=0.31342137711388723 inj_dice=0.47287428804806303 inj_rate=0.21478551852962244 pig_con=0.8949197101593017 swap_lpips=0.20553156307765416
+epoch 063 train=5.3798 val=2.4157 psnr=28.55 u_psnr=28.857420156560124 u_change=0.034693621032472165 loc=0.8179605262367744 dice=0.7272929788574459 usage=0.0232 lap=0.846 AUROC=0.5668935048277336 cls=0.4440246683359146 rec_lpips=0.1200462332367897 inj_lpips=0.3101955098765237 inj_dice=0.4764195552894047 inj_rate=0.20769911648138709 pig_con=0.8907676219940186 swap_lpips=0.1997108140162059
+epoch 064 train=5.3653 val=2.3623 psnr=28.60 u_psnr=28.92167505888354 u_change=0.033783898289714544 loc=0.8350033175932523 dice=0.6597513908476341 usage=0.0242 lap=0.849 AUROC=0.566442203774302 cls=0.4438370680809021 rec_lpips=0.11964385539293289 inj_lpips=0.3078042481626783 inj_dice=0.49352977531296865 inj_rate=0.21391174075720104 pig_con=0.8938366031646728 swap_lpips=0.19930527891431535
+epoch 065 train=5.3614 val=2.4295 psnr=28.50 u_psnr=28.93404154609864 u_change=0.03567705576175025 loc=0.8284484157853996 dice=0.7499535740829828 usage=0.0243 lap=0.849 AUROC=0.5653258274842342 cls=0.4437999552488327 rec_lpips=0.11987996190786361 inj_lpips=0.3098243645259312 inj_dice=0.4715836729322161 inj_rate=0.225306772991367 pig_con=0.8921951961517334 swap_lpips=0.20278631150722504
+epoch 066 train=5.3564 val=2.3558 psnr=28.65 u_psnr=28.99409591691696 u_change=0.03465994021722248 loc=0.8492121887455952 dice=0.6433471629000086 usage=0.0241 lap=0.850 AUROC=0.5641500694766095 cls=0.44368655145168306 rec_lpips=0.11811179012060165 inj_lpips=0.30594884497778757 inj_dice=0.49252605863979887 inj_rate=0.21262401698724084 pig_con=0.89429123878479 swap_lpips=0.1988575862986701
+epoch 067 train=5.3597 val=2.3576 psnr=28.57 u_psnr=28.950901158275197 u_change=0.03340259387290904 loc=0.849984307388106 dice=0.6483262017017274 usage=0.0250 lap=0.837 AUROC=0.5639422334651607 cls=0.4434054744243622 rec_lpips=0.11877522140741348 inj_lpips=0.3062286802700588 inj_dice=0.49151167273521423 inj_rate=0.2015778467707012 pig_con=0.8934282684326171 swap_lpips=0.19861582773072378
+epoch 068 train=5.3434 val=2.3823 psnr=28.43 u_psnr=28.883174652342753 u_change=0.0335387841665319 loc=0.8467298334141583 dice=0.6813366112746592 usage=0.0248 lap=0.828 AUROC=0.5635443759575302 cls=0.4434477740526199 rec_lpips=0.11985743075609206 inj_lpips=0.3075330896036966 inj_dice=0.4773172310420445 inj_rate=0.21374094429547372 pig_con=0.8947880172729492 swap_lpips=0.2016048218522753
+epoch 069 train=5.3371 val=2.4206 psnr=28.49 u_psnr=28.880847718978657 u_change=0.03446511910962207 loc=0.8303715135336361 dice=0.7438711350358377 usage=0.0246 lap=0.836 AUROC=0.5626655265376895 cls=0.4431163281202316 rec_lpips=0.12005240082740784 inj_lpips=0.30735553588185993 inj_dice=0.4673278714929308 inj_rate=0.2146332255848076 pig_con=0.8938118934631347 swap_lpips=0.20226177786077773
+epoch 070 train=5.3631 val=2.3892 psnr=28.51 u_psnr=28.947422742331376 u_change=0.03310230414250067 loc=0.8283512471265206 dice=0.668803536047147 usage=0.0244 lap=0.849 AUROC=0.562546763102576 cls=0.44294406712055207 rec_lpips=0.11867089092731475 inj_lpips=0.3046928644180298 inj_dice=0.4866112172603607 inj_rate=0.2008961302268764 pig_con=0.8923973178863526 swap_lpips=0.201149406177657
+epoch 071 train=5.3113 val=2.3389 psnr=28.77 u_psnr=29.088327585802546 u_change=0.03322860625173364 loc=0.876852493758592 dice=0.5865689234470758 usage=0.0248 lap=0.847 AUROC=0.5621073383926558 cls=0.4427973288297653 rec_lpips=0.11499953985214234 inj_lpips=0.30204363805907114 inj_dice=0.5144740002495902 inj_rate=0.2149487422860187 pig_con=0.8929825973510742 swap_lpips=0.19885209202766418
+epoch 072 train=5.3233 val=2.4323 psnr=28.59 u_psnr=28.978077338638236 u_change=0.03402807363974197 loc=0.8091814620360975 dice=0.7027778343891534 usage=0.0226 lap=0.853 AUROC=0.5612403653163264 cls=0.44276840329170225 rec_lpips=0.11729374140501023 inj_lpips=0.30347348962511334 inj_dice=0.4766849364553179 inj_rate=0.21874892306716545 pig_con=0.8924132061004638 swap_lpips=0.1991856566497258
+epoch 073 train=5.3234 val=2.3938 psnr=28.55 u_psnr=28.942451066654108 u_change=0.03213982284069061 loc=0.8100909111966945 dice=0.7105438615393451 usage=0.0226 lap=0.835 AUROC=0.56135912875144 cls=0.4426757949590683 rec_lpips=0.11752624571323395 inj_lpips=0.3054143360682896 inj_dice=0.4724287177835192 inj_rate=0.21308429765960443 pig_con=0.8944772720336914 swap_lpips=0.20089060068130493
+epoch 074 train=5.3192 val=2.4438 psnr=28.43 u_psnr=28.947406219011633 u_change=0.03432962863839099 loc=0.8199068645270164 dice=0.7518382936012088 usage=0.0242 lap=0.853 AUROC=0.5608603223239629 cls=0.4425165283679962 rec_lpips=0.11730218648910523 inj_lpips=0.30520773359707426 inj_dice=0.46418418628828867 inj_rate=0.21093807628621225 pig_con=0.8941455841064453 swap_lpips=0.20384335305009568
+epoch 075 train=5.3134 val=2.3741 psnr=28.64 u_psnr=28.95543353890286 u_change=0.03187857388651797 loc=0.8266492865920535 dice=0.6728308707710327 usage=0.0238 lap=0.840 AUROC=0.5609909621025878 cls=0.44223407566547396 rec_lpips=0.1169330933690071 inj_lpips=0.303761682340077 inj_dice=0.47612589597702026 inj_rate=0.23292049700799194 pig_con=0.8951555824279785 swap_lpips=0.2008372928415026
+epoch 076 train=5.3109 val=2.4046 psnr=28.54 u_psnr=28.952366972090722 u_change=0.03232425610933985 loc=0.8030097354592831 dice=0.699316276340034 usage=0.0221 lap=0.847 AUROC=0.5606584244842698 cls=0.4418829184770584 rec_lpips=0.11831317871809005 inj_lpips=0.3050283832209451 inj_dice=0.46936115622520447 inj_rate=0.2148769915751789 pig_con=0.893455400466919 swap_lpips=0.20191611775330134
+epoch 077 train=5.2985 val=2.3769 psnr=28.68 u_psnr=29.003270406924795 u_change=0.03324785416147539 loc=0.8177399121892828 dice=0.6711583099965974 usage=0.0216 lap=0.842 AUROC=0.5598983384995427 cls=0.4417171746492386 rec_lpips=0.1161844077706337 inj_lpips=0.3020934419972556 inj_dice=0.4843923364366804 inj_rate=0.19531376287341118 pig_con=0.8916504573822022 swap_lpips=0.19748748732464655
+epoch 078 train=5.2889 val=2.4166 psnr=28.57 u_psnr=28.82674896317541 u_change=0.03098192285480244 loc=0.7953059598532426 dice=0.6891944802652193 usage=0.0224 lap=0.832 AUROC=0.5591857578888612 cls=0.4413887053728104 rec_lpips=0.11700865358114243 inj_lpips=0.30298322439193726 inj_dice=0.470861907516207 inj_rate=0.21864268507646478 pig_con=0.8933526897430419 swap_lpips=0.20259720725672586
+epoch 079 train=5.2942 val=2.4255 psnr=28.52 u_psnr=29.028068289469118 u_change=0.032126394499625475 loc=0.8151429691608824 dice=0.7160168557655154 usage=0.0224 lap=0.845 AUROC=0.558633507915583 cls=0.4412916374206543 rec_lpips=0.11547296047210694 inj_lpips=0.3014817791325705 inj_dice=0.47244764651571003 inj_rate=0.21712269957946695 pig_con=0.8925667572021484 swap_lpips=0.19969659405095236
+epoch 080 train=5.3084 val=2.3463 psnr=28.70 u_psnr=29.089513698991837 u_change=0.030993819635893618 loc=0.8253608806393194 dice=0.6156178633059104 usage=0.0223 lap=0.857 AUROC=0.5593639030415316 cls=0.4413983857631683 rec_lpips=0.1147684958577156 inj_lpips=0.2994456078324999 inj_dice=0.49781940238816397 inj_rate=0.20424523334140363 pig_con=0.8927954578399658 swap_lpips=0.19789544918707438
+epoch 081 train=5.2854 val=2.4690 psnr=28.48 u_psnr=28.892021378255738 u_change=0.03363622325871672 loc=0.8154476077527357 dice=0.8052408113254337 usage=0.0228 lap=0.850 AUROC=0.5593520266980202 cls=0.44136381924152374 rec_lpips=0.11638941407203675 inj_lpips=0.3038144069058554 inj_dice=0.44962469169071745 inj_rate=0.2302436637489692 pig_con=0.8923226356506347 swap_lpips=0.20118928168501174
+epoch 082 train=5.2857 val=2.3399 psnr=28.86 u_psnr=29.077840061389647 u_change=0.02968521269836596 loc=0.8107683596110054 dice=0.570412878211089 usage=0.0214 lap=0.831 AUROC=0.5593876557285543 cls=0.4412905031442642 rec_lpips=0.11370890170335769 inj_lpips=0.29709098807403017 inj_dice=0.5213203855923244 inj_rate=0.21398999145173508 pig_con=0.893396577835083 swap_lpips=0.1951991809265954
+epoch 083 train=5.2972 val=2.3082 psnr=28.69 u_psnr=29.068558465514663 u_change=0.029493183695844243 loc=0.8164612811937257 dice=0.5805032602914675 usage=0.0210 lap=0.856 AUROC=0.5593401503545088 cls=0.4410594964027405 rec_lpips=0.11388144701719284 inj_lpips=0.29726744975362507 inj_dice=0.5111915852342334 inj_rate=0.2075902144222156 pig_con=0.8942215538024902 swap_lpips=0.19712181176458085
+epoch 084 train=5.2805 val=2.3599 psnr=28.51 u_psnr=28.98656721321109 u_change=0.030012491824371473 loc=0.7822713408166514 dice=0.6505755608476053 usage=0.0207 lap=0.858 AUROC=0.5582118977209297 cls=0.4408177334070206 rec_lpips=0.11509983450174331 inj_lpips=0.298043497971126 inj_dice=0.485335179737636 inj_rate=0.20733768104211145 pig_con=0.8923721885681153 swap_lpips=0.1958804354071617
+epoch 085 train=5.2627 val=2.4240 psnr=28.62 u_psnr=28.9590546069727 u_change=0.030495372733899524 loc=0.7804581103323804 dice=0.7748766921636626 usage=0.0201 lap=0.839 AUROC=0.5578912364461229 cls=0.44058261275291444 rec_lpips=0.11664647877216339 inj_lpips=0.30348515936306547 inj_dice=0.4543895593711308 inj_rate=0.2132548529492772 pig_con=0.8939101123809814 swap_lpips=0.20134144808564866
+epoch 086 train=5.2565 val=2.3525 psnr=28.38 u_psnr=28.897082897364392 u_change=0.029433709170137132 loc=0.7957803094261402 dice=0.650219971739401 usage=0.0210 lap=0.863 AUROC=0.5578674837591002 cls=0.44058223724365236 rec_lpips=0.11619131028652191 inj_lpips=0.2993018158844539 inj_dice=0.4775182008743286 inj_rate=0.22143787178008453 pig_con=0.894298505783081 swap_lpips=0.1993755464042936
+epoch 087 train=5.2621 val=2.3739 psnr=28.73 u_psnr=29.01346376324377 u_change=0.030310553032904863 loc=0.7781599190076068 dice=0.6771545391383134 usage=0.0197 lap=0.848 AUROC=0.5578140402132992 cls=0.4406690514087677 rec_lpips=0.11422245472669601 inj_lpips=0.2988256641796657 inj_dice=0.4760683647223881 inj_rate=0.20749831199645996 pig_con=0.8928053283691406 swap_lpips=0.19764955448252813
+epoch 088 train=5.2691 val=2.3922 psnr=28.59 u_psnr=29.073549648386205 u_change=0.030469320847519805 loc=0.7795882423649128 dice=0.7033535307786596 usage=0.0213 lap=0.824 AUROC=0.558354413843066 cls=0.44066365122795104 rec_lpips=0.11462555289268493 inj_lpips=0.2994268366268703 inj_dice=0.46586064781461445 inj_rate=0.22402398838945056 pig_con=0.8921820735931396 swap_lpips=0.19902237824031285
+epoch 089 train=5.2780 val=2.4026 psnr=28.76 u_psnr=28.974949145407184 u_change=0.030820714509380714 loc=0.7784529715856644 dice=0.6787769475321132 usage=0.0202 lap=0.857 AUROC=0.5585088063087137 cls=0.44062950551509855 rec_lpips=0.11422972053289414 inj_lpips=0.29710380945886883 inj_dice=0.47356549331120085 inj_rate=0.19701855500107227 pig_con=0.8925255680084229 swap_lpips=0.19813604120697295
+epoch 090 train=5.2608 val=2.4129 psnr=28.79 u_psnr=29.212157385457147 u_change=0.030640592998159782 loc=0.7542845393330466 dice=0.7089356193392296 usage=0.0196 lap=0.834 AUROC=0.5582475267514637 cls=0.44041193902492526 rec_lpips=0.11396126091480255 inj_lpips=0.2990973549229758 inj_dice=0.4664131445544107 inj_rate=0.21619042171084363 pig_con=0.892392234802246 swap_lpips=0.19854865223169327
+epoch 091 train=5.2309 val=2.2967 psnr=28.77 u_psnr=29.196101893582913 u_change=0.027272974473557303 loc=0.788550640741521 dice=0.6052508248588232 usage=0.0195 lap=0.850 AUROC=0.558057505255282 cls=0.44024612843990324 rec_lpips=0.11358464151620865 inj_lpips=0.29546232308660236 inj_dice=0.505345493555069 inj_rate=0.22305180715477985 pig_con=0.8942236995697022 swap_lpips=0.1937548890709877
+epoch 092 train=5.2324 val=2.5410 psnr=28.76 u_psnr=28.882477896798584 u_change=0.03248487000486681 loc=0.7730243517313573 dice=0.8474022309611163 usage=0.0204 lap=0.849 AUROC=0.5572974192705551 cls=0.44051389276981356 rec_lpips=0.1154437729716301 inj_lpips=0.29935222864151 inj_dice=0.4405945667198726 inj_rate=0.22944323621366336 pig_con=0.8927651691436768 swap_lpips=0.20099453628063202
+epoch 093 train=5.2576 val=2.3400 psnr=28.62 u_psnr=28.961314465219697 u_change=0.0280182106819536 loc=0.7449197488332899 dice=0.6493130687653549 usage=0.0184 lap=0.872 AUROC=0.5569648816522369 cls=0.4405550056695938 rec_lpips=0.11300611972808838 inj_lpips=0.2965649664402008 inj_dice=0.4792059063911438 inj_rate=0.24016050897214725 pig_con=0.89552414894104 swap_lpips=0.19730027552161897
+epoch 094 train=5.2412 val=2.3903 psnr=28.97 u_psnr=29.256637854228195 u_change=0.028507516852446964 loc=0.7310292668664826 dice=0.6897392366814801 usage=0.0190 lap=0.838 AUROC=0.5564423225377371 cls=0.44034764885902405 rec_lpips=0.11264709591865539 inj_lpips=0.29639079102448057 inj_dice=0.46715677636010305 inj_rate=0.20612165331840515 pig_con=0.8933828258514405 swap_lpips=0.1975016210760389
+epoch 095 train=5.2297 val=2.3316 psnr=29.03 u_psnr=29.17581714534156 u_change=0.028189890552312136 loc=0.7951786330089051 dice=0.6023390518398736 usage=0.0201 lap=0.830 AUROC=0.5566739112362087 cls=0.44023364782333374 rec_lpips=0.11082163065671921 inj_lpips=0.29501362996441977 inj_dice=0.49210570965494427 inj_rate=0.21188813285983127 pig_con=0.8942792987823487 swap_lpips=0.19723312556743622
+epoch 096 train=5.2249 val=2.3177 psnr=28.80 u_psnr=29.094438741685217 u_change=0.02690609191943492 loc=0.7512501340365052 dice=0.6301390674170546 usage=0.0187 lap=0.820 AUROC=0.5564660752247598 cls=0.43993310034275057 rec_lpips=0.11238359570503235 inj_lpips=0.29452593837465557 inj_dice=0.4948573538235256 inj_rate=0.23309320891680924 pig_con=0.8925416278839111 swap_lpips=0.19445449539593287
+epoch 097 train=5.2148 val=2.2548 psnr=28.48 u_psnr=28.953271510328097 u_change=0.025996012280562093 loc=0.7887311205969347 dice=0.5554422508030543 usage=0.0192 lap=0.873 AUROC=0.557036139713305 cls=0.44018575191497805 rec_lpips=0.11253056287765503 inj_lpips=0.2941546120813915 inj_dice=0.5107483097485134 inj_rate=0.23584282754555994 pig_con=0.8927136707305908 swap_lpips=0.19564837962388992
+epoch 098 train=5.2005 val=2.3731 psnr=29.03 u_psnr=29.351907334249518 u_change=0.029282676854303906 loc=0.7326366533319209 dice=0.6905816633870282 usage=0.0191 lap=0.844 AUROC=0.556869870904146 cls=0.440268788933754 rec_lpips=0.11194545596837997 inj_lpips=0.2955861347062247 inj_dice=0.46803763083049227 inj_rate=0.1972763139916503 pig_con=0.8935110378265381 swap_lpips=0.19785686901637486
+epoch 099 train=5.2220 val=2.3511 psnr=29.13 u_psnr=29.34806697218601 u_change=0.027667492761143615 loc=0.7376045662688433 dice=0.6587017145682508 usage=0.0183 lap=0.849 AUROC=0.5577249676369639 cls=0.44072386503219607 rec_lpips=0.11118282556533814 inj_lpips=0.2948643629040037 inj_dice=0.47361425842557636 inj_rate=0.1963546715028908 pig_con=0.8946975326538086 swap_lpips=0.19752226982797896
+epoch 100 train=5.1961 val=2.2784 psnr=28.40 u_psnr=28.898394934915906 u_change=0.026952446571418216 loc=0.7406768799078343 dice=0.5945574150193395 usage=0.0181 lap=0.885 AUROC=0.5580812579423047 cls=0.44079175889492034 rec_lpips=0.11254450112581253 inj_lpips=0.29418531698840006 inj_dice=0.49827948212623596 inj_rate=0.20231820319009863 pig_con=0.8938776111602783 swap_lpips=0.1956563719681331
+epoch 101 train=5.2105 val=2.4036 psnr=29.14 u_psnr=29.415241424868405 u_change=0.028421400314463035 loc=0.715584221965524 dice=0.6945079461796078 usage=0.0185 lap=0.846 AUROC=0.5580693815987934 cls=0.44025577187538145 rec_lpips=0.11088819235563278 inj_lpips=0.29403776143278393 inj_dice=0.46638223103114534 inj_rate=0.22068929785619612 pig_con=0.8926133155822754 swap_lpips=0.1967559148158346
+epoch 102 train=5.1967 val=2.4040 psnr=28.97 u_psnr=29.431026000935177 u_change=0.028201891907623837 loc=0.7264067821188533 dice=0.7303735928272638 usage=0.0187 lap=0.857 AUROC=0.557724967636964 cls=0.4400846803188324 rec_lpips=0.113129144012928 inj_lpips=0.2962872215679714 inj_dice=0.4513052701950073 inj_rate=0.21078946230852086 pig_con=0.8948572635650635 swap_lpips=0.1999832604612623
+epoch 103 train=5.2223 val=2.3322 psnr=29.30 u_psnr=29.519876653557425 u_change=0.02816101596025484 loc=0.7421931056441928 dice=0.6506691194894746 usage=0.0187 lap=0.845 AUROC=0.5585681880262704 cls=0.4405114942789078 rec_lpips=0.10957125127315522 inj_lpips=0.2927465374980654 inj_dice=0.47952382479395184 inj_rate=0.20715950656196344 pig_con=0.8915209579467773 swap_lpips=0.19666749558278493
+epoch 104 train=5.2130 val=2.3719 psnr=29.29 u_psnr=29.51932162201379 u_change=0.028058726274009262 loc=0.7325265124937222 dice=0.6598519265182375 usage=0.0183 lap=0.852 AUROC=0.5582712794384865 cls=0.44003474175930024 rec_lpips=0.11005864769220353 inj_lpips=0.29452397355011534 inj_dice=0.47227664504732403 inj_rate=0.20559843046509702 pig_con=0.8937952327728271 swap_lpips=0.19679331140858786
+epoch 105 train=5.2094 val=2.3971 psnr=29.35 u_psnr=29.53778592252412 u_change=0.028790851855384453 loc=0.7345160226789186 dice=0.6866533108583586 usage=0.0189 lap=0.832 AUROC=0.5597320696903837 cls=0.4400988841056824 rec_lpips=0.11086687475442886 inj_lpips=0.2938907210315977 inj_dice=0.4605558046272823 inj_rate=0.21420187600280927 pig_con=0.894000883102417 swap_lpips=0.1972993410059384
+epoch 106 train=5.2049 val=2.3365 psnr=29.30 u_psnr=29.59092864516096 u_change=0.026951127419514314 loc=0.7485843564960697 dice=0.6521256523808157 usage=0.0185 lap=0.848 AUROC=0.5599814729041223 cls=0.43967250525951385 rec_lpips=0.11035465031862259 inj_lpips=0.29354554627622875 inj_dice=0.48250481486320496 inj_rate=0.2083630250847858 pig_con=0.8922813510894776 swap_lpips=0.19743267340319498
+epoch 107 train=5.1881 val=2.4080 psnr=29.40 u_psnr=29.419886922975046 u_change=0.027857738680073192 loc=0.7804591417750065 dice=0.7049553995057354 usage=0.0191 lap=0.853 AUROC=0.5616085319651786 cls=0.43967892408370973 rec_lpips=0.11011463463306427 inj_lpips=0.29515438633305685 inj_dice=0.4559285342693329 inj_rate=0.21521711673425592 pig_con=0.8929509830474853 swap_lpips=0.19849839167935507
+epoch 108 train=5.2082 val=2.3494 psnr=28.96 u_psnr=29.513431789766834 u_change=0.025988426791237935 loc=0.7361638215370191 dice=0.6670957484583216 usage=0.0181 lap=0.858 AUROC=0.5634493652094392 cls=0.4398175185918808 rec_lpips=0.11285968333482742 inj_lpips=0.2941674824271883 inj_dice=0.4700934078012194 inj_rate=0.21288110089042914 pig_con=0.8927989673614501 swap_lpips=0.19797436041491373
+epoch 109 train=5.1712 val=2.4033 psnr=29.36 u_psnr=29.6512786765146 u_change=0.027440617326647043 loc=0.7235381669188274 dice=0.6972693326905017 usage=0.0184 lap=0.845 AUROC=0.5653733328582796 cls=0.43989061295986176 rec_lpips=0.11000979989767075 inj_lpips=0.29181806317397524 inj_dice=0.47031966703278677 inj_rate=0.21458652971879297 pig_con=0.8932456493377685 swap_lpips=0.197518313569682
+epoch 110 train=5.1943 val=2.3301 psnr=29.14 u_psnr=29.565087586039592 u_change=0.026763276596154486 loc=0.7276132033241525 dice=0.6254177098199138 usage=0.0179 lap=0.854 AUROC=0.5679504994002447 cls=0.4404893207550049 rec_lpips=0.10898587256669998 inj_lpips=0.2898222378322056 inj_dice=0.497628995350429 inj_rate=0.22125600699497305 pig_con=0.8926181507110595 swap_lpips=0.1945348573582513
+epoch 111 train=5.1973 val=2.3044 psnr=29.09 u_psnr=29.430158495253956 u_change=0.026161722173648223 loc=0.7417078433833758 dice=0.6318615383989229 usage=0.0177 lap=0.861 AUROC=0.5691381337513807 cls=0.4405720227956772 rec_lpips=0.10902428418397904 inj_lpips=0.29223904439381193 inj_dice=0.47714992080415997 inj_rate=0.2061321160391621 pig_con=0.8940291404724121 swap_lpips=0.1963548564485141
+epoch 112 train=5.1804 val=2.3070 psnr=29.23 u_psnr=29.589455484214465 u_change=0.02558712654614023 loc=0.7530045275445123 dice=0.6176216733737254 usage=0.0183 lap=0.834 AUROC=0.568651203667415 cls=0.4402707558870316 rec_lpips=0.11059342741966248 inj_lpips=0.29120656847953796 inj_dice=0.4960477948188782 inj_rate=0.20569099469677263 pig_con=0.8915389537811279 swap_lpips=0.19548342483384268
+epoch 113 train=5.1755 val=2.3326 psnr=29.12 u_psnr=29.538021432115272 u_change=0.026228334289044142 loc=0.7477778709316121 dice=0.6396007716186404 usage=0.0178 lap=0.855 AUROC=0.5673091768506312 cls=0.44011874437332155 rec_lpips=0.10959922164678573 inj_lpips=0.29070481445108143 inj_dice=0.4865302102906363 inj_rate=0.22234664954569028 pig_con=0.8915769958496094 swap_lpips=0.1963523519890649
+epoch 114 train=5.1865 val=2.5372 psnr=29.38 u_psnr=29.511077909214073 u_change=0.027502022151436125 loc=0.7791343966530124 dice=0.7863471451706774 usage=0.0189 lap=0.832 AUROC=0.567071649980404 cls=0.44016057431697847 rec_lpips=0.1107565438747406 inj_lpips=0.29293848999908995 inj_dice=0.44412071790013996 inj_rate=0.21796607809222263 pig_con=0.8920741081237793 swap_lpips=0.19912934303283691
+epoch 115 train=5.1653 val=2.3015 psnr=29.22 u_psnr=29.53632276795675 u_change=0.026613711778606688 loc=0.7579145235439735 dice=0.6181182624317529 usage=0.0177 lap=0.843 AUROC=0.5698032089880167 cls=0.440465532541275 rec_lpips=0.1097482281923294 inj_lpips=0.28937252291611265 inj_dice=0.4864697882107326 inj_rate=0.20236469222151715 pig_con=0.8925633335113525 swap_lpips=0.19426663645676204
+epoch 116 train=5.1853 val=2.3919 psnr=29.29 u_psnr=29.537310829990844 u_change=0.025742700789123774 loc=0.7328701107418936 dice=0.6496909753544124 usage=0.0181 lap=0.823 AUROC=0.5699694777971758 cls=0.4406603264808655 rec_lpips=0.11033348083496093 inj_lpips=0.28952873178890776 inj_dice=0.48300907015800476 inj_rate=0.21506604519875153 pig_con=0.8917295265197754 swap_lpips=0.19576335166181838
+epoch 117 train=5.1817 val=2.3252 psnr=29.12 u_psnr=29.375055254177582 u_change=0.02566928556188941 loc=0.7918126880102405 dice=0.6315086380703243 usage=0.0175 lap=0.858 AUROC=0.5715490314841866 cls=0.44206134021282195 rec_lpips=0.10941372603178025 inj_lpips=0.28926393602575573 inj_dice=0.4883789462702615 inj_rate=0.19551095819991568 pig_con=0.8918594551086426 swap_lpips=0.1938598624297551
+epoch 118 train=5.1846 val=2.2929 psnr=28.93 u_psnr=29.55046656105155 u_change=0.02473629718380315 loc=0.7610520700755837 dice=0.5975982133797774 usage=0.0189 lap=0.835 AUROC=0.5690906283773352 cls=0.44214895367622375 rec_lpips=0.11018172234296798 inj_lpips=0.2876024969986507 inj_dice=0.49006928290639606 inj_rate=0.2154237365593081 pig_con=0.8938117027282715 swap_lpips=0.19612132545028413
+epoch 119 train=5.1650 val=2.3382 psnr=29.16 u_psnr=29.53952084838026 u_change=0.02491695759817958 loc=0.7262906578740177 dice=0.6184707553837243 usage=0.0168 lap=0.846 AUROC=0.5669528865452905 cls=0.44178950548171997 rec_lpips=0.10856638699769974 inj_lpips=0.28769414126873016 inj_dice=0.4924429569925581 inj_rate=0.21336774171694464 pig_con=0.8924360942840576 swap_lpips=0.19389535060950688
+epoch 120 train=5.1750 val=2.4615 psnr=29.13 u_psnr=29.541925594164375 u_change=0.026169855879353627 loc=0.7519745792191044 dice=0.7387455673668328 usage=0.0184 lap=0.834 AUROC=0.5629268060949394 cls=0.44198245108127593 rec_lpips=0.11105630666017532 inj_lpips=0.29084073858601706 inj_dice=0.45174733655793325 inj_rate=0.21930157976306003 pig_con=0.8906253433227539 swap_lpips=0.19657999277114868
+epoch 121 train=5.1695 val=2.3201 psnr=28.86 u_psnr=29.480142891682664 u_change=0.025038777384907007 loc=0.7756311279432331 dice=0.6798989824422701 usage=0.0184 lap=0.839 AUROC=0.5603733922399972 cls=0.44218037188053133 rec_lpips=0.11244685143232346 inj_lpips=0.29038035018103464 inj_dice=0.4635870030948094 inj_rate=0.21322810001995252 pig_con=0.8937453842163086 swap_lpips=0.1959694144981248
+epoch 122 train=5.1649 val=2.2950 psnr=29.11 u_psnr=29.47991553000536 u_change=0.02320146993068712 loc=0.7437252818281271 dice=0.5863955061090743 usage=0.0171 lap=0.841 AUROC=0.561525397560599 cls=0.4419455450773239 rec_lpips=0.10897442013025284 inj_lpips=0.28803741719041553 inj_dice=0.5008739062717983 inj_rate=0.2038074408698341 pig_con=0.892823133468628 swap_lpips=0.19630097491400583
+epoch 123 train=5.1477 val=2.4382 psnr=29.03 u_psnr=29.52679897999559 u_change=0.024461541990084306 loc=0.751067398209872 dice=0.7307660523362047 usage=0.0183 lap=0.836 AUROC=0.5608840750109856 cls=0.44251786470413207 rec_lpips=0.11286440968513489 inj_lpips=0.29080188487257275 inj_dice=0.44846967288425993 inj_rate=0.20090334765289142 pig_con=0.8895532894134521 swap_lpips=0.19715911043541773
+epoch 124 train=5.1545 val=2.3649 psnr=28.95 u_psnr=29.394749795234503 u_change=0.023885417197431837 loc=0.7513687526847125 dice=0.6621174225657005 usage=0.0171 lap=0.856 AUROC=0.5586038170568046 cls=0.4424898028373718 rec_lpips=0.11028498470783234 inj_lpips=0.2891374272959573 inj_dice=0.4650470401559557 inj_rate=0.20800891583380493 pig_con=0.8921085166931152 swap_lpips=0.19632371940783092
+epoch 125 train=5.1605 val=2.4025 psnr=28.11 u_psnr=28.777982547315595 u_change=0.025303735198186978 loc=0.739486406832205 dice=0.674947748972675 usage=0.0181 lap=0.879 AUROC=0.555236873671334 cls=0.4433236163854599 rec_lpips=0.11397728949785232 inj_lpips=0.28881398907729555 inj_dice=0.4615419549601419 inj_rate=0.22381977332027062 pig_con=0.8928713226318359 swap_lpips=0.1960044652223587
+epoch 126 train=5.1306 val=2.3677 psnr=29.09 u_psnr=29.255050268588736 u_change=0.02430714261052864 loc=0.7696764251636276 dice=0.6754364807774701 usage=0.0172 lap=0.842 AUROC=0.553698887186613 cls=0.4439429432153702 rec_lpips=0.11116600394248963 inj_lpips=0.28778605588844847 inj_dice=0.4564153892653329 inj_rate=0.2259054217973481 pig_con=0.8921566390991211 swap_lpips=0.19580253213644028
+epoch 127 train=5.1362 val=2.2967 psnr=29.01 u_psnr=29.427960873695085 u_change=0.022809882748073766 loc=0.7750185414167365 dice=0.5726350505110316 usage=0.0156 lap=0.839 AUROC=0.5518343012553295 cls=0.44420167326927185 rec_lpips=0.11072619318962097 inj_lpips=0.2836854692016329 inj_dice=0.5223400379930224 inj_rate=0.21158738661071527 pig_con=0.8924500560760498 swap_lpips=0.19013716919081552
+epoch 128 train=5.1646 val=2.2916 psnr=29.00 u_psnr=29.570833841162884 u_change=0.021946522540279796 loc=0.7278196680446736 dice=0.5843183796662162 usage=0.0161 lap=0.835 AUROC=0.5515017636370114 cls=0.44441715240478513 rec_lpips=0.10941111892461777 inj_lpips=0.28434436874730246 inj_dice=0.5077743359974453 inj_rate=0.2319623278858869 pig_con=0.8930225563049317 swap_lpips=0.19221388122865132
+epoch 129 train=5.1526 val=2.3255 psnr=28.89 u_psnr=29.4398011422286 u_change=0.02194462058001331 loc=0.7726439004084227 dice=0.6354791963194298 usage=0.0168 lap=0.834 AUROC=0.5515017636370115 cls=0.445159210562706 rec_lpips=0.11103628307580948 inj_lpips=0.2869203154529844 inj_dice=0.4833670513970511 inj_rate=0.22068978295378064 pig_con=0.8903681564331055 swap_lpips=0.19385603496006557
+epoch 130 train=5.1396 val=2.3719 psnr=28.96 u_psnr=29.4111884596534 u_change=0.022880321900759424 loc=0.7307378988918607 dice=0.6279490411750913 usage=0.0165 lap=0.842 AUROC=0.5475825702782627 cls=0.44462932765483854 rec_lpips=0.11032633602619171 inj_lpips=0.2846797215087073 inj_dice=0.4828068103109087 inj_rate=0.21059454556392587 pig_con=0.8915910243988037 swap_lpips=0.19538883864879608
+epoch 131 train=5.1044 val=2.2614 psnr=28.87 u_psnr=29.395206708321695 u_change=0.021423611756680266 loc=0.751879642490903 dice=0.5009798676288397 usage=0.0165 lap=0.843 AUROC=0.542606382347003 cls=0.4432191526889801 rec_lpips=0.10957099586725234 inj_lpips=0.2830286409173693 inj_dice=0.5343373119831085 inj_rate=0.21267286623301712 pig_con=0.8897482776641845 swap_lpips=0.19193855353764125
+epoch 132 train=5.1526 val=2.2601 psnr=28.94 u_psnr=29.390726946279656 u_change=0.021130297532571212 loc=0.7846075302387021 dice=0.49401915085563386 usage=0.0159 lap=0.842 AUROC=0.5467631025759789 cls=0.4435800886154175 rec_lpips=0.10982117682695389 inj_lpips=0.2820456943341664 inj_dice=0.5337377190589905 inj_rate=0.20391805712943492 pig_con=0.8903780364990235 swap_lpips=0.19008492997714452
+epoch 133 train=5.0968 val=2.2743 psnr=28.64 u_psnr=29.296309570773285 u_change=0.02085306595212647 loc=0.7545130678952918 dice=0.4989076628737925 usage=0.0164 lap=0.863 AUROC=0.5471253310530754 cls=0.4442491394281387 rec_lpips=0.1098543432354927 inj_lpips=0.281196545277323 inj_dice=0.5429294449942452 inj_rate=0.2179393343951391 pig_con=0.890346794128418 swap_lpips=0.19099396680082595
+epoch 134 train=5.1287 val=2.2967 psnr=28.20 u_psnr=29.153629878746337 u_change=0.021232806146144867 loc=0.7453912289326413 dice=0.6029481075880095 usage=0.0161 lap=0.869 AUROC=0.5408368071638104 cls=0.4435410797595978 rec_lpips=0.11137138068675995 inj_lpips=0.2832298789705549 inj_dice=0.4948550420148032 inj_rate=0.211921870060589 pig_con=0.8929480743408204 swap_lpips=0.1926211076123374
+epoch 135 train=5.1354 val=2.4697 psnr=28.85 u_psnr=29.198791829525096 u_change=0.021631898491510322 loc=0.7588906445232974 dice=0.7048296965951995 usage=0.0166 lap=0.845 AUROC=0.5400232776332823 cls=0.4431841415166855 rec_lpips=0.11337127447128297 inj_lpips=0.2859984316996166 inj_dice=0.44918554595538546 inj_rate=0.20738834239866422 pig_con=0.8919529342651367 swap_lpips=0.1951416933110782
+epoch 136 train=5.1376 val=2.3748 psnr=28.89 u_psnr=29.413428838063993 u_change=0.02238984519083585 loc=0.713918702192897 dice=0.599553793668747 usage=0.0168 lap=0.819 AUROC=0.543663376919514 cls=0.4428383255004883 rec_lpips=0.10973824024200439 inj_lpips=0.2817910462617874 inj_dice=0.4955061972141266 inj_rate=0.20286483965490176 pig_con=0.8910627460479736 swap_lpips=0.19357750245503016
+epoch 137 train=5.1234 val=2.5035 psnr=28.62 u_psnr=29.31643575404504 u_change=0.02317993003608925 loc=0.7221801854983312 dice=0.7548602190543348 usage=0.0174 lap=0.840 AUROC=0.5437465113240936 cls=0.444133358001709 rec_lpips=0.11354442059993744 inj_lpips=0.2853800931147167 inj_dice=0.44201676334653583 inj_rate=0.1980159460850384 pig_con=0.8924515533447266 swap_lpips=0.19625563600233623
+epoch 138 train=5.1566 val=2.3220 psnr=28.54 u_psnr=29.243677838414865 u_change=0.022173625017915453 loc=0.763371541840854 dice=0.5831567397429132 usage=0.0182 lap=0.851 AUROC=0.5419531834538782 cls=0.4441413539648056 rec_lpips=0.11269671976566314 inj_lpips=0.2820581729922976 inj_dice=0.4934183146272387 inj_rate=0.2183378921902698 pig_con=0.8932557773590087 swap_lpips=0.19409628212451935
+epoch 139 train=5.1340 val=2.3724 psnr=28.85 u_psnr=29.426542083721607 u_change=0.021742130862548947 loc=0.7249144948070722 dice=0.6629489946553088 usage=0.0160 lap=0.832 AUROC=0.5387940760798565 cls=0.4445405215024948 rec_lpips=0.11067554950714112 inj_lpips=0.28258104835237774 inj_dice=0.4688393345900944 inj_rate=0.20789828734553378 pig_con=0.893006534576416 swap_lpips=0.19272934645414352
+epoch 140 train=5.1186 val=2.4287 psnr=28.81 u_psnr=29.22134254018761 u_change=0.023042720409908464 loc=0.6969548652908738 dice=0.6658893626505934 usage=0.0164 lap=0.842 AUROC=0.5372026460493343 cls=0.4431208950281143 rec_lpips=0.11082804381847382 inj_lpips=0.28134614654949736 inj_dice=0.46811108929770334 inj_rate=0.22675485325896222 pig_con=0.891361722946167 swap_lpips=0.19304354169539042
+epoch 141 train=5.1030 val=2.3423 psnr=28.65 u_psnr=29.381323414300653 u_change=0.021636993690793003 loc=0.7321559380146819 dice=0.5948248615297745 usage=0.0171 lap=0.844 AUROC=0.5384852911485611 cls=0.4432587033510208 rec_lpips=0.11160561829805374 inj_lpips=0.2803470960685185 inj_dice=0.497867797102247 inj_rate=0.19675625471965127 pig_con=0.8907069587707519 swap_lpips=0.19390147817986353
+epoch 142 train=5.1185 val=2.3202 psnr=28.74 u_psnr=29.44068573888586 u_change=0.021908376831561327 loc=0.7479227968602248 dice=0.5651333604565286 usage=0.0172 lap=0.846 AUROC=0.5377489578508569 cls=0.44390883028507233 rec_lpips=0.10937324464321137 inj_lpips=0.27926765169416157 inj_dice=0.5008321574756077 inj_rate=0.19981442165115607 pig_con=0.8931810569763183 swap_lpips=0.19255082309246063
+epoch 143 train=5.1402 val=2.3231 psnr=28.78 u_psnr=29.475293553584784 u_change=0.02125225236107196 loc=0.7165527020173282 dice=0.5955532317189133 usage=0.0160 lap=0.822 AUROC=0.5342157456562273 cls=0.4440332943201065 rec_lpips=0.10931507647037506 inj_lpips=0.28027819097042084 inj_dice=0.4983682760170528 inj_rate=0.21505291533211005 pig_con=0.8931685256958007 swap_lpips=0.19138479658535548
+epoch 144 train=5.1098 val=2.3284 psnr=28.50 u_psnr=29.313000321487127 u_change=0.02014064702338406 loc=0.752626567779757 dice=0.6490363971454891 usage=0.0163 lap=0.852 AUROC=0.5394116459424473 cls=0.4429654264450073 rec_lpips=0.11202942341566086 inj_lpips=0.28110596537590027 inj_dice=0.47094711661338806 inj_rate=0.199354763912118 pig_con=0.8923051166534424 swap_lpips=0.19418042791741236
+epoch 145 train=5.1180 val=2.4710 psnr=28.82 u_psnr=29.38190320760796 u_change=0.022008697435792004 loc=0.7029496131189561 dice=0.7008003709823127 usage=0.0165 lap=0.828 AUROC=0.538972221232527 cls=0.4425577121973038 rec_lpips=0.11114799380302429 inj_lpips=0.2820730613810675 inj_dice=0.44654292719704763 inj_rate=0.20694172123204108 pig_con=0.8921953678131104 swap_lpips=0.1943922990134784
+epoch 146 train=5.1054 val=2.3380 psnr=28.68 u_psnr=29.455158953514633 u_change=0.020974658163530484 loc=0.7367769814985401 dice=0.6563634459427962 usage=0.0158 lap=0.824 AUROC=0.5346551703661476 cls=0.44246614098548886 rec_lpips=0.11151705503463745 inj_lpips=0.2805507183074951 inj_dice=0.46970389996256146 inj_rate=0.2109790454092233 pig_con=0.8922856140136719 swap_lpips=0.1917069490466799
+epoch 147 train=5.0932 val=2.3803 psnr=28.75 u_psnr=29.41851345286991 u_change=0.02199394315747278 loc=0.721071995363257 dice=0.6527464380414467 usage=0.0169 lap=0.837 AUROC=0.5399460814004584 cls=0.44214174151420593 rec_lpips=0.10929976493120193 inj_lpips=0.2799152859619686 inj_dice=0.47053918668201994 inj_rate=0.1992340162396431 pig_con=0.892763786315918 swap_lpips=0.19424994502748763
+epoch 148 train=5.0939 val=2.2929 psnr=28.77 u_psnr=29.5121369165025 u_change=0.020898754508899792 loc=0.7386928587538757 dice=0.6025796524417681 usage=0.0148 lap=0.825 AUROC=0.5363237966294937 cls=0.4424517047405243 rec_lpips=0.10962593168020249 inj_lpips=0.2791944763490132 inj_dice=0.49217348865100313 inj_rate=0.2295430866272553 pig_con=0.8918030261993408 swap_lpips=0.18819740840366908
+epoch 149 train=5.1308 val=2.3891 psnr=28.94 u_psnr=29.582157188680664 u_change=0.021980661965374435 loc=0.7238706219356631 dice=0.6645270191778349 usage=0.0162 lap=0.834 AUROC=0.5393522642248905 cls=0.4425062870979309 rec_lpips=0.10917420625686645 inj_lpips=0.2792925110885075 inj_dice=0.4658963850566319 inj_rate=0.21471152001101038 pig_con=0.8894275379180908 swap_lpips=0.1917917930654117
+epoch 150 train=5.1154 val=2.3565 psnr=28.65 u_psnr=29.40966672635819 u_change=0.021244031443659748 loc=0.7346155730366891 dice=0.6611667203856265 usage=0.0170 lap=0.840 AUROC=0.5367513449959027 cls=0.4417790675163269 rec_lpips=0.1114184468984604 inj_lpips=0.28075011500290464 inj_dice=0.45644459554127287 inj_rate=0.21992864200602408 pig_con=0.8909727764129639 swap_lpips=0.1940589121409825
+epoch 151 train=5.0957 val=2.3246 psnr=28.84 u_psnr=29.39276317648934 u_change=0.020695755956694484 loc=0.7246626409877128 dice=0.598633383369572 usage=0.0155 lap=0.859 AUROC=0.5367157159653686 cls=0.4422010540962219 rec_lpips=0.10911336213350296 inj_lpips=0.2772905592407499 inj_dice=0.493650564125606 inj_rate=0.2220018130281697 pig_con=0.8896944808959961 swap_lpips=0.19030035180704935
+epoch 152 train=5.0825 val=2.4119 psnr=29.05 u_psnr=29.5393734442641 u_change=0.020977751684508154 loc=0.759970817205687 dice=0.6789188375623207 usage=0.0159 lap=0.835 AUROC=0.5371551406752889 cls=0.4419120055437088 rec_lpips=0.11011554777622223 inj_lpips=0.27775060491902487 inj_dice=0.46300515958241056 inj_rate=0.2028441419420035 pig_con=0.8875713634490967 swap_lpips=0.191159830561706
+epoch 153 train=5.0854 val=2.3301 psnr=29.26 u_psnr=29.669678214889636 u_change=0.020237266352134093 loc=0.713041005669013 dice=0.5281080399084411 usage=0.0150 lap=0.847 AUROC=0.5417631619576965 cls=0.4416860991716385 rec_lpips=0.1070966076850891 inj_lpips=0.2742546328476497 inj_dice=0.5282016651971 inj_rate=0.21797018433394638 pig_con=0.8917898464202881 swap_lpips=0.18884732467787607
+epoch 154 train=5.1178 val=2.3140 psnr=28.82 u_psnr=29.658434919373885 u_change=0.02145784787301506 loc=0.7479693792116587 dice=0.6784817613954619 usage=0.0168 lap=0.844 AUROC=0.5425945060034916 cls=0.443507137298584 rec_lpips=0.11013035774230957 inj_lpips=0.27859132630484446 inj_dice=0.45983957392828806 inj_rate=0.21200605190318564 pig_con=0.8894953536987305 swap_lpips=0.19059303935085023
+epoch 155 train=5.0318 val=2.2982 psnr=29.29 u_psnr=29.784789141602825 u_change=0.02064675441943109 loc=0.7442298741233356 dice=0.553785067965326 usage=0.0162 lap=0.845 AUROC=0.539304758850845 cls=0.4430211269855499 rec_lpips=0.10540814161300659 inj_lpips=0.27559722321374075 inj_dice=0.5138732365199498 inj_rate=0.20189042802414167 pig_con=0.8922789859771728 swap_lpips=0.19053687687431062
+epoch 156 train=5.0736 val=2.4217 psnr=29.10 u_psnr=29.674748900713908 u_change=0.022442232484796217 loc=0.7419444420824259 dice=0.7259036180541272 usage=0.0175 lap=0.842 AUROC=0.5390909846676406 cls=0.4419454449415207 rec_lpips=0.10717629730701446 inj_lpips=0.27782211346285685 inj_dice=0.4493169869695391 inj_rate=0.20896396283870158 pig_con=0.8903991794586181 swap_lpips=0.19326047705752508
+epoch 157 train=5.0621 val=2.3591 psnr=29.14 u_psnr=29.773875902695327 u_change=0.020778721198439598 loc=0.7929559903783512 dice=0.684092980670178 usage=0.0168 lap=0.853 AUROC=0.5434852317668436 cls=0.4420479595661163 rec_lpips=0.10857957124710083 inj_lpips=0.2773998592581068 inj_dice=0.45669713616371155 inj_rate=0.2104133519789447 pig_con=0.8900624084472656 swap_lpips=0.19046914045299804
+epoch 158 train=5.0712 val=2.2765 psnr=29.25 u_psnr=29.96278694321008 u_change=0.02132806245104543 loc=0.7166155958915565 dice=0.5024643668317782 usage=0.0165 lap=0.838 AUROC=0.5442096887210366 cls=0.4418524158000946 rec_lpips=0.10487375974655151 inj_lpips=0.2735207825899124 inj_dice=0.5323649900300162 inj_rate=0.22694570474002673 pig_con=0.8903186988830566 swap_lpips=0.19141379850251333
+epoch 159 train=5.0799 val=2.2726 psnr=29.45 u_psnr=29.85823059264598 u_change=0.01945665824626173 loc=0.8097870118122245 dice=0.6086523395002358 usage=0.0154 lap=0.830 AUROC=0.5451241671714113 cls=0.4410543239116669 rec_lpips=0.10611886024475098 inj_lpips=0.2757384457758495 inj_dice=0.48356914094516207 inj_rate=0.22300136024537293 pig_con=0.889104642868042 swap_lpips=0.18914654957396643
+epoch 160 train=5.0696 val=2.3909 psnr=29.22 u_psnr=29.850129360750017 u_change=0.02216753483350788 loc=0.7207764858510352 dice=0.676190340612817 usage=0.0168 lap=0.839 AUROC=0.5581287633163501 cls=0.4408234304189682 rec_lpips=0.1085254767537117 inj_lpips=0.27617933068956646 inj_dice=0.4685558591570173 inj_rate=0.22071076346480328 pig_con=0.8881029796600342 swap_lpips=0.1895894929766655
+epoch 161 train=5.0642 val=2.4001 psnr=28.99 u_psnr=29.58150725519776 u_change=0.021538034048197523 loc=0.7730403410012048 dice=0.68740561674899 usage=0.0177 lap=0.866 AUROC=0.5582118977209297 cls=0.4411337870359421 rec_lpips=0.10962746769189835 inj_lpips=0.27684001198836733 inj_dice=0.44953933358192444 inj_rate=0.21211813033922858 pig_con=0.8889413547515869 swap_lpips=0.19191984512976237
+epoch 162 train=5.0906 val=2.3362 psnr=29.51 u_psnr=30.101023469947048 u_change=0.02095642263468887 loc=0.7998394699519458 dice=0.6815433164281169 usage=0.0172 lap=0.844 AUROC=0.5581762686903956 cls=0.4414694410562515 rec_lpips=0.10579732298851013 inj_lpips=0.2749331316777638 inj_dice=0.46003597123282297 inj_rate=0.23345663657654886 pig_con=0.890136022567749 swap_lpips=0.19100364191191538
+epoch 163 train=5.0367 val=2.2039 psnr=29.68 u_psnr=30.277317895733034 u_change=0.020229484919192537 loc=0.767842714849968 dice=0.47823943784822504 usage=0.0146 lap=0.829 AUROC=0.5595064191636678 cls=0.44175386905670166 rec_lpips=0.10339555829763412 inj_lpips=0.2721206098794937 inj_dice=0.5415536974157605 inj_rate=0.22372959926724434 pig_con=0.8912710952758789 swap_lpips=0.18718077455248153
+epoch 164 train=5.0992 val=2.3317 psnr=29.73 u_psnr=30.080904667284397 u_change=0.02126173222703593 loc=0.7786975060345315 dice=0.6023742339397803 usage=0.0172 lap=0.832 AUROC=0.5603496395529745 cls=0.4416200435161591 rec_lpips=0.10477916434407235 inj_lpips=0.2735834526164191 inj_dice=0.48750862904957365 inj_rate=0.22572444022997565 pig_con=0.88953049659729 swap_lpips=0.1922465924705778
+epoch 165 train=5.0577 val=2.3863 psnr=29.82 u_psnr=30.140298647202503 u_change=0.02195582216206406 loc=0.799173348094771 dice=0.6569679069706774 usage=0.0175 lap=0.828 AUROC=0.5602546288048835 cls=0.442238986492157 rec_lpips=0.10392682462930679 inj_lpips=0.2735432343823569 inj_dice=0.4662037662097386 inj_rate=0.20973700317351715 pig_con=0.889371223449707 swap_lpips=0.19104253820010594
+epoch 166 train=5.0570 val=2.3932 psnr=29.93 u_psnr=30.227223679641178 u_change=0.02264252022307898 loc=0.8877577457533956 dice=0.71649270827376 usage=0.0195 lap=0.847 AUROC=0.5624517523544851 cls=0.442648805975914 rec_lpips=0.10548678010702134 inj_lpips=0.2753198891878128 inj_dice=0.43578279869897024 inj_rate=0.2223179583316264 pig_con=0.8903800678253174 swap_lpips=0.19139845562832697
+epoch 167 train=5.0655 val=2.2901 psnr=29.62 u_psnr=30.07792109447252 u_change=0.02062019712424704 loc=0.7908334891062067 dice=0.5714897413657406 usage=0.0154 lap=0.853 AUROC=0.5701713756368689 cls=0.44129805266857147 rec_lpips=0.10291927009820938 inj_lpips=0.2713821658066341 inj_dice=0.5008646036897387 inj_rate=0.22244087833425272 pig_con=0.8905617904663086 swap_lpips=0.1894132537501199
+epoch 168 train=5.0552 val=2.3393 psnr=29.67 u_psnr=30.073856467607172 u_change=0.020122118826423372 loc=0.8516234851209161 dice=0.5930353959611668 usage=0.0162 lap=0.845 AUROC=0.5710264723696867 cls=0.44061388075351715 rec_lpips=0.10494874596595764 inj_lpips=0.2716566835130964 inj_dice=0.5023576276642936 inj_rate=0.21535837379000758 pig_con=0.8877123832702637 swap_lpips=0.1876349981342043
+epoch 169 train=5.0631 val=2.2734 psnr=29.60 u_psnr=30.33000899820177 u_change=0.020668516401201487 loc=0.8322616734098767 dice=0.6373313934960234 usage=0.0175 lap=0.830 AUROC=0.5782591655681049 cls=0.4402508050203323 rec_lpips=0.10517536848783493 inj_lpips=0.2729372786624091 inj_dice=0.4690203922135489 inj_rate=0.206987077937178 pig_con=0.8915300273895264 swap_lpips=0.19041143996374948
+epoch 170 train=5.0501 val=2.3363 psnr=29.88 u_psnr=30.384758172004286 u_change=0.021083599322342446 loc=0.8925531653607499 dice=0.677989953615534 usage=0.0181 lap=0.828 AUROC=0.5774515742093325 cls=0.4406536787748337 rec_lpips=0.10397609680891037 inj_lpips=0.2730991265603474 inj_dice=0.46792071206229074 inj_rate=0.21218663324480472 pig_con=0.8910185432434082 swap_lpips=0.1897192160998072
+epoch 171 train=5.0817 val=2.3906 psnr=29.82 u_psnr=30.47687484224636 u_change=0.02272602596453258 loc=0.8826469958522019 dice=0.7220039818230577 usage=0.0195 lap=0.839 AUROC=0.5818458213085356 cls=0.44092649638652803 rec_lpips=0.10379986941814423 inj_lpips=0.2724725029298237 inj_dice=0.45441642829350065 inj_rate=0.2150259409909663 pig_con=0.8882458972930908 swap_lpips=0.1915675061089652
+epoch 172 train=5.0491 val=2.3144 psnr=29.93 u_psnr=30.502404862272904 u_change=0.02171053920340325 loc=0.9247931874268024 dice=0.6936120297026447 usage=0.0187 lap=0.827 AUROC=0.5783066709421503 cls=0.44226626634597777 rec_lpips=0.10357822686433792 inj_lpips=0.2729841832603727 inj_dice=0.4512132278510502 inj_rate=0.20272978800146477 pig_con=0.8911522674560547 swap_lpips=0.1909597675715174
+epoch 173 train=5.0481 val=2.2163 psnr=29.62 u_psnr=30.302712272396242 u_change=0.020682835020124912 loc=0.868475749000932 dice=0.5331714802179174 usage=0.0163 lap=0.846 AUROC=0.5804800418047292 cls=0.44248141169548033 rec_lpips=0.10318832784891128 inj_lpips=0.27115929978234427 inj_dice=0.5115124923842294 inj_rate=0.212049415739982 pig_con=0.8917000484466553 swap_lpips=0.18885451235941478
+epoch 174 train=5.0293 val=2.4483 psnr=30.06 u_psnr=30.11219888912105 u_change=0.02273468945973686 loc=1.0496100532105377 dice=0.7289301842216431 usage=0.0213 lap=0.835 AUROC=0.5853730953314094 cls=0.44234789550304415 rec_lpips=0.10595448583364486 inj_lpips=0.27193163548197063 inj_dice=0.4433221774441855 inj_rate=0.20037889610166135 pig_con=0.8921753692626954 swap_lpips=0.18925269267388753
+epoch 175 train=5.0205 val=2.3379 psnr=29.69 u_psnr=30.472685366865782 u_change=0.022181513852306774 loc=0.9544231502982542 dice=0.6922772320236746 usage=0.0199 lap=0.852 AUROC=0.5854206007054548 cls=0.44242583096027377 rec_lpips=0.10352441161870957 inj_lpips=0.2719677324805941 inj_dice=0.45408576301165987 inj_rate=0.19922387454172838 pig_con=0.8882877922058106 swap_lpips=0.1911832211273057
+epoch 176 train=5.0223 val=2.2360 psnr=29.73 u_psnr=30.33472218318719 u_change=0.020640291839039752 loc=0.8789925029924308 dice=0.6168764677104048 usage=0.0166 lap=0.815 AUROC=0.5889835037588627 cls=0.44094007909297944 rec_lpips=0.10407025158405304 inj_lpips=0.2707023450306484 inj_dice=0.46513684732573374 inj_rate=0.2154503723849421 pig_con=0.8907943725585937 swap_lpips=0.1899345346859523
+epoch 177 train=5.0308 val=2.3485 psnr=29.41 u_psnr=30.287154903161433 u_change=0.022652468610821024 loc=0.884694030988756 dice=0.6664581880794735 usage=0.0186 lap=0.805 AUROC=0.5944466217740882 cls=0.44119244277477265 rec_lpips=0.10550038486719132 inj_lpips=0.2703831855739866 inj_dice=0.47035942333085196 inj_rate=0.22213944776550584 pig_con=0.8903513336181641 swap_lpips=0.18972176845584596
+epoch 178 train=5.0165 val=2.4503 psnr=30.23 u_psnr=30.49246943370389 u_change=0.021951317321509123 loc=1.077355209737949 dice=0.7589400978538934 usage=0.0216 lap=0.827 AUROC=0.5930570895832591 cls=0.4406825888156891 rec_lpips=0.10359925359487533 inj_lpips=0.2717226722410747 inj_dice=0.4356652796268463 inj_rate=0.21235145158741786 pig_con=0.8886540985107422 swap_lpips=0.1886650664465768
+epoch 179 train=5.0061 val=2.3967 psnr=30.03 u_psnr=30.45911118649776 u_change=0.021803752253098146 loc=1.0740777542808155 dice=0.7138899423944669 usage=0.0205 lap=0.830 AUROC=0.5936746594458497 cls=0.44084577679634096 rec_lpips=0.10305474787950515 inj_lpips=0.2703621770654406 inj_dice=0.45945254819733755 inj_rate=0.20599081140497458 pig_con=0.8886465167999268 swap_lpips=0.18816216609307698
+epoch 180 train=5.0379 val=2.3614 psnr=29.47 u_psnr=30.212712590855965 u_change=0.02179530944808253 loc=0.9610437594186959 dice=0.7717311363520585 usage=0.0189 lap=0.860 AUROC=0.6002897827816771 cls=0.43953272700309753 rec_lpips=0.10318597316741944 inj_lpips=0.27092362301690237 inj_dice=0.438436542238508 inj_rate=0.20166117212046747 pig_con=0.8881038284301758 swap_lpips=0.1892214992216655
+epoch 181 train=5.0137 val=2.2349 psnr=29.63 u_psnr=30.3659324071886 u_change=0.02144162010933672 loc=0.9769699194438671 dice=0.6456404433945032 usage=0.0187 lap=0.818 AUROC=0.6033301267205853 cls=0.43915192544460296 rec_lpips=0.10313457667827607 inj_lpips=0.2702683763844626 inj_dice=0.46755621262959074 inj_rate=0.2213705736009971 pig_con=0.8907060241699218 swap_lpips=0.18989193545920507
+epoch 182 train=5.0135 val=2.2220 psnr=29.63 u_psnr=30.2081982339407 u_change=0.019646966929680536 loc=0.9253460284805428 dice=0.5669525036444855 usage=0.0168 lap=0.842 AUROC=0.6089120081709243 cls=0.437310910820961 rec_lpips=0.1028870102763176 inj_lpips=0.26953297001974924 inj_dice=0.49092537590435575 inj_rate=0.2175306784717933 pig_con=0.8923230457305908 swap_lpips=0.18823640261377608
+epoch 183 train=5.0104 val=2.2902 psnr=29.58 u_psnr=30.28924297766087 u_change=0.020315544812807014 loc=0.8825095699257909 dice=0.5865426136943417 usage=0.0168 lap=0.823 AUROC=0.6092445457892425 cls=0.43747376203536986 rec_lpips=0.10281099647283554 inj_lpips=0.26839213711874826 inj_dice=0.49406258123261587 inj_rate=0.21230884366061376 pig_con=0.8891075611114502 swap_lpips=0.188399433025292
+epoch 184 train=5.0023 val=2.3402 psnr=29.84 u_psnr=30.33233779929248 u_change=0.020854438322463205 loc=0.9703711259518621 dice=0.6772563415249502 usage=0.0181 lap=0.835 AUROC=0.612237384354105 cls=0.43666897773742674 rec_lpips=0.10193406671285629 inj_lpips=0.2690704656498773 inj_dice=0.464186178786414 inj_rate=0.22137378771667895 pig_con=0.8905796718597412 swap_lpips=0.18928791795458114
+epoch 185 train=4.9948 val=2.3145 psnr=29.62 u_psnr=30.38527762347702 u_change=0.0200741228514484 loc=0.8865059526804517 dice=0.5758591060798 usage=0.0156 lap=0.840 AUROC=0.6149451906746951 cls=0.43652820110321044 rec_lpips=0.10283438339829445 inj_lpips=0.26846530182021006 inj_dice=0.5131521097251347 inj_rate=0.20783630499373312 pig_con=0.8870011901855469 swap_lpips=0.18778525505747115
+epoch 186 train=5.0137 val=2.3637 psnr=29.62 u_psnr=30.244348433778363 u_change=0.02079800912179053 loc=1.0141230510198 dice=0.6901025340313048 usage=0.0193 lap=0.853 AUROC=0.6168810346670466 cls=0.436405411362648 rec_lpips=0.10321639001369476 inj_lpips=0.26901992516858236 inj_dice=0.4578500304903303 inj_rate=0.21550419975234114 pig_con=0.8895843696594238 swap_lpips=0.18856102973222733
+epoch 187 train=5.0011 val=2.2734 psnr=29.44 u_psnr=30.27053436551921 u_change=0.020499864925763438 loc=0.9218762362009912 dice=0.6565038782405103 usage=0.0180 lap=0.847 AUROC=0.6187931259723756 cls=0.43543500900268556 rec_lpips=0.10402009814977646 inj_lpips=0.26852449987615856 inj_dice=0.46747082471847534 inj_rate=0.20778981434262317 pig_con=0.8884551906585694 swap_lpips=0.18962319514581136
+epoch 188 train=4.9837 val=2.2232 psnr=29.41 u_psnr=30.43850937214682 u_change=0.020063807223258272 loc=0.8778878199847302 dice=0.6070610289498577 usage=0.0167 lap=0.840 AUROC=0.6186684243655064 cls=0.4363069409132004 rec_lpips=0.10287446767091751 inj_lpips=0.26843381779534475 inj_dice=0.4807992194380079 inj_rate=0.2110318986941939 pig_con=0.8919854736328126 swap_lpips=0.1891103908419609
+epoch 189 train=5.0266 val=2.3503 psnr=29.73 u_psnr=30.564060043204755 u_change=0.02076523272054536 loc=0.9629023541392839 dice=0.7447443008422852 usage=0.0184 lap=0.836 AUROC=0.6248263084761464 cls=0.4345610988140106 rec_lpips=0.10441277891397477 inj_lpips=0.2706989773682186 inj_dice=0.44797418798719135 inj_rate=0.21616781243811484 pig_con=0.8891902160644531 swap_lpips=0.1871921494603157
+epoch 190 train=5.0040 val=2.3680 psnr=29.75 u_psnr=30.447464378333578 u_change=0.020889123901724815 loc=1.066004993429895 dice=0.7063320255655003 usage=0.0206 lap=0.832 AUROC=0.6269046685906343 cls=0.433675234913826 rec_lpips=0.10301886945962906 inj_lpips=0.2703881689480373 inj_dice=0.4434673147542136 inj_rate=0.2137007347267607 pig_con=0.8883509540557861 swap_lpips=0.18974905886820384
+epoch 191 train=5.0080 val=2.2287 psnr=29.40 u_psnr=30.3038527415689 u_change=0.01993428257160953 loc=0.8966558804631564 dice=0.5693665030712581 usage=0.0172 lap=0.825 AUROC=0.6300875286516787 cls=0.4333895641565323 rec_lpips=0.10281556695699692 inj_lpips=0.2690446972846985 inj_dice=0.4917402480329786 inj_rate=0.21197239406730817 pig_con=0.8902986526489258 swap_lpips=0.1892296320625714
+epoch 192 train=5.0173 val=2.2278 psnr=29.26 u_psnr=30.09091415085356 u_change=0.019614447174327716 loc=0.8520736696571257 dice=0.5624946793687977 usage=0.0167 lap=0.855 AUROC=0.6388403938195508 cls=0.43202741742134093 rec_lpips=0.1031831967830658 inj_lpips=0.2680005005427769 inj_dice=0.4905925861426762 inj_rate=0.219761590918769 pig_con=0.8921050548553466 swap_lpips=0.18836727206196105
+epoch 193 train=5.0239 val=2.1817 psnr=29.45 u_psnr=30.312965558050667 u_change=0.019126255796956166 loc=0.8998012010700703 dice=0.5528873750822175 usage=0.0166 lap=0.831 AUROC=0.6371836438997162 cls=0.4327920114994049 rec_lpips=0.10300426572561264 inj_lpips=0.2699335387774876 inj_dice=0.48553970881870817 inj_rate=0.2254023096807625 pig_con=0.892902536392212 swap_lpips=0.1882306348000254
+epoch 194 train=5.0349 val=2.3295 psnr=29.14 u_psnr=29.837789385286086 u_change=0.02044228165011321 loc=0.9684350855296167 dice=0.6185645943610217 usage=0.0188 lap=0.809 AUROC=0.6384365981401646 cls=0.4330404669046402 rec_lpips=0.10382958054542542 inj_lpips=0.2693665772676468 inj_dice=0.4829135409423283 inj_rate=0.2297146236119063 pig_con=0.8884527111053466 swap_lpips=0.1909773690359933
+epoch 195 train=4.9773 val=2.4836 psnr=29.60 u_psnr=30.1583670405763 u_change=0.020902095695159266 loc=1.0904347338479166 dice=0.7579583051636463 usage=0.0215 lap=0.828 AUROC=0.6428545979263903 cls=0.4312141388654709 rec_lpips=0.10554051116108894 inj_lpips=0.270423378263201 inj_dice=0.4296473562717438 inj_rate=0.22456132750148358 pig_con=0.8876592636108398 swap_lpips=0.19026213032858713
+epoch 196 train=4.9775 val=2.2005 psnr=29.06 u_psnr=30.13840923690085 u_change=0.01973637692364199 loc=0.8527516957505956 dice=0.5302334818592584 usage=0.0167 lap=0.849 AUROC=0.6439472215294355 cls=0.4313646739721298 rec_lpips=0.10316752851009368 inj_lpips=0.26910639447825296 inj_dice=0.4959849459784372 inj_rate=0.1978703938100649 pig_con=0.8906409358978271 swap_lpips=0.18963236148868287
+epoch 197 train=4.9877 val=2.2413 psnr=29.16 u_psnr=30.128138812411898 u_change=0.02008684990661485 loc=0.9197356151406347 dice=0.584142715953186 usage=0.0186 lap=0.834 AUROC=0.651524328689683 cls=0.4298312795162201 rec_lpips=0.10399458229541779 inj_lpips=0.2686606901032584 inj_dice=0.4801686874457768 inj_rate=0.2334186648545058 pig_con=0.8893665885925293 swap_lpips=0.19159205577203206
+epoch 198 train=4.9764 val=2.3452 psnr=29.31 u_psnr=30.141162153593456 u_change=0.019888966344296932 loc=0.9666404210276478 dice=0.701140168144947 usage=0.0194 lap=0.823 AUROC=0.6522131566133419 cls=0.4304455119371414 rec_lpips=0.10493267834186554 inj_lpips=0.2703246431691306 inj_dice=0.4436184551034655 inj_rate=0.20863791101652643 pig_con=0.888133430480957 swap_lpips=0.18957107088395528
+epoch 199 train=4.9652 val=2.2547 psnr=29.21 u_psnr=29.74237659117406 u_change=0.019577709957957268 loc=0.9246250362255125 dice=0.583384385300153 usage=0.0173 lap=0.851 AUROC=0.6515243286896829 cls=0.43002701699733736 rec_lpips=0.10319220870733262 inj_lpips=0.26852082141808103 inj_dice=0.47872341530663626 inj_rate=0.19195974521015002 pig_con=0.8912323665618896 swap_lpips=0.18864594187055314
+epoch 200 train=4.9816 val=2.1817 psnr=28.97 u_psnr=30.126104062684874 u_change=0.018796454050711224 loc=0.8981530496806536 dice=0.5404210101240626 usage=0.0170 lap=0.854 AUROC=0.6534245436515006 cls=0.4296626704931259 rec_lpips=0.10491704702377319 inj_lpips=0.26752942374774386 inj_dice=0.5013250623430524 inj_rate=0.19457175355890524 pig_con=0.889710693359375 swap_lpips=0.18825579966817582
+{
+  "at_best_pig": {
+    "epoch": 30,
+    "val": {
+      "n": 790,
+      "mae": 0.02667810909355743,
+      "psnr": 28.365715450357424,
+      "base_psnr_healthy": 24.284901582221625,
+      "disease_usage": 0.03262184360834557,
+      "localization_ratio": 0.825437606740883,
+      "gate_dice": 0.7117273375743957,
+      "gate_precision": 0.8705179184696503,
+      "gate_recall": 0.7260420153941356,
+      "gate_soft_in_mask": 0.546908998713612,
+      "gate_mean_healthy": 0.5059843919216058,
+      "clip_frac_diseased": 0.00012038824126476378,
+      "pig_transfer": 0.7206758260726929,
+      "lap_ratio": 0.8451637387275696,
+      "grad_sim": 0.3060723412036896,
+      "disease_auroc": 0.5354152563508747,
+      "disease_auprc": 0.18543894600846222
+    },
+    "test": {
+      "n": 1049,
+      "mae": 0.033828325448886226,
+      "psnr": 26.41999798764212,
+      "base_psnr_healthy": 22.737656958720294,
+      "disease_usage": 0.039442605616753564,
+      "localization_ratio": 0.8516272710382893,
+      "gate_dice": 0.7971075075455227,
+      "gate_precision": 0.8655176208894159,
+      "gate_recall": 0.8788568795344677,
+      "gate_soft_in_mask": 0.5688893262355224,
+      "gate_mean_healthy": 0.4870127289433459,
+      "clip_frac_diseased": 0.00015825416609557748,
+      "pig_transfer": 0.8643919229507446,
+      "lap_ratio": 0.847214451341918,
+      "grad_sim": 0.33425670139717334,
+      "disease_auroc": 0.6337047238558442,
+      "disease_auprc": 0.4093827422889204
+    },
+    "unlabeled_val": {
+      "u_n": 428,
+      "u_mae": 0.02900602786897499,
+      "u_psnr": 28.091503744272753,
+      "u_lap_ratio": 0.750132584146091,
+      "u_grad_sim": 0.271731792816094,
+      "u_change_mean": 0.05230564424501998
+    },
+    "unlabeled_test": {
+      "u_n": 470,
+      "u_mae": 0.026260077572883445,
+      "u_psnr": 28.925218069473875,
+      "u_lap_ratio": 0.8104181925455729,
+      "u_grad_sim": 0.273747115333875,
+      "u_change_mean": 0.04330152149001757
+    },
+    "zd_intervention_val": {
+      "change_real": 0.09290952994426548,
+      "change_zd_zero": 0.10583304919027295,
+      "change_zd_shuffled": 0.09304788019016602
+    }
+  },
+  "at_best_dcon": {
+    "epoch": 191,
+    "val": {
+      "n": 790,
+      "mae": 0.023719395866876915,
+      "psnr": 29.404518111252127,
+      "base_psnr_healthy": 28.16880683315455,
+      "disease_usage": 0.01720961640904269,
+      "localization_ratio": 0.8966558804631564,
+      "gate_dice": 0.5693665030712581,
+      "gate_precision": 0.8788476869022501,
+      "gate_recall": 0.6032947180704067,
+      "gate_soft_in_mask": 0.5797947195231917,
+      "gate_mean_healthy": 0.3949091042508547,
+      "clip_frac_diseased": 5.0702432947834644e-05,
+      "pig_transfer": 0.6399568468332291,
+      "lap_ratio": 0.8247896575927735,
+      "grad_sim": 0.4049997305870056,
+      "disease_auroc": 0.6300875286516787,
+      "disease_auprc": 0.19226135745233766
+    },
+    "test": {
+      "n": 1049,
+      "mae": 0.028123028881783935,
+      "psnr": 27.92527547586788,
+      "base_psnr_healthy": 26.574426615534353,
+      "disease_usage": 0.021790205560929594,
+      "localization_ratio": 1.0322073543057793,
+      "gate_dice": 0.6188460443800653,
+      "gate_precision": 0.8424694196365204,
+      "gate_recall": 0.6727177066015482,
+      "gate_soft_in_mask": 0.6246692591393771,
+      "gate_mean_healthy": 0.39159571837839346,
+      "clip_frac_diseased": 0.00029103240074470027,
+      "pig_transfer": 0.8557948023080826,
+      "lap_ratio": 0.8443383140997454,
+      "grad_sim": 0.439753891843738,
+      "disease_auroc": 0.6321124593662373,
+      "disease_auprc": 0.4467966330606885
+    },
+    "unlabeled_val": {
+      "u_n": 428,
+      "u_mae": 0.022933498581993245,
+      "u_psnr": 30.3038527415689,
+      "u_lap_ratio": 0.7680024057626724,
+      "u_grad_sim": 0.3649736355457987,
+      "u_change_mean": 0.01993428257160953
+    },
+    "unlabeled_test": {
+      "u_n": 470,
+      "u_mae": 0.020799577489812322,
+      "u_psnr": 31.29677315724998,
+      "u_lap_ratio": 0.8140987475713094,
+      "u_grad_sim": 0.36697728633880616,
+      "u_change_mean": 0.01851992557446162
+    },
+    "zd_intervention_val": {
+      "change_real": 0.04718303401544298,
+      "change_zd_zero": 0.43906826029062074,
+      "change_zd_shuffled": 0.05763627690172436
+    }
+  },
+  "at_best_auroc": {
+    "epoch": 200,
+    "val": {
+      "n": 790,
+      "mae": 0.02597200546083571,
+      "psnr": 28.966034734741303,
+      "base_psnr_healthy": 27.72151284704474,
+      "disease_usage": 0.016975048254794022,
+      "localization_ratio": 0.8981530496806536,
+      "gate_dice": 0.5404210101240626,
+      "gate_precision": 0.8892600944616323,
+      "gate_recall": 0.5740123825476435,
+      "gate_soft_in_mask": 0.5518973200048927,
+      "gate_mean_healthy": 0.35248748677168856,
+      "clip_frac_diseased": 3.604438361220472e-05,
+      "pig_transfer": 0.6398271918296814,
+      "lap_ratio": 0.8535072422027588,
+      "grad_sim": 0.4050095272064209,
+      "disease_auroc": 0.6534245436515006,
+      "disease_auprc": 0.20432317884622245
+    },
+    "test": {
+      "n": 1049,
+      "mae": 0.029235431532046132,
+      "psnr": 27.74605052921951,
+      "base_psnr_healthy": 26.477072544804066,
+      "disease_usage": 0.021737449677192676,
+      "localization_ratio": 1.0303075509870299,
+      "gate_dice": 0.5802082911961608,
+      "gate_precision": 0.8420982044128894,
+      "gate_recall": 0.6404940244392759,
+      "gate_soft_in_mask": 0.605396998165502,
+      "gate_mean_healthy": 0.36967047117387053,
+      "clip_frac_diseased": 0.00034443816246345027,
+      "pig_transfer": 0.861057922244072,
+      "lap_ratio": 0.870776456413847,
+      "grad_sim": 0.43838247295581934,
+      "disease_auroc": 0.6593836075336856,
+      "disease_auprc": 0.48305425247897893
+    },
+    "unlabeled_val": {
+      "u_n": 428,
+      "u_mae": 0.023634780093888256,
+      "u_psnr": 30.126104062684874,
+      "u_lap_ratio": 0.7920256448643548,
+      "u_grad_sim": 0.3635271649275507,
+      "u_change_mean": 0.018796454050711224
+    },
+    "unlabeled_test": {
+      "u_n": 470,
+      "u_mae": 0.021731629904280316,
+      "u_psnr": 30.940087606828882,
+      "u_lap_ratio": 0.8399431029955546,
+      "u_grad_sim": 0.3656797488530477,
+      "u_change_mean": 0.0172553364187479
+    },
+    "zd_intervention_val": {
+      "change_real": 0.04676456010145801,
+      "change_zd_zero": 0.4236903125643084,
+      "change_zd_shuffled": 0.058101854264899035
+    }
+  },
+  "leakage": {
+    "checkpoint_used": "/XXXX-31/XXXX-11/XXXX-1/workspace-2/try10/soft_dice_rmmd_swap_resize/best_auroc.pt",
+    "texture_probe_auroc_val": 0.5,
+    "texture_probe_auroc_test": 0.5,
+    "pig_probe_auroc_val": 0.7002054607427466,
+    "pig_probe_auroc_test": 0.7536994300933852,
+    "disease_probe_auroc_val": 0.6451704849111055,
+    "disease_probe_auroc_test": 0.6612695104096876,
+    "pca_texture_separation_val": 0.53544733882486,
+    "pca_pig_separation_val": 1.0042860090928263,
+    "pca_disease_separation_val": 0.7648069072766828
+  }
+}

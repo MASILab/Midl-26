@@ -1,0 +1,23 @@
+# KAINSKY (UTTERLY FAILS)
+
+python -u inpaint_inference.py \
+  --data-root /workspace/dataset/hands_fake_disease \
+  --out /workspace/experiments/cgddi_inpaint_inference \
+  --splits val test \
+  --limit 12 \
+  --batch-size 4 \
+  --seed 42 \
+  --resume
+
+# LAMA MODEL (USED BY MFSNET), THIS CAN BE THE REAL BASLINE....
+cd /workspace/code/inpaint
+python -u lama_inpaint_inference.py \
+  --data-root /workspace/dataset/hands_fake_disease \
+  --out /workspace/experiments/lama_inpaint_inference \
+  --splits val test \
+  --limit 0 \
+  --batch-size 16 \
+  --max-guide-distance-px 300 \
+  --guide-blur-sigma 2 \
+  --seed 42 \
+  --resume

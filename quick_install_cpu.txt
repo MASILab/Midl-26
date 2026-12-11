@@ -1,0 +1,13 @@
+apt update && apt install -y screen
+
+python -m pip install \
+  "numpy==1.26.4" \
+  "scipy==1.13.1" \
+  "scikit-learn==1.5.2" \
+  tensorboard \
+  matplotlib \
+  pillow \
+  tqdm
+apt update && apt install -y screen
+
+pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu

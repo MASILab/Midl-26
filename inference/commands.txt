@@ -1,0 +1,232 @@
+cd /workspace/code/inference
+source /workspace/envs/dataset-env/bin/activate
+
+python -u vae_inference.py \
+  --ckpt /workspace/experiments/hands_lesion_dropout_try1/best_pig.pt \
+  --model_script /workspace/code/try5/model.py \
+  --data-root /workspace/dataset/hands_fake_disease \
+  --out /workspace-2/experiments/try5_lesion_dropout_try1 \
+  --splits test val \
+  --batch-size 1000 --workers 8 \
+  --device auto \
+  --seed 42 \
+  --resume
+
+python -u vae_inference.py \
+  --ckpt /workspace/experiments/hands_tcons_sanity/best_pig.pt \
+  --model_script /workspace/code/try6/model.py \
+  --data-root /workspace/dataset/hands_fake_disease \
+  --out /workspace-2/experiments/try6_hands_tcons_sanity \
+  --splits test val \
+  --batch-size 1000 --workers 8 \
+  --device auto \
+  --seed 42 \
+  --resume
+
+# ON VALIDATION
+# Try5 — Latent PCA
+cd /workspace/code/inference/swaps
+
+python inference_plot_latents.py \
+  --inference_dir /workspace-2/experiments/try5_lesion_dropout_try1 \
+  --splits test
+
+# Try6 — Latent PCA
+python inference_plot_latents.py \
+  --inference_dir /workspace-2/experiments/try6_hands_tcons_sanity \
+  --splits test
+
+# swap latenets
+python inference_swap.py \
+  --inference_dir /workspace-2/experiments/try5_lesion_dropout_try1 \
+  --split test --n 20
+
+# Try6 — Swap inference
+python inference_swap.py \
+  --inference_dir /workspace-2/experiments/try6_hands_tcons_sanity \
+  --split test --n 20
+
+python inference_swap.py \
+  --inference_dir /workspace-2/experiments/try5_lesion_dropout_try1 \
+  --split val --n 20
+
+python inference_swap.py \
+  --inference_dir /workspace-2/experiments/try6_hands_tcons_sanity \
+  --split val --n 20
+
+# ============================================================
+# Run comparison from SAVED inference outputs (no re-inference)
+# ============================================================
+# Extra deps beyond the dataset env: lpips, scikit-learn, pytorch-fid
+
+cd /workspace/code/inference/analysis
+
+
+
+# what i can do now, as the mfsnet is training 
+cd /workspace/code/inference/analysis 
+python -u compare_runs.py \
+  --run try5=/workspace-2/experiments/try5_lesion_dropout_try1 \
+  --run try6=/workspace-2/experiments/try6_hands_tcons_sanity \
+  --run lama_zero=/workspace/experiments/lama_inpaint_inference:zero_output \
+  --run lama_guided=/workspace/experiments/lama_inpaint_inference:guided_output \
+  --out /workspace-2/experiments/comparison_try5-6_lama \
+  --splits val test --batch_size 128 --workers 64 \
+  --swap_pairs 512 --device cuda --seed 42 --resume
+
+# --report_split test   summary.txt ranking + category wins read off the
+#                       test__ columns only (val+test are still computed and
+#                       cached, so this needs no recomputation). The swap
+#                       metrics have no per-split variant and fall back to
+#                       pooled, marked as such in the report.
+# NOTE: --splits test is NOT the way to get a test-only report -- it changes
+#       what the pooled columns mean, so it recomputes the pixel stage.
+# --no_swap        image/latent metrics only, no checkpoint needed
+# --no_lpips       skip LPIPS;  --no_fid  skip FID
+
+
+# ============================================================
+# TRY7  —  pigmentation-contrastive runs
+#   full      : /workspace-2/experiments/hands_pigrec_try7
+#               w_tcons 0.2 (tcons_view lesion), w_dcon 0.2 dcon_target dense
+#               (dcon_min_coverage 0.2), lesion_dropout_p 0.1,
+#               gate_dice_mix 0.3, batch_sets 24
+#   baseline  : /workspace-2/experiments/hands_pigrec_try7_baseline
+#               w_tcons 0, dcon_target pooled (dcon_min_coverage 0.0),
+#               lesion_dropout_p 0.5, gate_dice_mix 0, batch_sets 22
+#   both: skin_dim 2 / skin_hw 64 / pig_dim 32 / disease_dim 2 / disease_hw 32,
+#         decolour rand, w_rec 1 (+rec_lesion_boost 0.5), w_pig 0.2,
+#         w_con 0, w_tone 0.7, w_gate 1, lr 8e-6, 200 epochs
+#
+# model_script MUST be try7/model.py (it is also vae_inference.py's default);
+# the checkpoints carry their own constructor args, so nothing else is needed.
+# Checkpoint choice: best_pig.pt (best pig-transfer), as for try5/try6.
+# ============================================================
+cd /workspace/code/inference
+source /workspace/envs/dataset-env/bin/activate
+
+# --- encode + reconstruct every labeled patch -----------------
+# try7 full
+python -u vae_inference.py \
+  --ckpt /workspace-2/experiments/hands_pigrec_try7/best_pig.pt \
+  --model_script /workspace/code/try7/model.py \
+  --data-root /workspace/dataset/hands_fake_disease \
+  --out /workspace-2/experiments/try7_pigrec \
+  --splits test val \
+  --batch-size 450 --workers 8 \
+  --device auto --seed 42 \
+  --resume
+
+# try7 baseline (simpler: no tcons, pooled dcon, dropout 0.5)
+python -u vae_inference.py \
+  --ckpt /workspace-2/experiments/hands_pigrec_try7_baseline/best_pig.pt \
+  --model_script /workspace/code/try7/model.py \
+  --data-root /workspace/dataset/hands_fake_disease \
+  --out /workspace-2/experiments/try7_pigrec_baseline \
+  --splits test val \
+  --batch-size 450 --workers 4 \
+  --device auto --seed 42 \
+  --resume
+
+# --- latent PCA (reads config.json of the inference dir) ------
+cd /workspace/code/inference/swaps
+
+python inference_plot_latents.py \
+  --inference_dir /workspace-2/experiments/try7_pigrec \
+  --splits test val
+
+python inference_plot_latents.py \
+  --inference_dir /workspace-2/experiments/try7_pigrec_baseline \
+  --splits test val
+
+# --- latent swaps (one split per call) ------------------------
+python inference_swap.py \
+  --inference_dir /workspace-2/experiments/try7_pigrec \
+  --split test --n 20
+
+python inference_swap.py \
+  --inference_dir /workspace-2/experiments/try7_pigrec \
+  --split val --n 20
+
+python inference_swap.py \
+  --inference_dir /workspace-2/experiments/try7_pigrec_baseline \
+  --split test --n 20
+
+python inference_swap.py \
+  --inference_dir /workspace-2/experiments/try7_pigrec_baseline \
+  --split val --n 20
+
+# --- removal example figures (ours vs guided LaMa) -----------
+# Per-image inside-lesion LPIPS + GMSD for every test patch both runs made,
+# then the 2 patches where we win on BOTH by the largest margin and the 2
+# where we lose on both. One PNG each, one patient per figure.
+cd /workspace/code/inference/analysis
+python -u removal_examples_figure.py \
+  --ours_label "Ours (lesion dropout + recolour)" \
+  --split test --lesion_frac 0.02 0.98 \
+  --pick random --seed 7 --min_ref_texture_pct 40 --device cuda
+# --other_column zero_output   compare against unguided LaMa instead
+# --min_margin 0.15            relative margin required on BOTH metrics
+# --pick random --seed 7       draw from every qualifying patch instead of
+#                              taking the largest margins; re-roll the seed
+# --min_ref_texture_pct 40     drop the flattest 40% of references by
+#                              inside-lesion gradient energy: a featureless
+#                              reference makes any inpainter look perfect
+# --n 3                        more figures per direction
+# --no_outline                 drop the cyan lesion contour
+# writes to /workspace/code/inference/figures/removal_examples/
+
+# --- LaTeX table from comparison.csv -------------------------
+cd /workspace/code/inference/analysis
+python make_latex_table.py --out removal_table.tex
+# --runs try7=Label try7_base=Label ...   columns, in order
+# --groups inside image localization disentanglement
+# --split val|test                        per-split columns instead of pooled
+# --blank dice_input_base=lama_zero,...   cells that print '--' (default)
+# Width (measured against a 469.8pt text block): 4 columns at \small = 416.6pt,
+# 6 columns = 496.3pt and overflows -> add --font footnotesize (463.8pt),
+# optionally --colsep 3.5 (445.8pt), or --resizebox as a last resort.
+
+# --- which factor carries the lesion mark (decode-only) ------
+# Baseline branch B = D(T, FiLM(P)) with one factor ablated at a time:
+# T's lesion cells flattened to the patch's outside-lesion mean, P zeroed /
+# averaged / swapped for a donor's, T flattened entirely. Figures + the
+# lesion-site colour offset against a ring of surrounding skin.
+cd /workspace/code/inference/analysis
+
+python -u factor_ablation_diagnostic.py \
+  --inference_dir /workspace-2/experiments/try7_pigrec \
+  --out /workspace-2/experiments/factor_ablation_try7 \
+  --split test --n 6 --n_metrics 128 --device cuda --seed 42
+# --pair_ids <id> <id>     draw specific patches instead of a random draw
+# --lesion_frac 0.02 0.35  erythema_fraction band to sample from
+# --ring_width 12          skin ring used as the tone reference
+
+# --- comparison from SAVED outputs ---------------------------
+# try7 full vs its ablation vs try5 / try6 / LaMa; nothing is re-run
+# for the older dirs, they are only read.
+#
+# --resume reuses a cached run STAGE by STAGE, not whole: a row cached before a
+# metric existed (try5/try6 predate GMSD and MHD) has only the stage computing
+# the missing metric rerun -- here the pixel pass -- and keeps the cached
+# pigmentation/texture swaps. <out>/_cache is empty for a NEW --out, so to reuse
+# the old try5/try6 swaps instead of redoing them, seed the cache first:
+#   mkdir -p /workspace-2/experiments/comparison_try7_vs_all/_cache
+#   cp /workspace-2/experiments/comparison_try5-6_lama/_cache/try5.json \
+#      /workspace-2/experiments/comparison_try5-6_lama/_cache/try6.json \
+#      /workspace-2/experiments/comparison_try7_vs_all/_cache/
+# Force a rerun of something cached with e.g. --recompute pig_swap,
+# --recompute gmsd_image or --recompute all.
+cd /workspace/code/inference/analysis
+
+python -u compare_runs.py \
+  --run try7=/workspace-2/experiments/try7_pigrec \
+  --run try7_base=/workspace-2/experiments/try7_pigrec_baseline \
+  --run try5=/workspace-2/experiments/try5_lesion_dropout_try1 \
+  --run try6=/workspace-2/experiments/try6_hands_tcons_sanity \
+  --run lama_zero=/workspace/experiments/lama_inpaint_inference:zero_output \
+  --run lama_guided=/workspace/experiments/lama_inpaint_inference:guided_output \
+  --out /workspace-2/experiments/comparison_try5-6_lama \
+  --splits val test --batch_size 256 --workers 16 \
+  --swap_pairs 512 --device cuda --seed 42 --resume
+

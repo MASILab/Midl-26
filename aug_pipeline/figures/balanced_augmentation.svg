@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="960" height="430" fill="#fff"/>
+
+  <!-- ===================== a. where to add ===================== -->
+  <text x="20" y="30" font-size="15" font-weight="bold">a</text>
+  <text x="40" y="30" font-size="14" font-weight="bold">Where to add (training set)</text>
+
+  <text x="162" y="62" text-anchor="middle" font-size="12" fill="#555">healthy</text>
+  <text x="262" y="62" text-anchor="middle" font-size="12" fill="#555">diseased</text>
+
+  <text x="20" y="106" font-size="13" font-weight="bold">light</text>
+  <text x="20" y="122" font-size="11" fill="#555">ITA &gt; 28°</text>
+  <text x="20" y="196" font-size="13" font-weight="bold">dark</text>
+  <text x="20" y="212" font-size="11" fill="#555">ITA ≤ 28°</text>
+
+  <!-- cells: real count, added -->
+  <rect x="115" y="70" width="95" height="80" rx="6" fill="#F6EFE7" stroke="#C9B8A6"/>
+  <text x="162" y="105" text-anchor="middle" font-size="16">1402</text>
+  <text x="162" y="128" text-anchor="middle" font-size="14" font-weight="bold" fill="#1F6FB2">+410</text>
+
+  <rect x="215" y="70" width="95" height="80" rx="6" fill="#F6EFE7" stroke="#C9B8A6"/>
+  <text x="262" y="105" text-anchor="middle" font-size="16">458</text>
+  <text x="262" y="128" text-anchor="middle" font-size="14" fill="#999">+0</text>
+
+  <rect x="115" y="160" width="95" height="80" rx="6" fill="#EADBCB" stroke="#A88B70"/>
+  <text x="162" y="195" text-anchor="middle" font-size="16">2087</text>
+  <text x="162" y="218" text-anchor="middle" font-size="14" font-weight="bold" fill="#1F6FB2">+232</text>
+
+  <rect x="215" y="160" width="95" height="80" rx="6" fill="#EADBCB" stroke="#B03A2E" stroke-width="2.5"/>
+  <text x="262" y="195" text-anchor="middle" font-size="16">293</text>
+  <text x="262" y="218" text-anchor="middle" font-size="14" font-weight="bold" fill="#1F6FB2">+206</text>
+
+  <text x="20" y="272" font-size="12">Budget: 848 synthetic patches (20% of training).</text>
+  <text x="20" y="290" font-size="12">Added so counts move toward P(tone) · P(label):</text>
+  <text x="20" y="308" font-size="12">tone independent of label (Kamiran &amp; Calders 2012).</text>
+  <text x="20" y="334" font-size="12">P(diseased | light)  0.246 → 0.202</text>
+  <text x="20" y="352" font-size="12">P(diseased | dark)   0.123 → 0.177</text>
+  <text x="20" y="378" font-size="11" fill="#B03A2E">red cell = example in b</text>
+
+  <line x1="340" y1="20" x2="340" y2="410" stroke="#ddd"/>
+
+  <!-- ===================== b. how one patch is made ===================== -->
+  <text x="360" y="30" font-size="15" font-weight="bold">b</text>
+  <text x="380" y="30" font-size="14" font-weight="bold">How one patch is made (cell: dark / diseased)</text>
+
+  <!-- source: light skin, diseased -->
+  <rect x="370" y="65" width="90" height="90" rx="4" fill="#E9C6A3"/>
+  <ellipse cx="410" cy="105" rx="26" ry="18" fill="#C0392B" opacity="0.55"/>
+  <text x="415" y="173" text-anchor="middle" font-weight="bold">source</text>
+  <text x="415" y="189" text-anchor="middle" font-size="11" fill="#555">other tone, same label</text>
+  <text x="415" y="203" text-anchor="middle" font-size="11" fill="#555">(light, diseased, has mask)</text>
+
+  <!-- donor: dark skin, diseased -->
+  <rect x="370" y="240" width="90" height="90" rx="4" fill="#7B4B2C"/>
+  <ellipse cx="428" cy="290" rx="20" ry="14" fill="#7A1E14" opacity="0.6"/>
+  <text x="415" y="348" text-anchor="middle" font-weight="bold">donor</text>
+  <text x="415" y="364" text-anchor="middle" font-size="11" fill="#555">random, from target cell</text>
+  <text x="415" y="378" text-anchor="middle" font-size="11" fill="#555">(dark, diseased)</text>
+
+  <!-- encoders -->
+  <polygon points="490,85 530,95 530,125 490,135" fill="#EEE" stroke="#888"/>
+  <text x="508" y="115" text-anchor="middle" font-weight="bold">E</text>
+  <polygon points="490,260 530,270 530,300 490,310" fill="#EEE" stroke="#888"/>
+  <text x="508" y="290" text-anchor="middle" font-weight="bold">E</text>
+  <line x1="462" y1="110" x2="488" y2="110" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="462" y1="285" x2="488" y2="285" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- latent factors -->
+  <rect x="570" y="68" width="120" height="28" rx="14" fill="#E3E7EC" stroke="#7C8794"/>
+  <text x="630" y="87" text-anchor="middle">T  texture</text>
+  <rect x="570" y="124" width="120" height="28" rx="14" fill="#F6DAD6" stroke="#B03A2E"/>
+  <text x="630" y="143" text-anchor="middle">μ  disease</text>
+  <rect x="570" y="271" width="120" height="28" rx="14" fill="#E7D3C2" stroke="#7B4B2C"/>
+  <text x="630" y="290" text-anchor="middle">P  pigmentation</text>
+  <text x="630" y="166" text-anchor="middle" font-size="10" fill="#999">(source P not used)</text>
+  <text x="630" y="313" text-anchor="middle" font-size="10" fill="#999">(donor T, μ not used)</text>
+
+  <line x1="532" y1="104" x2="568" y2="84" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="532" y1="116" x2="568" y2="136" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="532" y1="285" x2="568" y2="285" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- decoder -->
+  <polygon points="730,175 770,165 770,235 730,225" fill="#EEE" stroke="#888"/>
+  <text x="751" y="205" text-anchor="middle" font-weight="bold">D</text>
+  <line x1="692" y1="84" x2="728" y2="182" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="692" y1="138" x2="728" y2="195" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="692" y1="285" x2="728" y2="218" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- output: dark skin, source lesion -->
+  <line x1="772" y1="200" x2="808" y2="200" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="810" y="155" width="90" height="90" rx="4" fill="#7B4B2C"/>
+  <ellipse cx="850" cy="195" rx="26" ry="18" fill="#8E1F14" opacity="0.7"/>
+  <text x="855" y="263" text-anchor="middle" font-weight="bold">synthetic</text>
+  <text x="855" y="279" text-anchor="middle" font-size="11" fill="#555">dark, diseased</text>
+  <text x="855" y="293" text-anchor="middle" font-size="11" fill="#555">lesion mask = source mask</text>
+
+  <text x="660" y="360" text-anchor="middle" font-size="14">x′ = D( T<tspan font-size="10" dy="3">src</tspan><tspan dy="-3">, P</tspan><tspan font-size="10" dy="3">donor</tspan><tspan dy="-3">, μ</tspan><tspan font-size="10" dy="3">src</tspan><tspan dy="-3"> )</tspan></text>
+  <text x="660" y="390" text-anchor="middle" font-size="11" fill="#555">Lesion shape comes from the source, skin colour from the donor. SCCI gets the same</text>
+  <text x="660" y="405" text-anchor="middle" font-size="11" fill="#555">sources and the same donor pool, and draws its donor from that pool the same way.</text>
+</svg>

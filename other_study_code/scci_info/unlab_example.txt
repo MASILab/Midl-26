@@ -1,0 +1,2 @@
+{'set_id': 'NIH-000024_arm', 'image': 'NIH-000024_arm/NIH-000024_033_DSC_0847_1f7b392dde10_x655_y933_p256.png', 'label': '', 'mask': '', 'patient_id': 'NIH-000024', 'body_region': 'arm', 'source_photo': '/XXXX-31/XXXX-11/jongyeon/data/NIHdata/photo/NIH-000024/NIH-000024_033_DSC_0847.jpg', 'source_mask': '', 'patch_x': '655', 'patch_y': '933', 'split': 'train', 'has_annotation': '0', 'erythema_fraction': '', 'skin_fraction': '1.0', 'source_skin_mask': '/XXXX-31/XXXX-11/jongyeon/data/NIHdata/skin_mask_all/NIH-000024/NIH-000024_033_DSC_0847.png', 'patch_size': '256'}
+(256, 256)

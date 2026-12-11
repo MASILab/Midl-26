@@ -1,0 +1,48 @@
+source XXXX-27/XXXX-1/XXXX-30/bin/activate
+
+BASE=XXXX-27/XXXX-1/XXXX-18
+INF=$BASE/inference
+EVAL=$INF/analysis/factor_analysis_composite/eval_unpaired.py
+T8=$BASE/try8
+T7=$BASE/try7
+DATA=/XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease
+CK8=/XXXX-31/XXXX-11/XXXX-1/workspace-2/adversary_gvhd_experiments/try1/best_auroc.pt
+CK7=/XXXX-31/XXXX-11/XXXX-1/workspace-2/gvhd_experiments/tcons_lesion/best_auroc.pt
+
+mkdir -p "$T8/visuals/inference" "$T7/visuals/inference" "$T8/visuals/compare"
+
+# 1. Inference - Try8
+cd "$INF"
+CUDA_VISIBLE_DEVICES=2 python -u vae_inference.py \
+  --ckpt "$CK8" --model_script "$T8/model.py" \
+  --data-root "$DATA" --out "$T8/visuals/inference" \
+  --splits val test --batch-size 1000 --workers 8 \
+  --device auto --seed 42 --resume
+
+# 2. Inference - Try7
+CUDA_VISIBLE_DEVICES=2 python -u vae_inference.py \
+  --ckpt "$CK7" --model_script "$T7/model.py" \
+  --data-root "$DATA" --out "$T7/visuals/inference" \
+  --splits val test --batch-size 1000 --workers 8 \
+  --device auto --seed 42 --resume
+
+# 3. Evaluate Try8 and Try7
+cd "$INF/analysis/factor_analysis_composite"
+
+CUDA_VISIBLE_DEVICES=2 python -u "$EVAL" \
+  --run "adv_try1=$T8/visuals/inference" \
+  --out "$T8/visuals" > "$T8/visuals/eval.log" 2>&1
+
+CUDA_VISIBLE_DEVICES=2 python -u "$EVAL" \
+  --run "tcons_lesion=$T7/visuals/inference" \
+  --out "$T7/visuals" > "$T7/visuals/eval.log" 2>&1
+
+# 4. Copy results and compare
+cp -r "$T8/visuals/adv_try1" "$T7/visuals/tcons_lesion" "$T8/visuals/compare/"
+
+CUDA_VISIBLE_DEVICES=2 python -u "$EVAL" --resume \
+  --run "adv_try1=$T8/visuals/inference" \
+  --run "tcons_lesion=$T7/visuals/inference" \
+  --out "$T8/visuals/compare" > "$T8/visuals/compare.log" 2>&1
+
+echo "All commands finished."

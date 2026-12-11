@@ -1,0 +1,106 @@
+##### FAIRNESS EVAL (disease task, all test patches): FairDisCo-256 final #####
+/workspace/code/FairDisCo/hands_dataset.py:190: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:203.)
+  sampler = WeightedRandomSampler(torch.from_numpy(w), len(w), replacement=True)
+evaluating split=test n=3689 on cuda:0
+wrote /workspace-2/experiments/fairdisco_eval/results_256_test.csv  (3689 rows)
+
+avg accuracy : 0.9997
+AUC (binary) : 1.0000
+accuracy per skin tone:
+     Very light  n=  824  acc=1.0000
+          Light  n=  584  acc=1.0000
+   Intermediate  n=  622  acc=1.0000
+            Tan  n=  684  acc=1.0000
+          Brown  n=  832  acc=1.0000
+           Dark  n=  143  acc=0.9930
+PQD (min/max acc)        : 0.9930   (1.0 = perfectly fair)
+DPM (demographic parity) : 0.8199   (higher = fairer)
+EOM (equal opportunity)  : 0.9906   (higher = fairer)
+
+branch-2 skin-tone accuracy (feature leakage): 0.1423  (chance=0.167; lower = better disentanglement)
+
+##### FAIRNESS EVAL: FairDisCo-32 final #####
+/workspace/code/FairDisCo/hands_dataset.py:190: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:203.)
+  sampler = WeightedRandomSampler(torch.from_numpy(w), len(w), replacement=True)
+evaluating split=test n=3689 on cuda:0
+wrote /workspace-2/experiments/fairdisco_eval/results_32_test.csv  (3689 rows)
+
+avg accuracy : 0.9997
+AUC (binary) : 1.0000
+accuracy per skin tone:
+     Very light  n=  824  acc=1.0000
+          Light  n=  584  acc=1.0000
+   Intermediate  n=  622  acc=1.0000
+            Tan  n=  684  acc=1.0000
+          Brown  n=  832  acc=1.0000
+           Dark  n=  143  acc=0.9930
+PQD (min/max acc)        : 0.9930   (1.0 = perfectly fair)
+DPM (demographic parity) : 0.7961   (higher = fairer)
+EOM (equal opportunity)  : 0.9944   (higher = fairer)
+
+branch-2 skin-tone accuracy (feature leakage): 0.1583  (chance=0.167; lower = better disentanglement)
+
+##### ITA PROBE (healthy label==0 patches only): FairDisCo-256 #####
+[probe] HEALTHY-only eval: 19343 patches, sources={'healthy_patch': 19343}
+[fairdisco] extracting features: train=13373 test=2586 on cuda:0
+[fairdisco] feature dim = 256
+
+================ ITA-category probe ================
+model            : fairdisco  (/workspace-2/experiments/fairdisco_hands_256/fairdisco_hands_last.pth)
+feature dim      : 256
+test accuracy    : 0.8202
+test balanced-acc: 0.8184   (chance = 0.167)
+confusion matrix (rows=true ITA cat, cols=pred):
+         Very   Light  Inter    Tan  Brown   Dark
+Very li    556     29      0      0      0      0
+  Light     37    294     77      1      0      0
+Interme      1     58    298     75      0      0
+    Tan      0      2     77    376     13      0
+  Brown      0      0      0     64    517     21
+   Dark      0      0      0      0     10     80
+====================================================
+Interpretation: LOWER balanced-acc => skin tone is LESS recoverable from the embedding (more disentangled).
+
+##### ITA PROBE (healthy label==0 patches only): FairDisCo-32 #####
+[probe] HEALTHY-only eval: 19343 patches, sources={'healthy_patch': 19343}
+[fairdisco] extracting features: train=13373 test=2586 on cuda:0
+[fairdisco] feature dim = 32
+
+================ ITA-category probe ================
+model            : fairdisco  (/workspace-2/experiments/fairdisco_hands_32/fairdisco_hands_last.pth)
+feature dim      : 32
+test accuracy    : 0.6980
+test balanced-acc: 0.6798   (chance = 0.167)
+confusion matrix (rows=true ITA cat, cols=pred):
+         Very   Light  Inter    Tan  Brown   Dark
+Very li    517     59      5      3      1      0
+  Light     91    207     86     22      3      0
+Interme     15     62    210    134     11      0
+    Tan      7      8     72    318     62      1
+  Brown      4      0      0     99    489     10
+   Dark      0      0      0      0     26     64
+====================================================
+Interpretation: LOWER balanced-acc => skin tone is LESS recoverable from the embedding (more disentangled).
+
+##### ITA PROBE (healthy label==0 patches only): try7 pig #####
+[probe] HEALTHY-only eval: 19343 patches, sources={'healthy_patch': 19343}
+[try7] extracting features: train=13373 test=2586 on cuda:0
+[try7] feature dim = 32
+
+================ ITA-category probe ================
+model            : try7  (/workspace-2/experiments/hands_pigrec_try7/best_pig.pt)
+feature dim      : 32
+test accuracy    : 0.9412
+test balanced-acc: 0.9334   (chance = 0.167)
+confusion matrix (rows=true ITA cat, cols=pred):
+         Very   Light  Inter    Tan  Brown   Dark
+Very li    579      6      0      0      0      0
+  Light     14    355     40      0      0      0
+Interme      0      8    415      9      0      0
+    Tan      0      0     27    431     10      0
+  Brown      0      0      0     27    572      3
+   Dark      0      0      0      0      8     82
+====================================================
+Interpretation: LOWER balanced-acc => skin tone is LESS recoverable from the embedding (more disentangled).
+
+##### ALL DONE #####

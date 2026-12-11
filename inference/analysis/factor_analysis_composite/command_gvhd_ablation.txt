@@ -1,0 +1,59 @@
+# Inference + factor analysis for the four try9 GVHD ablation runs (try9/experiments2.txt),
+# with try9_nodrop (already inferred in compare_3) as the reference.
+# Same steps and settings as command_2.txt and command_factor_swaps.txt.
+source XXXX-27/XXXX-1/XXXX-30/bin/activate
+
+BASE=XXXX-27/XXXX-1/XXXX-18
+INF=$BASE/inference
+DATA=/XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease
+ABL=/XXXX-31/XXXX-11/XXXX-1/workspace-2/gvhd_experiments_ablation
+OUT=XXXX-27/XXXX-1/visuals/compare_ablation
+REF=XXXX-27/XXXX-1/visuals/compare_3/try9_nodrop/inference     # try9_nodrop, done before
+RUNS="soft_dice soft_dice_rmmd soft_dice_nodcon soft_dice_no_injection"
+mkdir -p $OUT/evaluation
+
+# --- 1. inference on the test split (best_auroc.pt, as for the other GVHD runs) ----
+# Check the "[name] epoch N" line each prints: a small N means an early checkpoint.
+cd $INF
+for RUN in $RUNS; do
+  CUDA_VISIBLE_DEVICES=1 python -u vae_inference.py --ckpt $ABL/try9_$RUN/best_auroc.pt \
+    --model_script $BASE/try9/model.py --data-root $DATA --out $OUT/$RUN/inference \
+    --splits test --batch-size 1000 --workers 8 --device auto --seed 42 --resume
+done
+
+# --- 2. latent plots and swap grids per run (test only: only test was inferred) ----
+for RUN in $RUNS; do
+  CUDA_VISIBLE_DEVICES=1 python $INF/swaps/inference_plot_latents.py \
+    --inference_dir $OUT/$RUN/inference --splits test
+  CUDA_VISIBLE_DEVICES=1 python $INF/swaps/inference_swap.py \
+    --inference_dir $OUT/$RUN/inference --split test --n 20
+done
+
+# --- 3. unpaired evaluation (all five runs side by side) --------------------------
+cd $INF/analysis/factor_analysis_composite
+CUDA_VISIBLE_DEVICES=1 python -u eval_unpaired.py \
+  --run try9_nodrop=$REF \
+  --run soft_dice=$OUT/soft_dice/inference \
+  --run soft_dice_rmmd=$OUT/soft_dice_rmmd/inference \
+  --run soft_dice_nodcon=$OUT/soft_dice_nodcon/inference \
+  --run soft_dice_no_injection=$OUT/soft_dice_no_injection/inference \
+  --out $OUT/evaluation \
+  2>&1 | tee $OUT/eval.log
+
+# --- 4. factor swaps (same pairs for every run, sampled from the first --run) ----
+CUDA_VISIBLE_DEVICES=1 python -u factor_swaps.py \
+  --run try9_nodrop=$REF \
+  --run soft_dice=$OUT/soft_dice/inference \
+  --run soft_dice_rmmd=$OUT/soft_dice_rmmd/inference \
+  --run soft_dice_nodcon=$OUT/soft_dice_nodcon/inference \
+  --run soft_dice_no_injection=$OUT/soft_dice_no_injection/inference \
+  --out $OUT/factor_swaps \
+  --splits test --pairs 5000 --min_ita_gap 10 --fig_rows 3 --gallery_n 10 \
+  2>&1 | tee $OUT/factor_swaps.log
+
+# --- 5. LaTeX table per run ------------------------------------------------------
+for RUN in try9_nodrop $RUNS; do
+  python make_swap_table.py --csv $OUT/factor_swaps/summary.csv --run $RUN
+done
+
+cat $OUT/evaluation/summary.txt $OUT/factor_swaps/summary.txt

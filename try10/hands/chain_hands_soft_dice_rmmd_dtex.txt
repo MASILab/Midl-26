@@ -1,0 +1,18 @@
+Starting Hands spectral analysis (before training)
+Starting Hands training on GPU 2
+Output directory: /XXXX-31/XXXX-11/XXXX-1/workspace-2/experiments/try10/hands_soft_dice_rmmd_dtex
+[upsample] resize, kept from last.pt
+[resume] last.pt @ epoch 51 (optimizer + best trackers restored); continuing to 250
+XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torchvision/models/_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torchvision/models/_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Starting Hands spectral analysis (before training)
+Starting Hands training on GPU 2
+Output directory: /XXXX-31/XXXX-11/XXXX-1/workspace-2/experiments/try10/hands_soft_dice_rmmd_dtex
+[upsample] resize, kept from last.pt
+[resume] last.pt @ epoch 51 (optimizer + best trackers restored); continuing to 250
+XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torchvision/models/_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/torchvision/models/_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)

@@ -1,0 +1,208 @@
+[unlabeled train] kept 3326 patches; dropped 0 for leakage
+[unlabeled val] kept 428 patches; dropped 0 for leakage
+[unlabeled test] kept 470 patches; dropped 0 for leakage
+[resume] last.pt @ epoch 250 (optimizer + best trackers restored); continuing to 200
+XXXX-27/XXXX-1/dataset-env/lib/python3.12/site-packages/torchvision/models/_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+XXXX-27/XXXX-1/dataset-env/lib/python3.12/site-packages/torchvision/models/_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+{
+  "at_best_pig": {
+    "epoch": 36,
+    "val": {
+      "n": 790,
+      "mae": 0.030527878788453113,
+      "psnr": 27.014426989189495,
+      "base_psnr_healthy": 20.691101573330897,
+      "disease_usage": 0.060873998666372824,
+      "localization_ratio": 0.9158902545836838,
+      "gate_dice": 0.43868908919687344,
+      "gate_precision": 0.8708017852041815,
+      "gate_recall": 0.30763084916065875,
+      "gate_soft_in_mask": 0.489755763712094,
+      "gate_mean_healthy": 0.4899306599371034,
+      "clip_frac_diseased": 0.00044262503075787404,
+      "pig_transfer": 0.7772895991802216,
+      "lap_ratio": 3.4273260116577147,
+      "grad_sim": 0.16729722797870636,
+      "disease_auroc": 0.5607771879193834,
+      "disease_auprc": 0.18684519774275746
+    },
+    "test": {
+      "n": 1049,
+      "mae": 0.03715354516690293,
+      "psnr": 25.331328576002385,
+      "base_psnr_healthy": 19.7648158442335,
+      "disease_usage": 0.062402257096697715,
+      "localization_ratio": 0.905857356987743,
+      "gate_dice": 0.48782123738562155,
+      "gate_precision": 0.8584535210238277,
+      "gate_recall": 0.3678924085325839,
+      "gate_soft_in_mask": 0.4927750266559063,
+      "gate_mean_healthy": 0.486181985876685,
+      "clip_frac_diseased": 0.0007913154468201755,
+      "pig_transfer": 0.8713352680206299,
+      "lap_ratio": 3.08310916929534,
+      "grad_sim": 0.20492432921221762,
+      "disease_auroc": 0.6479854752392532,
+      "disease_auprc": 0.42100365675953355
+    },
+    "unlabeled_val": {
+      "u_n": 428,
+      "u_mae": 0.03476222402581545,
+      "u_psnr": 26.244030701658986,
+      "u_lap_ratio": 2.9084780386516025,
+      "u_grad_sim": 0.17112215821232116,
+      "u_change_mean": 0.07839035003312997
+    },
+    "unlabeled_test": {
+      "u_n": 470,
+      "u_mae": 0.031197976939221647,
+      "u_psnr": 27.08355052913555,
+      "u_lap_ratio": 3.0644379297892255,
+      "u_grad_sim": 0.16830714146296183,
+      "u_change_mean": 0.0717776524523894
+    },
+    "zd_intervention_val": {
+      "change_real": 0.17768066549642217,
+      "change_zd_zero": 0.3281408882867042,
+      "change_zd_shuffled": 0.17915290950059357
+    }
+  },
+  "at_best_dcon": {
+    "epoch": 238,
+    "val": {
+      "n": 790,
+      "mae": 0.026223438299154935,
+      "psnr": 28.53970334148348,
+      "base_psnr_healthy": 25.90516754722847,
+      "disease_usage": 0.032425384117862374,
+      "localization_ratio": 0.8591028873373389,
+      "gate_dice": 0.7059951692115604,
+      "gate_precision": 0.8754348934770091,
+      "gate_recall": 0.7542195256011908,
+      "gate_soft_in_mask": 0.6295924041452422,
+      "gate_mean_healthy": 0.4367070471359414,
+      "clip_frac_diseased": 0.0009977085383858267,
+      "pig_transfer": 0.6669532358646393,
+      "lap_ratio": 1.767306227684021,
+      "grad_sim": 0.29681517064571383,
+      "disease_auroc": 0.7006923908267122,
+      "disease_auprc": 0.2504749809863557
+    },
+    "test": {
+      "n": 1049,
+      "mae": 0.029971752369028826,
+      "psnr": 27.25341525057409,
+      "base_psnr_healthy": 24.60154993953008,
+      "disease_usage": 0.039692856937821146,
+      "localization_ratio": 0.9975597603792302,
+      "gate_dice": 0.6722109242838029,
+      "gate_precision": 0.8239793330549564,
+      "gate_recall": 0.7267234789405883,
+      "gate_soft_in_mask": 0.6333161558754118,
+      "gate_mean_healthy": 0.4183367721768046,
+      "clip_frac_diseased": 0.002380504942776864,
+      "pig_transfer": 0.8254840821027756,
+      "lap_ratio": 1.671745498975118,
+      "grad_sim": 0.34394995642430853,
+      "disease_auroc": 0.776632174495645,
+      "disease_auprc": 0.6347778901952668
+    },
+    "unlabeled_val": {
+      "u_n": 428,
+      "u_mae": 0.025517390710171138,
+      "u_psnr": 29.283784338290726,
+      "u_lap_ratio": 1.5435916781425476,
+      "u_grad_sim": 0.30790756536381586,
+      "u_change_mean": 0.037592277862131596
+    },
+    "unlabeled_test": {
+      "u_n": 470,
+      "u_mae": 0.023093024340081723,
+      "u_psnr": 30.239734383257737,
+      "u_lap_ratio": 1.5572825113932292,
+      "u_grad_sim": 0.30692341923713684,
+      "u_change_mean": 0.03011042674382528
+    },
+    "zd_intervention_val": {
+      "change_real": 0.09287443568261343,
+      "change_zd_zero": 0.19282178363405544,
+      "change_zd_shuffled": 0.09474352354642945
+    }
+  },
+  "at_best_auroc": {
+    "epoch": 243,
+    "val": {
+      "n": 790,
+      "mae": 0.02502725229987615,
+      "psnr": 28.771377822640826,
+      "base_psnr_healthy": 26.039108572680934,
+      "disease_usage": 0.032751515742362014,
+      "localization_ratio": 0.8806071742014163,
+      "gate_dice": 0.7097199263535147,
+      "gate_precision": 0.8713413306920038,
+      "gate_recall": 0.7574574645796831,
+      "gate_soft_in_mask": 0.6380285984989683,
+      "gate_mean_healthy": 0.47360887930224205,
+      "clip_frac_diseased": 0.0010258231576033465,
+      "pig_transfer": 0.6660516262054443,
+      "lap_ratio": 1.7449442291259765,
+      "grad_sim": 0.3005622148513794,
+      "disease_auroc": 0.702236315483189,
+      "disease_auprc": 0.25416876011836276
+    },
+    "test": {
+      "n": 1049,
+      "mae": 0.02944119267513686,
+      "psnr": 27.328452390545387,
+      "base_psnr_healthy": 24.63691889898239,
+      "disease_usage": 0.03895545315149932,
+      "localization_ratio": 0.9945555822072544,
+      "gate_dice": 0.712916174130133,
+      "gate_precision": 0.8234400341831302,
+      "gate_recall": 0.7722936486803841,
+      "gate_soft_in_mask": 0.653923105903,
+      "gate_mean_healthy": 0.43575762656992867,
+      "clip_frac_diseased": 0.0023863050672743055,
+      "pig_transfer": 0.8206146359443665,
+      "lap_ratio": 1.651216821237044,
+      "grad_sim": 0.34799236871979455,
+      "disease_auroc": 0.7772401300280405,
+      "disease_auprc": 0.6323935631138786
+    },
+    "unlabeled_val": {
+      "u_n": 428,
+      "u_mae": 0.025413340636502916,
+      "u_psnr": 29.25835221834449,
+      "u_lap_ratio": 1.5301539897918701,
+      "u_grad_sim": 0.31108170322009493,
+      "u_change_mean": 0.03739634861371347
+    },
+    "unlabeled_test": {
+      "u_n": 470,
+      "u_mae": 0.02294213023591549,
+      "u_psnr": 30.24259378383001,
+      "u_lap_ratio": 1.5458966175715128,
+      "u_grad_sim": 0.3096313575903575,
+      "u_change_mean": 0.029867461199561754
+    },
+    "zd_intervention_val": {
+      "change_real": 0.09516905586182003,
+      "change_zd_zero": 0.1887253848272343,
+      "change_zd_shuffled": 0.09684130876503397
+    }
+  },
+  "leakage": {
+    "checkpoint_used": "/XXXX-31/XXXX-11/XXXX-1/workspace-2/try10/soft_dice_rmmd_no_injection/best_auroc.pt",
+    "texture_probe_auroc_val": 0.4708613911948789,
+    "texture_probe_auroc_test": 0.5956888921974904,
+    "pig_probe_auroc_val": 0.6792199617581739,
+    "pig_probe_auroc_test": 0.7685881370091897,
+    "disease_probe_auroc_val": 0.7019156542083822,
+    "disease_probe_auroc_test": 0.7772732160434089,
+    "pca_texture_separation_val": 0.12284218817456803,
+    "pca_pig_separation_val": 1.0992642107020663,
+    "pca_disease_separation_val": 1.3135145598955464
+  }
+}

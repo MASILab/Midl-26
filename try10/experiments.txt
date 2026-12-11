@@ -1,0 +1,175 @@
+# try10 = try9 soft_dice_rmmd config, with latent disease re-injection replaced by real
+# lesion transplantation (same patient + body part, in-batch donors; see transplant.py).
+# Changes from the try9 soft_dice_rmmd command:
+#   - dcon off in every run (--w_dcon 0)
+#   - removed flags that try10 no longer has: --rec_lesion_boost, --w_con
+#   - --inject_start 30 written out (try9 hard-coded injection from epoch 30)
+#   - --gate_dice_mix 0 kept: the real-lesion gate term is BCE in the mask; the
+#     transplant term always uses soft Dice
+#   - --zd_gate_grad is not used (default 0 = Z_d fully detached, as in try9)
+#   - decoder upsampling: train.py now defaults to --upsample resize (bilinear x2 + 3x3
+#     conv, replicate padding), removing the 4-px grid and bright border that the old
+#     4x4 transposed convs left in B, the gate and the residual. Runs 1, 2 and 2.5 were
+#     trained with deconv. With --resume an existing --out keeps the setting it was
+#     trained with (the log prints "[upsample] ..." near the top), so a resize version of
+#     an existing run needs a new --out.
+# Run from the try10 folder.
+cd XXXX-27/XXXX-1/XXXX-18/try10
+mkdir -p XXXX-27/XXXX-1/XXXX-18/try10/gvhd_1 XXXX-27/XXXX-1/XXXX-18/try10/hands
+
+GVHD_DATA=/XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease
+HANDS_DATA=/XXXX-31/XXXX-11/XXXX-1/workspace/dataset/hands_fake_disease
+GVHD_OUT=/XXXX-31/XXXX-11/XXXX-1/workspace-2/try10
+HANDS_OUT=/XXXX-31/XXXX-11/XXXX-1/workspace-2/experiments/try10
+
+
+# ---------- 0. PREVIEW TRANSPLANTS (CPU, before training) -------------------
+# transplant_preview_*.png: donor | donor mask | recipient | blended | previous blend
+#   (--compare_old: the first try10 blend, which clipped white scale to flat yellow-white)
+#   | mean change (magnitude only: heavy scale stays bright here even when it looks right)
+# transplant_rejected_*.png: pairs the donor / skin-colour rules reject, reason in red
+# Also a csv of per-example checks and the REALISED in-batch transplant rate per
+# --inject_ratio for these batch settings, with all rules applied (it can be well below
+# the ratio when few healthy patches have an eligible same-set donor in their batch).
+# Thresholds: constants at the top of transplant.py.
+# Full paths, so each line runs on its own from any folder.
+# GVHD, training split (the pairs training draws from):
+python XXXX-27/XXXX-1/XXXX-18/try10/preview_transplant.py \
+    --data_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease \
+    --out /XXXX-31/XXXX-11/XXXX-1/workspace-2/gvhd_experiments_ablation/try10/transplant_preview/train \
+    --split train --n 36 --n_rejected 18 --per_page 6 --compare_old \
+    --set_size 8 --batch_sets 32 --inject_ratios 0.25 0.5 1.0
+# GVHD, val split (the pairs behind the val inj_* metrics); rate check skipped, it is train-only:
+python XXXX-27/XXXX-1/XXXX-18/try10/preview_transplant.py \
+    --data_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease \
+    --out /XXXX-31/XXXX-11/XXXX-1/workspace-2/gvhd_experiments_ablation/try10/transplant_preview/val \
+    --split val --n 18 --n_rejected 6 --per_page 6 --compare_old --skip_rate_check
+# Hands, training split:
+python XXXX-27/XXXX-1/XXXX-18/try10/preview_transplant.py \
+    --data_root /XXXX-31/XXXX-11/XXXX-1/workspace/dataset/hands_fake_disease \
+    --out /XXXX-31/XXXX-11/XXXX-1/workspace-2/experiments/try10/transplant_preview/train \
+    --split train --n 24 --per_page 6 --set_size 8 --batch_sets 32 --inject_ratios 0.25 0.5 1.0
+
+
+# ---------- 1. GVHD: soft_dice_rmmd, no dcon + grad flow, WITH transplantation -----------
+CUDA_VISIBLE_DEVICES=0 python train.py \
+    --data_root $GVHD_DATA \
+    --out $GVHD_OUT/soft_dice_rmmd \
+    --unlabeled_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_unlabelled_patches/ \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 2 --disease_hw 32 \
+    --decolour rmmd --lesion_dropout_p 0.0 \
+    --w_tcons 0.0 \
+    --w_rec 1 \
+    --w_pig 0.2 \
+    --w_dcon 0.0 --dcon_target pooled \
+    --w_tone 0.0 \
+    --w_gate 1.2 --gate_dice_mix 0 \
+    --inject_ratio 0.5 --inject_start 30 --w_inj 1.0 \
+    --unsup_ramp 10 --w_unsup 1 --unlab_ratio 2 --unlab_min_skin 1 \
+    --lr 8e-6 --batch_sets 32 --epochs 200 --resume > XXXX-27/XXXX-1/XXXX-18/try10/gvhd_1/gvhd_try10_soft_dice_rmmd.txt 2>&1
+
+
+# ---------- 2. GVHD: same, WITHOUT the transplantation loss ------------------
+# --w_inj 0 switches the loss off in training. --inject_ratio stays 0.5 so the val
+# transplant metrics (val inj_* in history.csv) are still logged: the same removal
+# score as run 1, for a model never trained on transplants.
+CUDA_VISIBLE_DEVICES=1 python train.py \
+    --data_root $GVHD_DATA \
+    --out $GVHD_OUT/soft_dice_rmmd_no_injection \
+    --unlabeled_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_unlabelled_patches/ \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 2 --disease_hw 32 \
+    --decolour rmmd --lesion_dropout_p 0.0 \
+    --w_tcons 0.0 \
+    --w_rec 1 \
+    --w_pig 0.2 \
+    --w_dcon 0.0 --dcon_target pooled \
+    --w_tone 0.0 \
+    --w_gate 1.2 --gate_dice_mix 0 \
+    --inject_ratio 0.5 --inject_start 30 --w_inj 0.0 \
+    --unsup_ramp 10 --w_unsup 1 --unlab_ratio 2 --unlab_min_skin 1 \
+    --lr 8e-6 --batch_sets 32 --epochs 200 --resume > XXXX-27/XXXX-1/XXXX-18/try10/gvhd_1/gvhd_try10_soft_dice_rmmd_no_injection.txt 2>&1
+
+
+
+
+# ---------- 2.5 GVHD RUN WITH DCON, DISEAE GRADIENT FLOW, SEE IF APPEARANCE IMPROVES 
+CUDA_VISIBLE_DEVICES=1 python train.py \
+    --data_root $GVHD_DATA \
+    --out $GVHD_OUT/soft_dice_rmmd_dis_grad \
+    --unlabeled_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_unlabelled_patches/ \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 2 --disease_hw 32 \
+    --decolour rmmd --lesion_dropout_p 0.0 \
+    --w_tcons 0.0 \
+    --w_rec 1 \
+    --w_pig 0.2 \
+    --no_detach_mu \
+    --w_dcon 0.2 --dcon_target dense \
+    --w_tone 0.0 \
+    --w_gate 1.2 --gate_dice_mix 0 \
+    --inject_ratio 0.5 --inject_start 30 --w_inj 1.0 \
+    --unsup_ramp 10 --w_unsup 1 --unlab_ratio 2 --unlab_min_skin 1 \
+    --lr 8e-6 --batch_sets 32 --epochs 200 --resume > XXXX-27/XXXX-1/XXXX-18/try10/gvhd_1/gvhd_try10_soft_dice_rmmd_dis_grad.txt 2>&1
+
+
+# ---------- 4 / 5. GVHD: run 1 + mask-only disease gradient, without / with dcon ----
+# Replaces --no_detach_mu (run 2.5), which let reconstruction train the disease encoder
+# and moved skin tone into Dis. Here z stays detached; --zd_gate_grad 0.3 sends ONLY the
+# gate's mask loss into Dis, scaled by 0.3: the transplant mask Dice and the gate loss on
+# real masked lesions. A mask carries no tone, so Dis learns where lesions are without
+# being rewarded for correcting the baseline's tone. Everything else = run 1.
+# 4 vs 5 differ only in dcon (dense, as in run 2.5); dcon trains Dis directly either way.
+CUDA_VISIBLE_DEVICES=0 python train.py \
+    --data_root $GVHD_DATA \
+    --out $GVHD_OUT/soft_dice_rmmd_zdgate \
+    --unlabeled_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_unlabelled_patches/ \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 2 --disease_hw 32 \
+    --decolour rmmd --lesion_dropout_p 0.0 \
+    --w_tcons 0.0 \
+    --w_rec 1 \
+    --w_pig 0.2 \
+    --w_dcon 0.0 --dcon_target pooled \
+    --w_tone 0.0 \
+    --w_gate 1.2 --gate_dice_mix 0 --zd_gate_grad 0.3 \
+    --inject_ratio 0.5 --inject_start 30 --w_inj 1.0 \
+    --unsup_ramp 10 --w_unsup 1 --unlab_ratio 2 --unlab_min_skin 1 \
+    --lr 8e-6 --batch_sets 32 --epochs 200 --resume > XXXX-27/XXXX-1/XXXX-18/try10/gvhd_1/gvhd_try10_soft_dice_rmmd_zdgate.txt 2>&1
+
+CUDA_VISIBLE_DEVICES=1 python train.py \
+    --data_root $GVHD_DATA \
+    --out $GVHD_OUT/soft_dice_rmmd_zdgate_dcon \
+    --unlabeled_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_unlabelled_patches/ \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 2 --disease_hw 32 \
+    --decolour rmmd --lesion_dropout_p 0.0 \
+    --w_tcons 0.0 \
+    --w_rec 1 \
+    --w_pig 0.2 \
+    --w_dcon 0.2 --dcon_target dense \
+    --w_tone 0.0 \
+    --w_gate 1.2 --gate_dice_mix 0 --zd_gate_grad 0.3 \
+    --inject_ratio 0.5 --inject_start 30 --w_inj 1.0 \
+    --unsup_ramp 10 --w_unsup 1 --unlab_ratio 2 --unlab_min_skin 1 \
+    --lr 8e-6 --batch_sets 32 --epochs 200 --resume > XXXX-27/XXXX-1/XXXX-18/try10/gvhd_1/gvhd_try10_soft_dice_rmmd_zdgate_dcon.txt 2>&1
+
+
+# ---------- 3. HANDS: soft_dice_rmmd, no dcon, WITH transplantation ----------
+# Same as run 1 on hands_fake_disease; no unlabeled flags (hands has no unlabeled set).
+CUDA_VISIBLE_DEVICES=0 python train.py \
+    --data_root $HANDS_DATA \
+    --out $HANDS_OUT/hands_soft_dice_rmmd \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 2 --disease_hw 32 \
+    --decolour rmmd --lesion_dropout_p 0.0 \
+    --w_tcons 0.0 \
+    --w_rec 1 \
+    --w_pig 0.2 \
+    --w_dcon 0.0 --dcon_target pooled \
+    --w_tone 0.0 \
+    --w_gate 1.2 --gate_dice_mix 0 \
+    --inject_ratio 0.5 --inject_start 30 --w_inj 1.0 \
+    --lr 8e-6 --batch_sets 32 --epochs 250 --resume > XXXX-27/XXXX-1/XXXX-18/try10/hands/hands_try10_soft_dice_rmmd.txt 2>&1
+
+
+# In each epoch line / history.csv:
+#   inj_rate   realised fraction of healthy patches transplanted per batch (train)
+#   val inj_base_l1 / inj_base_lpips   B(transplanted) vs the real recipient on val:
+#              a ground-truth lesion-removal score during training
+#   val inj_dice   predicted gate vs the transplanted mask on val

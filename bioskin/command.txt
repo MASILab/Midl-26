@@ -1,0 +1,67 @@
+python synthetic_erythema.py \
+  --data-root /workspace/dataset/hands_patches_parallel \
+  --out /workspace/dataset/hands_fake_disease \
+  --bioskin-dir /workspace/code/BioSkin \
+  --model /workspace/code/BioSkin/pretrained_models/BioSkinRGB \
+  --device cpu \
+  --batch-size 65536 \
+  --ita-size 256 \
+  --n 10 \
+  --seed 0
+
+
+  #VIEW
+
+python preview_hands_patch.py \
+  --data-root /workspace/dataset/hands_patches_parallel \
+  --hand-info /workspace/dataset/Hands/HandInfo.csv \
+  --out /workspace/dataset/bioskin_fake_disease_view \
+  --bioskin-dir /workspace/code/BioSkin \
+  --model /workspace/code/BioSkin/pretrained_models/BioSkin \
+  --device cpu \
+  --n 10 \
+  --seed 42
+
+# see by ita how many pass heuristic diff, for roughly darkest 2 fitzpatricks 
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+python -u experiment_bioskin_visibility.py \
+  --data-root /workspace/dataset/hands_patches_parallel \
+  --hand-info /workspace/dataset/Hands/HandInfo.csv \
+  --out /workspace/dataset/bioskin_dark_feasibility_30 \
+  --bioskin-dir /workspace/code/BioSkin \
+  --model /workspace/code/BioSkin/pretrained_models/BioSkin \
+  --n 30 \
+  --ita-max=-30 \
+  --trials 12 \
+  --workers 16 \
+  --threads-per-worker 1 \
+  --seed 42
+
+Result: 80% success rate
+Lowest-threshold Pareto frontier (no single unique minimum may exist):
+ Hb>=   O2>=   pass   n   patches patients  95% Wilson CI  patch-mean pass
+0.800  0.775  83.3%   36      21        7  [68.1%,92.1%]  81.0%
+All qualifying threshold combinations saved: /workspace/code/bioskin/hb_o2_bounds.csv
+
+
+
+SYNTHETIC DISEAE DATASET CREATION 
+
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+python -u synthetic_erythema.py \
+  --data-root /workspace/dataset/hands_patches_parallel \
+  --out /workspace/dataset/hands_fake_disease \
+  --bioskin-dir /workspace/code/BioSkin \
+  --model /workspace/code/BioSkin/pretrained_models/BioSkin \
+  --device cpu \
+  --n-prop 0.30 \
+  --texture-prob 0.5 \
+  --texture-pattern mixed \
+  --texture-strength 0.6 \
+  --vascular-taper-px 24 \
+  --workers 16 \
+  --threads-per-worker 1 \
+  --seed 42
+
+
+# REPAIR TEXTURE ISSUES IF ANY

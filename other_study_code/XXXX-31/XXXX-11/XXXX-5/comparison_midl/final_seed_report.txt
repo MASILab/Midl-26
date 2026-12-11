@@ -1,0 +1,10 @@
+== nnUNet run-to-run replicates (test patch Dice) ==
+501: [('_r2', 0.875), ('_r3', 0.8784)]  mean 0.8767
+503: [('_r2', 0.8851), ('_r3', 0.8876)]  mean 0.8863
+506: [('r1', 0.8809), ('_r2', 0.8869), ('_r3', 0.8852)]  mean 0.8843
+
+== model training seeds (test AUROC at best_dice) ==
+lpips_s42: test AUROC 0.7731 gate_dice 0.7781 psnr 31.36
+lpips_s1: missing
+try4_s42: test AUROC 0.7185 gate_dice 0.7146 psnr 29.79
+try4_s1: missing

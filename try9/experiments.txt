@@ -1,0 +1,228 @@
+# try9 = try7 + disease re-injection (--inject_ratio). Everything else is try7. From epoch 30 onwards injeciton happesn 
+# Both runs: same flags as hands_pigrec_try7, lesion dropout OFF, re-injection ON
+# (half of each batch's healthy patches, starting at epoch 10).
+# If either OOMs (batch_sets 32 = 256 patches + 64 injected copies), use --inject_ratio 0.25.
+# Run from the try9 folder.
+# --------- HANDS -------------
+# setting pigmentaton ita tolerances makes it not go down (stagnant or even slightly go up)
+Q : is tcons still necessary? lesion dropout redundant/unwatned signal possibly now (compare against  try7)
+# --- run 1: no lesion dropout, no tcons -------------------------------------
+CUDA_VISIBLE_DEVICES=0 python train.py \
+    --data_root /XXXX-31/XXXX-11/XXXX-1/workspace/dataset/hands_fake_disease \
+    --out /XXXX-31/XXXX-11/XXXX-1/workspace-2/experiments/hands_pigrec_try9_nodrop_notcons \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 2 --disease_hw 32 \
+    --decolour rand --lesion_dropout_p 0 \
+    --w_tcons 0 \
+    --w_rec 1 --rec_lesion_boost 0.5 \
+    --w_pig 0.2 \
+    --w_dcon 0.2 --dcon_target dense \
+    --w_con 0 --w_tone 0.7 \
+    --w_gate 1 --gate_dice_mix 0.3 \
+    --inject_ratio 0.25 \
+    --lr 8e-6 --batch_sets 32 --epochs 300 --resume > XXXX-27/XXXX-1/XXXX-18/try9/hands/pigrec_try9_nodrop_notcons.txt 2>&1
+
+# --- run 2: no lesion dropout, tcons as in try7 -----------------------------
+CUDA_VISIBLE_DEVICES=1 python train.py \
+    --data_root /XXXX-31/XXXX-11/XXXX-1/workspace/dataset/hands_fake_disease \
+    --out /XXXX-31/XXXX-11/XXXX-1/workspace-2/experiments/hands_pigrec_try9_nodrop \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 2 --disease_hw 32 \
+    --decolour rand --lesion_dropout_p 0 \
+    --w_tcons 0.2 --tcons_view lesion \
+    --w_rec 1 --rec_lesion_boost 0.5 \
+    --w_pig 0.2 \
+    --w_dcon 0.2 --dcon_target dense \
+    --w_con 0 --w_tone 0.7 \
+    --w_gate 1 --gate_dice_mix 0.3 \
+    --inject_ratio 0.25 \
+    --lr 8e-6 --batch_sets 32 --epochs 300 --resume > XXXX-27/XXXX-1/XXXX-18/try9/hands/pigrec_try9_nodrop.txt 2>&1
+
+# Watch inj_lpips in the epoch line: base(injected healthy patch) vs the clean
+# patch on val, i.e. a ground-truth removal score while training.
+
+# ---------- GVHD -------------------
+# NOTE: ON GVHD, MAYBE INCREASE EPOCH BY WHICH THE INJECTION HAPPENS (still 30 like above)
+# ALSO, MAYBE MAKE DCON POOLED INSTEAD OF DENSE
+# According to /XXXX-31/XXXX-11/XXXX-1/workspace-2/inpaint_test_info/experiments/comparison_nooverlap/summary.txt, for hands having no tcons nor dropuot generally has better perceptual metrics within lesion, but tcons is sueful for texture disetnagnlement and better overall reconstruction
+# SO ADD VERY SLIGHT TCONS 
+cd XXXX-27/XXXX-1/XXXX-18/try9
+# injection epoch is 30 too, maybe too early?
+CUDA_VISIBLE_DEVICES=2 python train.py \
+    --data_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease \
+    --out /XXXX-31/XXXX-11/XXXX-1/workspace-2/gvhd_experiments/try9_nodrop \
+    --unlabeled_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_unlabelled_patches/ \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 2 --disease_hw 32 \
+    --decolour rand --lesion_dropout_p 0 \
+    --w_tcons 0.1 --tcons_view lesion \
+    --w_rec 1 --rec_lesion_boost 0.5 \
+    --w_pig 0.2 \
+    --w_dcon 0.2 --dcon_target pooled \
+    --w_con 0 --w_tone 0.7 \
+    --w_gate 1 --gate_dice_mix 0.3 \
+    --inject_ratio 0.5 \
+    --unsup_ramp 10 --w_unsup 1 --unlab_ratio 2 --unlab_min_skin 1 \
+    --lr 8e-6 --batch_sets 32 --epochs 250 --resume > XXXX-27/XXXX-1/XXXX-18/try9/gvhd/gvhd_try9_nodrop.txt 2>&1
+
+
+# BEST ONE SO FAR
+# DO ONE WITHOUT TCONS, INJECT RATIO ALSO QUITE HIGH 
+CUDA_VISIBLE_DEVICES=2 python train.py \
+    --data_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease \
+    --out /XXXX-31/XXXX-11/XXXX-1/workspace-2/gvhd_experiments/try9_nodrop_notcons \
+    --unlabeled_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_unlabelled_patches/ \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 2 --disease_hw 32 \
+    --decolour rand --lesion_dropout_p 0 \
+    --w_tcons 0.0 \
+    --w_rec 1 --rec_lesion_boost 0.5 \
+    --w_pig 0.2 \
+    --w_dcon 0.2 --dcon_target pooled \
+    --w_con 0 --w_tone 0.7 \
+    --w_gate 1.2 --gate_dice_mix 0.3 \
+    --inject_ratio 0.5 \
+    --unsup_ramp 10 --w_unsup 1 --unlab_ratio 2 --unlab_min_skin 1 \
+    --lr 8e-6 --batch_sets 32 --epochs 250 --resume > XXXX-27/XXXX-1/XXXX-18/try9/gvhd/gvhd_try9_nodrop_notcons.txt 2>&1
+
+
+# DO SOFT DICE ONLY, TO REDUCE LOSS FUNCS
+# AND ALSO REMOVE BCE LOSS
+
+
+# MINIMAL, ABLAIGOTN LOSS -----------------------------
+# NO CLS, NO TCONS, NO DROPOUT
+# NO BCE, JUST SOFT DICE 
+# NO TONE
+# AHVE DROPOUT, LIKE THE MINIMAL RUN IN THAT IT HAS NO TCONS AND ALSO 100% GATE LOSS, SO BCE WITH binary_cross_entropy_with_logits
+CUDA_VISIBLE_DEVICES=2 python train.py \
+    --data_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease \
+    --out /XXXX-31/XXXX-11/XXXX-1/workspace-2/gvhd_experiments/try9_minimal_soft_dice \
+    --unlabeled_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_unlabelled_patches/ \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 2 --disease_hw 32 \
+    --decolour rand --lesion_dropout_p 0.0 \
+    --w_tcons 0.0 \
+    --w_rec 1 --rec_lesion_boost 0.5 \
+    --w_pig 0.2 \
+    --w_dcon 0.2 --dcon_target pooled \
+    --w_con 0 --w_tone 0.0 \
+    --w_gate 1.2 --gate_dice_mix 0 \
+    --inject_ratio 0.5 \
+    --unsup_ramp 10 --w_unsup 1 --unlab_ratio 2 --unlab_min_skin 1 \
+    --lr 8e-6 --batch_sets 32 --epochs 250 --resume > XXXX-27/XXXX-1/XXXX-18/try9/gvhd/gvhd_try9_minimal_soft_dice.txt 2>&1
+
+
+
+# SAME AS NODROP_NOTCONS, BUT ALSO NO TONE AND NO CLS
+# since issue is that dcon doesn't go down
+CUDA_VISIBLE_DEVICES=0 python train.py \
+    --data_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease \
+    --out /XXXX-31/XXXX-11/XXXX-1/workspace-2/gvhd_experiments/try9_nodrop_notcons_notone \
+    --unlabeled_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_unlabelled_patches/ \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 2 --disease_hw 32 \
+    --decolour rand --lesion_dropout_p 0.0 \
+    --w_tcons 0.0 \
+    --w_rec 1 --rec_lesion_boost 0.5 \
+    --w_pig 0.2 \
+    --w_dcon 0.2 --dcon_target pooled \
+    --w_con 0 --w_tone 0.0 \
+    --w_gate 1.2 --gate_dice_mix 0.3 \
+    --inject_ratio 0.5 \
+    --unsup_ramp 10 --w_unsup 1 --unlab_ratio 2 --unlab_min_skin 1 \
+    --lr 8e-6 --batch_sets 32 --epochs 250 --resume > XXXX-27/XXXX-1/XXXX-18/try9/gvhd/gvhd_try9_nodrop_notcons_notone.txt 2>&1
+
+
+# ------------- SCCI COMP FROM MINIMAL CONFIGS (NO CLS)
+#  BEST ONE IS WITHOUT DROPOUT AND TCONS
+# IS OUR DECOLORIZATION BETTER THAN RMMD?
+# DO ONE WITHOUT TCONS, INJECT RATIO ALSO QUITE HIGH 
+CUDA_VISIBLE_DEVICES=1 python train.py \
+    --data_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease \
+    --out /XXXX-31/XXXX-11/XXXX-1/workspace-2/gvhd_experiments/try9_RMMD_nodrop_notcons \
+    --unlabeled_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_unlabelled_patches/ \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 2 --disease_hw 32 \
+    --decolour rmmd --lesion_dropout_p 0.0 \
+    --w_tcons 0.0 \
+    --w_rec 1 --rec_lesion_boost 0.5 \
+    --w_pig 0.2 \
+    --w_dcon 0.2 --dcon_target pooled \
+    --w_con 0 --w_tone 0.0 \
+    --w_gate 1.2 --gate_dice_mix 0 \
+    --inject_ratio 0.5 \
+    --unsup_ramp 10 --w_unsup 1 --unlab_ratio 2 --unlab_min_skin 1 \
+    --lr 8e-6 --batch_sets 32 --epochs 250 --resume > XXXX-27/XXXX-1/XXXX-18/try9/gvhd/RMMD_gvhd_try9_nodrop_notcons.txt 2>&1
+
+
+# --- no-retraining checks on the EXISTING try7 checkpoint --------------------
+# (a) Checkerboard / extra fine detail in try7's saved outputs:
+python check_checkerboard.py --run /XXXX-31/XXXX-11/XXXX-1/workspace-global/experiments/try7_nooverlap
+python check_checkerboard.py --run /XXXX-31/XXXX-11/XXXX-1/workspace-global/experiments/try7_nooverlap --column recon_output
+
+# (b) Gate-composited base (input pixels kept outside try7's own gate), scored
+#     next to the existing runs:
+python composite_inference.py \
+    --ckpt /XXXX-31/XXXX-11/XXXX-1/workspace-2/experiments/hands_pigrec_try7/best_pig.pt \
+    --model_script /XXXX-31/XXXX-11/XXXX-1/workspace/code/try7/model.py \
+    --data-root /XXXX-31/XXXX-11/XXXX-1/workspace-global/dataset/hands_fake_disease_nooverlap \
+    --out /XXXX-31/XXXX-11/XXXX-1/workspace-global/experiments/try7_comp_nooverlap --splits test
+# then add to the compare_runs.py call:
+#   --run try7_comp=/XXXX-31/XXXX-11/XXXX-1/workspace-global/experiments/try7_comp_nooverlap:pseudo_healthy_output
+
+
+# ============================================================================
+# Add the two try9 runs to the no-overlap inpainting comparison
+# ============================================================================
+CODE=XXXX-27/XXXX-1/XXXX-18
+IT=/XXXX-31/XXXX-11/XXXX-1/workspace-2/inpaint_test_info
+FD=$IT/dataset/hands_fake_disease_nooverlap
+EXP=/XXXX-31/XXXX-11/XXXX-1/workspace-2/experiments        # try9 training outputs
+GX=$IT/experiments                                     # inference + comparison
+
+# --- 1. inference on the no-overlap test set (best_pig.pt, like try7) -------
+cd $CODE/inference
+for RUN in nodrop_notcons nodrop; do
+  CUDA_VISIBLE_DEVICES=2 python vae_inference.py \
+    --ckpt $EXP/hands_pigrec_try9_$RUN/best_pig.pt \
+    --model_script $CODE/try9/model.py \
+    --data-root $FD \
+    --out $GX/try9_${RUN}_nooverlap \
+    --splits test --batch-size 450 --workers 8 \
+    --device auto --seed 42 --resume
+done
+
+# --- 2. same compare_runs call as before + the two new runs, --resume -------
+# The six old runs are read from $GX/comparison_nooverlap/_cache; only the
+# two try9 runs are computed.
+cd $CODE/inference/analysis
+CUDA_VISIBLE_DEVICES=2 python compare_runs.py \
+  --run try7=$GX/try7_nooverlap \
+  --run try7_base=$GX/try7_base_nooverlap \
+  --run try9_nodrop_notcons=$GX/try9_nodrop_notcons_nooverlap \
+  --run try9_nodrop=$GX/try9_nodrop_nooverlap \
+  --run lama_patch_zero=$GX/lama_patch_nooverlap:zero_output \
+  --run lama_patch_guided=$GX/lama_patch_nooverlap:guided_output \
+  --run lama_whole=$GX/lama_whole_hand_patches:pseudo_healthy_output \
+  --run cgddi_whole=$GX/cgddi_whole_hand_patches:pseudo_healthy_output \
+  --out $GX/comparison_nooverlap \
+  --path_map /workspace-global=$IT \
+  --splits test --batch_size 256 --workers 16 \
+  --swap_pairs 512 --device cuda --seed 42 --resume
+
+
+# ============================================================================
+# GVHD (semi-supervised): same try9 settings as the hands nodrop_notcons run,
+# plus the unlabeled branch exactly as in try7/gvhd_experiments.txt
+# ============================================================================
+mkdir -p XXXX-27/XXXX-1/XXXX-18/try9/gvhd
+cd XXXX-27/XXXX-1/XXXX-18/try9
+CUDA_VISIBLE_DEVICES=0 python train.py \
+    --data_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease \
+    --out /XXXX-31/XXXX-11/XXXX-1/workspace-2/gvhd_experiments/try9_nodrop_notcons \
+    --unlabeled_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_unlabelled_patches/ \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 3 --disease_hw 24 \
+    --decolour rand --lesion_dropout_p 0 \
+    --w_tcons 0.1 --tcons_view lesion \
+    --w_rec 1 --rec_lesion_boost 0.5 \
+    --w_pig 0.2 \
+    --w_dcon 0.2 --dcon_target pooled \
+    --w_con 0 --w_tone 0.7 \
+    --w_gate 1 --gate_dice_mix 0.3 \
+    --inject_ratio 0.25 \
+    --unsup_ramp 10 --w_unsup 1 --unlab_ratio 2 --unlab_min_skin 1 \
+    --lr 8e-6 --batch_sets 32 --epochs 300 --resume > XXXX-27/XXXX-1/XXXX-18/try9/gvhd/gvhd_try9_nodrop_notcons.txt 2>&1

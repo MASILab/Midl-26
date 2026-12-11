@@ -1,0 +1,8 @@
+start lpips_s1 2026-11-27 10:11:38
+done /XXXX-31/XXXX-11/XXXX-5/oct_NIH/try4_unsupervised/minimal_lpips_s1 2026-11-27 12:11:16
+start try4_s42_newdata 2026-11-27 12:11:16
+done /XXXX-31/XXXX-11/XXXX-5/oct_NIH/try4_unsupervised/try4_seed42_newdata 2026-11-27 14:25:49
+start try4_s1 2026-11-27 14:25:49
+Terminated
+done /XXXX-31/XXXX-11/XXXX-5/oct_NIH/try4_unsupervised/try4_seed1 2026-11-27 15:58:31
+QUEUE_A_DONE 2026-11-27 15:58:31

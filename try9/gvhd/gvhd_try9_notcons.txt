@@ -1,0 +1,49 @@
+Traceback (most recent call last):
+  File "XXXX-27/XXXX-1/XXXX-18/try9/train.py", line 16, in <module>
+    from utils import (Sets, collate_groups, seed_all, loss_terms,
+  File "XXXX-27/XXXX-1/XXXX-18/try9/utils.py", line 17, in <module>
+    from sklearn.metrics import roc_auc_score, average_precision_score
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/sklearn/__init__.py", line 70, in <module>
+    from sklearn.base import clone  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/sklearn/base.py", line 20, in <module>
+    from sklearn.utils._metadata_requests import _MetadataRequester, _routing_enabled
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/sklearn/utils/__init__.py", line 9, in <module>
+    from sklearn.utils._chunking import gen_batches, gen_even_slices
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/sklearn/utils/_chunking.py", line 11, in <module>
+    from sklearn.utils._param_validation import Interval, validate_params
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/sklearn/utils/_param_validation.py", line 17, in <module>
+    from sklearn.utils.validation import _is_arraylike_not_scalar
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/sklearn/utils/validation.py", line 24, in <module>
+    from sklearn.utils._array_api import (
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/sklearn/utils/_array_api.py", line 21, in <module>
+    from sklearn.externals.array_api_compat import numpy as np_compat
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/sklearn/externals/array_api_compat/numpy/__init__.py", line 8, in <module>
+    __all__ = clone_module("numpy", globals())
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/sklearn/externals/array_api_compat/_internal.py", line 67, in clone_module
+    if not n.startswith("_") and hasattr(mod, n):
+                                 ^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/numpy/__init__.py", line 327, in __getattr__
+    import numpy.testing as testing
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/numpy/testing/__init__.py", line 11, in <module>
+    from ._private.utils import *
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/numpy/testing/_private/utils.py", line 1253, in <module>
+    _SUPPORTS_SVE = check_support_sve()
+                    ^^^^^^^^^^^^^^^^^^^
+  File "XXXX-27/XXXX-1/XXXX-30/lib/python3.11/site-packages/numpy/testing/_private/utils.py", line 1247, in check_support_sve
+    output = subprocess.run(cmd, capture_output=True, text=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/XXXX-10-home3/local/XXXX-12/XXXX-1/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/XXXX-10-home3/local/XXXX-12/XXXX-1/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/XXXX-10-home3/local/XXXX-12/XXXX-1/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 2115, in _communicate
+    ready = selector.select(timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/XXXX-10-home3/local/XXXX-12/XXXX-1/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/selectors.py", line 415, in select
+    fd_event_list = self._selector.poll(timeout)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

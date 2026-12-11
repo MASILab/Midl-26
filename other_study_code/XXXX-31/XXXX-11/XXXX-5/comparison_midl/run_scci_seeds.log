@@ -1,0 +1,101 @@
+
+=============== [2026-11-27 18:16:50] waiting for BAND_SWEEP_DONE ===============
+
+=============== [2026-11-27 18:33:51] scci seed-3 generation ===============
+subdirs ready: 74
+XXXX-27/XXXX-5/conda/envs/scci/lib/python3.12/site-packages/compressai/models/video/google.py:353: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+XXXX-27/XXXX-5/conda/envs/scci/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+  File "XXXX-27/XXXX-5/code/disentangle-skin-colour/main_augmenting_dataset.py", line 760, in <module>
+    trainer = Trainer(config, model, loaders, logger)
+  File "XXXX-27/XXXX-5/code/disentangle-skin-colour/trainer.py", line 102, in __init__
+    self.degrade_loss, self.degrade_loss_w, self.degrade_loss_name = get_degrade_losses(config['loss']['degrade_loss'], n_GPUs=config['hardware']['n_GPUs'])
+  File "XXXX-27/XXXX-5/code/disentangle-skin-colour/loss/degrad.py", line 80, in get_degrade_losses
+    dists = DISTS_Loss().cuda()
+  File "XXXX-27/XXXX-5/code/disentangle-skin-colour/loss/degrad.py", line 478, in __init__
+    self.dists = DISTS()
+  File "XXXX-27/XXXX-5/conda/envs/scci/lib/python3.12/site-packages/IQA_pytorch/DISTS.py", line 35, in __init__
+    vgg_pretrained_features = models.vgg16(pretrained=True).features
+  File "XXXX-27/XXXX-5/conda/envs/scci/lib/python3.12/site-packages/torchvision/models/_utils.py", line 142, in wrapper
+    return fn(*args, **kwargs)
+  File "XXXX-27/XXXX-5/conda/envs/scci/lib/python3.12/site-packages/torchvision/models/_utils.py", line 208, in inner_wrapper
+    warnings.warn(
+  File "XXXX-27/XXXX-5/conda/envs/scci/lib/python3.12/warnings.py", line 112, in _showwarnmsg
+    sw(msg.message, msg.category, msg.filename, msg.lineno,
+  File "XXXX-27/XXXX-5/code/disentangle-skin-colour/main.py", line 40, in showwarning
+    traceback.print_stack(file=log)
+XXXX-27/XXXX-5/conda/envs/scci/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+  File "XXXX-27/XXXX-5/code/disentangle-skin-colour/main_augmenting_dataset.py", line 760, in <module>
+    trainer = Trainer(config, model, loaders, logger)
+  File "XXXX-27/XXXX-5/code/disentangle-skin-colour/trainer.py", line 102, in __init__
+    self.degrade_loss, self.degrade_loss_w, self.degrade_loss_name = get_degrade_losses(config['loss']['degrade_loss'], n_GPUs=config['hardware']['n_GPUs'])
+  File "XXXX-27/XXXX-5/code/disentangle-skin-colour/loss/degrad.py", line 80, in get_degrade_losses
+    dists = DISTS_Loss().cuda()
+  File "XXXX-27/XXXX-5/code/disentangle-skin-colour/loss/degrad.py", line 478, in __init__
+    self.dists = DISTS()
+  File "XXXX-27/XXXX-5/conda/envs/scci/lib/python3.12/site-packages/IQA_pytorch/DISTS.py", line 35, in __init__
+    vgg_pretrained_features = models.vgg16(pretrained=True).features
+  File "XXXX-27/XXXX-5/conda/envs/scci/lib/python3.12/site-packages/torchvision/models/_utils.py", line 142, in wrapper
+    return fn(*args, **kwargs)
+  File "XXXX-27/XXXX-5/conda/envs/scci/lib/python3.12/site-packages/torchvision/models/_utils.py", line 223, in inner_wrapper
+    warnings.warn(msg)
+  File "XXXX-27/XXXX-5/conda/envs/scci/lib/python3.12/warnings.py", line 112, in _showwarnmsg
+    sw(msg.message, msg.category, msg.filename, msg.lineno,
+  File "XXXX-27/XXXX-5/code/disentangle-skin-colour/main.py", line 40, in showwarning
+    traceback.print_stack(file=log)
+XXXX-27/XXXX-5/conda/envs/scci/lib/python3.12/site-packages/torch/functional.py:554: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4322.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+  File "XXXX-27/XXXX-5/code/disentangle-skin-colour/main_augmenting_dataset.py", line 760, in <module>
+    trainer = Trainer(config, model, loaders, logger)
+  File "XXXX-27/XXXX-5/code/disentangle-skin-colour/trainer.py", line 110, in __init__
+    self.diversity_loss_fn = DiversityLoss().cuda()
+  File "XXXX-27/XXXX-5/code/disentangle-skin-colour/loss/diversity.py", line 20, in __init__
+    x, y = torch.meshgrid(x, y)
+  File "XXXX-27/XXXX-5/conda/envs/scci/lib/python3.12/site-packages/torch/functional.py", line 539, in meshgrid
+    return _meshgrid(*tensors, indexing=indexing)
+  File "XXXX-27/XXXX-5/conda/envs/scci/lib/python3.12/site-packages/torch/functional.py", line 554, in _meshgrid
+    return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+  File "XXXX-27/XXXX-5/conda/envs/scci/lib/python3.12/warnings.py", line 112, in _showwarnmsg
+    sw(msg.message, msg.category, msg.filename, msg.lineno,
+  File "XXXX-27/XXXX-5/code/disentangle-skin-colour/main.py", line 40, in showwarning
+    traceback.print_stack(file=log)
+XXXX-27/XXXX-5/code/disentangle-skin-colour/options/default.yaml
+[*] Loading model from checkpoint: /XXXX-31/XXXX-11/XXXX-5/comparison_midl/scci_gvhd/experiment/gvhd_scci/model/latest.pt
+[*] Using degrade loss: dists, weight: 10
+[*] Using color loss: rgbn, weight: 10.0
+[*] Using loss type: l1, weight: 1
+[*] Using degrade loss type: skip, weight: 1.0
+[*] create web directory ./experiment/gvhd_augment20_s3/web...
+Loaded latents: torch.Size([5030, 256])
+Found 848 files in the CSV file list.
+  0%|          | 0/848 [00:00<?, ?it/s]  0%|          | 1/848 [00:00<01:45,  8.04it/s]XXXX-27/XXXX-5/code/disentangle-skin-colour/model/vunet_conv.py:325: UserWarning: pos_emb is not used in this wrapper.
+  warnings.warn("pos_emb is not used in this wrapper.")
+  File "XXXX-27/XXXX-5/code/disentangle-skin-colour/main_augmenting_dataset.py", line 900, in <module>
+    outputs_batch = trainer.model(
+  File "XXXX-27/XXXX-5/conda/envs/scci/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "XXXX-27/XXXX-5/conda/envs/scci/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "XXXX-27/XXXX-5/code/disentangle-skin-colour/model/combined_model.py", line 294, in forward
+    return self.forward_partial(*inputs, **kwargs)
+  File "XXXX-27/XXXX-5/code/disentangle-skin-colour/model/combined_model.py", line 181, in forward_partial
+    self.netG(_add_random_state(x, random_state),
+  File "XXXX-27/XXXX-5/conda/envs/scci/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "XXXX-27/XXXX-5/conda/envs/scci/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "XXXX-27/XXXX-5/code/disentangle-skin-colour/model/vunet_conv.py", line 325, in forward
+    warnings.warn("pos_emb is not used in this wrapper.")
+  File "XXXX-27/XXXX-5/conda/envs/scci/lib/python3.12/warnings.py", line 112, in _showwarnmsg
+    sw(msg.message, msg.category, msg.filename, msg.lineno,
+  File "XXXX-27/XXXX-5/code/disentangle-skin-colour/main.py", line 40, in showwarning
+    traceback.print_stack(file=log)
+  0%|          | 2/848 [00:00<06:01,  2.34it/s]  1%|          | 7/848 [00:00<01:24,  9.95it/s]  1%|▏         | 12/848 [00:00<00:48, 17.17it/s]  2%|▏         | 17/848 [00:01<00:35, 23.67it/s]  3%|▎         | 22/848 [00:01<00:28, 29.10it/s]  3%|▎         | 27/848 [00:01<00:24, 33.45it/s]  4%|▍         | 32/848 [00:01<00:22, 36.58it/s]  4%|▍         | 37/848 [00:01<00:20, 38.65it/s]  5%|▍         | 42/848 [00:01<00:20, 40.20it/s]  6%|▌         | 47/848 [00:01<00:19, 41.13it/s]  6%|▌         | 52/848 [00:01<00:18, 42.22it/s]  7%|▋         | 57/848 [00:01<00:18, 43.47it/s]  7%|▋         | 62/848 [00:02<00:17, 44.16it/s]  8%|▊         | 67/848 [00:02<00:17, 44.20it/s]  8%|▊         | 72/848 [00:02<00:17, 44.07it/s]  9%|▉         | 77/848 [00:02<00:17, 44.80it/s] 10%|▉         | 82/848 [00:02<00:16, 45.50it/s] 10%|█         | 87/848 [00:02<00:16, 45.57it/s] 11%|█         | 92/848 [00:02<00:16, 44.81it/s] 11%|█▏        | 97/848 [00:02<00:16, 44.47it/s] 12%|█▏        | 102/848 [00:02<00:16, 44.50it/s] 13%|█▎        | 107/848 [00:03<00:16, 44.68it/s] 13%|█▎        | 112/848 [00:03<00:16, 45.14it/s] 14%|█▍        | 117/848 [00:03<00:16, 45.55it/s] 14%|█▍        | 122/848 [00:03<00:16, 45.10it/s] 15%|█▍        | 127/848 [00:03<00:15, 45.17it/s] 16%|█▌        | 132/848 [00:03<00:15, 45.44it/s] 16%|█▌        | 137/848 [00:03<00:15, 44.89it/s] 17%|█▋        | 142/848 [00:03<00:15, 45.07it/s] 17%|█▋        | 147/848 [00:03<00:15, 44.73it/s] 18%|█▊        | 152/848 [00:04<00:15, 45.00it/s] 19%|█▊        | 157/848 [00:04<00:15, 45.33it/s] 19%|█▉        | 162/848 [00:04<00:15, 45.19it/s] 20%|█▉        | 167/848 [00:04<00:15, 44.70it/s] 20%|██        | 172/848 [00:04<00:15, 45.00it/s] 21%|██        | 177/848 [00:04<00:14, 45.60it/s] 21%|██▏       | 182/848 [00:04<00:14, 45.41it/s] 22%|██▏       | 187/848 [00:04<00:14, 45.01it/s] 23%|██▎       | 192/848 [00:04<00:14, 44.54it/s] 23%|██▎       | 197/848 [00:05<00:14, 45.43it/s] 24%|██▍       | 202/848 [00:05<00:15, 42.45it/s] 24%|██▍       | 207/848 [00:05<00:14, 43.09it/s] 25%|██▌       | 212/848 [00:05<00:14, 44.21it/s] 26%|██▌       | 217/848 [00:05<00:14, 44.50it/s] 26%|██▌       | 222/848 [00:05<00:13, 44.75it/s] 27%|██▋       | 227/848 [00:05<00:13, 44.73it/s] 27%|██▋       | 232/848 [00:05<00:13, 44.68it/s] 28%|██▊       | 237/848 [00:05<00:13, 44.47it/s] 29%|██▊       | 242/848 [00:06<00:13, 44.28it/s] 29%|██▉       | 247/848 [00:06<00:13, 44.60it/s] 30%|██▉       | 252/848 [00:06<00:13, 45.23it/s] 30%|███       | 257/848 [00:06<00:12, 46.13it/s] 31%|███       | 262/848 [00:06<00:12, 46.45it/s] 31%|███▏      | 267/848 [00:06<00:12, 46.51it/s] 32%|███▏      | 272/848 [00:06<00:12, 46.30it/s] 33%|███▎      | 277/848 [00:06<00:12, 45.35it/s] 33%|███▎      | 282/848 [00:06<00:12, 45.54it/s] 34%|███▍      | 287/848 [00:07<00:12, 44.92it/s] 34%|███▍      | 292/848 [00:07<00:12, 46.29it/s] 35%|███▌      | 297/848 [00:07<00:11, 46.51it/s] 36%|███▌      | 302/848 [00:07<00:11, 46.32it/s] 36%|███▌      | 307/848 [00:07<00:11, 45.97it/s] 37%|███▋      | 312/848 [00:07<00:11, 45.36it/s] 37%|███▋      | 317/848 [00:07<00:11, 44.99it/s] 38%|███▊      | 322/848 [00:07<00:11, 44.49it/s] 39%|███▊      | 327/848 [00:07<00:11, 44.43it/s] 39%|███▉      | 332/848 [00:08<00:11, 45.00it/s] 40%|███▉      | 337/848 [00:08<00:11, 45.30it/s] 40%|████      | 342/848 [00:08<00:11, 44.86it/s] 41%|████      | 347/848 [00:08<00:11, 44.86it/s] 42%|████▏     | 352/848 [00:08<00:10, 45.83it/s] 42%|████▏     | 357/848 [00:08<00:10, 46.36it/s] 43%|████▎     | 362/848 [00:08<00:10, 46.45it/s] 43%|████▎     | 367/848 [00:08<00:10, 46.16it/s] 44%|████▍     | 372/848 [00:08<00:10, 46.04it/s] 44%|████▍     | 377/848 [00:09<00:10, 45.93it/s] 45%|████▌     | 382/848 [00:09<00:10, 46.11it/s] 46%|████▌     | 387/848 [00:09<00:10, 45.75it/s] 46%|████▌     | 392/848 [00:09<00:10, 45.15it/s] 47%|████▋     | 397/848 [00:09<00:10, 44.94it/s] 47%|████▋     | 402/848 [00:09<00:09, 45.90it/s] 48%|████▊     | 407/848 [00:09<00:09, 46.25it/s] 49%|████▊     | 412/848 [00:09<00:09, 46.19it/s] 49%|████▉     | 417/848 [00:09<00:09, 45.28it/s] 50%|████▉     | 422/848 [00:10<00:09, 45.07it/s] 50%|█████     | 427/848 [00:10<00:09, 43.56it/s] 51%|█████     | 432/848 [00:10<00:09, 43.96it/s] 52%|█████▏    | 437/848 [00:10<00:09, 44.14it/s] 52%|█████▏    | 442/848 [00:10<00:09, 43.85it/s] 53%|█████▎    | 447/848 [00:10<00:09, 44.11it/s] 53%|█████▎    | 452/848 [00:10<00:08, 45.43it/s] 54%|█████▍    | 457/848 [00:10<00:08, 45.14it/s] 54%|█████▍    | 462/848 [00:10<00:08, 44.82it/s] 55%|█████▌    | 467/848 [00:11<00:08, 44.21it/s] 56%|█████▌    | 472/848 [00:11<00:08, 43.82it/s] 56%|█████▋    | 477/848 [00:11<00:08, 44.13it/s] 57%|█████▋    | 482/848 [00:11<00:08, 44.46it/s] 57%|█████▋    | 487/848 [00:11<00:08, 44.22it/s] 58%|█████▊    | 492/848 [00:11<00:08, 44.21it/s] 59%|█████▊    | 497/848 [00:11<00:08, 43.81it/s] 59%|█████▉    | 502/848 [00:11<00:07, 44.61it/s] 60%|█████▉    | 507/848 [00:11<00:07, 45.67it/s] 60%|██████    | 512/848 [00:12<00:07, 45.43it/s] 61%|██████    | 517/848 [00:12<00:07, 46.05it/s] 62%|██████▏   | 522/848 [00:12<00:07, 45.63it/s] 62%|██████▏   | 527/848 [00:12<00:07, 45.80it/s] 63%|██████▎   | 532/848 [00:12<00:06, 46.00it/s] 63%|██████▎   | 537/848 [00:12<00:06, 45.94it/s] 64%|██████▍   | 542/848 [00:12<00:06, 46.42it/s] 65%|██████▍   | 547/848 [00:12<00:06, 46.79it/s] 65%|██████▌   | 552/848 [00:12<00:06, 46.48it/s] 66%|██████▌   | 557/848 [00:13<00:06, 45.87it/s] 66%|██████▋   | 562/848 [00:13<00:06, 44.82it/s] 67%|██████▋   | 567/848 [00:13<00:06, 45.00it/s] 67%|██████▋   | 572/848 [00:13<00:06, 45.56it/s] 68%|██████▊   | 577/848 [00:13<00:05, 46.28it/s] 69%|██████▊   | 582/848 [00:13<00:05, 46.49it/s] 69%|██████▉   | 587/848 [00:13<00:05, 45.69it/s] 70%|██████▉   | 592/848 [00:13<00:05, 44.73it/s] 70%|███████   | 597/848 [00:13<00:05, 44.67it/s] 71%|███████   | 602/848 [00:14<00:05, 44.80it/s] 72%|███████▏  | 607/848 [00:14<00:05, 44.43it/s] 72%|███████▏  | 612/848 [00:14<00:05, 45.44it/s] 73%|███████▎  | 617/848 [00:14<00:05, 45.87it/s] 73%|███████▎  | 622/848 [00:14<00:04, 46.29it/s] 74%|███████▍  | 627/848 [00:14<00:04, 46.59it/s] 75%|███████▍  | 632/848 [00:14<00:04, 46.32it/s] 75%|███████▌  | 637/848 [00:14<00:04, 46.93it/s] 76%|███████▌  | 642/848 [00:14<00:04, 47.31it/s] 76%|███████▋  | 647/848 [00:15<00:04, 47.71it/s] 77%|███████▋  | 652/848 [00:15<00:04, 48.11it/s] 77%|███████▋  | 657/848 [00:15<00:03, 47.85it/s] 78%|███████▊  | 662/848 [00:15<00:03, 46.93it/s] 79%|███████▊  | 667/848 [00:15<00:03, 47.56it/s] 79%|███████▉  | 672/848 [00:15<00:03, 47.71it/s] 80%|███████▉  | 677/848 [00:15<00:03, 47.98it/s] 80%|████████  | 682/848 [00:15<00:03, 48.17it/s] 81%|████████  | 687/848 [00:15<00:03, 48.39it/s] 82%|████████▏ | 692/848 [00:15<00:03, 48.15it/s] 82%|████████▏ | 697/848 [00:16<00:03, 48.10it/s] 83%|████████▎ | 702/848 [00:16<00:03, 48.21it/s] 83%|████████▎ | 707/848 [00:16<00:02, 48.65it/s] 84%|████████▍ | 712/848 [00:16<00:02, 47.96it/s] 85%|████████▍ | 717/848 [00:16<00:02, 46.76it/s] 85%|████████▌ | 722/848 [00:16<00:02, 45.37it/s] 86%|████████▌ | 727/848 [00:16<00:02, 45.45it/s] 86%|████████▋ | 732/848 [00:16<00:02, 45.78it/s] 87%|████████▋ | 737/848 [00:16<00:02, 45.36it/s] 88%|████████▊ | 742/848 [00:17<00:02, 45.66it/s] 88%|████████▊ | 747/848 [00:17<00:02, 44.92it/s] 89%|████████▊ | 752/848 [00:17<00:02, 45.23it/s] 89%|████████▉ | 757/848 [00:17<00:02, 45.16it/s] 90%|████████▉ | 762/848 [00:17<00:01, 45.27it/s] 90%|█████████ | 767/848 [00:17<00:01, 44.95it/s] 91%|█████████ | 772/848 [00:17<00:01, 44.71it/s] 92%|█████████▏| 777/848 [00:17<00:01, 44.52it/s] 92%|█████████▏| 782/848 [00:17<00:01, 44.37it/s] 93%|█████████▎| 787/848 [00:18<00:01, 44.02it/s] 93%|█████████▎| 792/848 [00:18<00:01, 44.60it/s] 94%|█████████▍| 797/848 [00:18<00:01, 45.22it/s] 95%|█████████▍| 802/848 [00:18<00:01, 45.20it/s] 95%|█████████▌| 807/848 [00:18<00:00, 45.49it/s] 96%|█████████▌| 812/848 [00:18<00:00, 44.82it/s] 96%|█████████▋| 817/848 [00:18<00:00, 44.09it/s] 97%|█████████▋| 822/848 [00:18<00:00, 44.00it/s] 98%|█████████▊| 827/848 [00:18<00:00, 44.43it/s] 98%|█████████▊| 832/848 [00:19<00:00, 44.84it/s] 99%|█████████▊| 837/848 [00:19<00:00, 45.92it/s] 99%|█████████▉| 842/848 [00:19<00:00, 46.00it/s]100%|█████████▉| 847/848 [00:19<00:00, 45.72it/s]100%|██████████| 848/848 [00:19<00:00, 43.59it/s]
+
+=============== [2026-11-27 18:34:28] seed-3 raw images: 848 ===============
+
+=============== [2026-11-27 18:34:28] scci_s3 band b68 ===============
+usage: make_band_scci.py [-h] --tag TAG --dlo DLO --dhi DHI
+make_band_scci.py: error: unrecognized arguments: --srcdir /XXXX-31/XXXX-11/XXXX-5/comparison_midl/scci_seed3_raw --prefix scci_s3

@@ -1,0 +1,85 @@
+For some reason, after zeroing out cls and also making tone zero, it goes bonkeres 
+
+So lemme redo my ablation minimal experiments but with cls back
+I do not think tone shoudl be necessary
+
+# MINIMAL 1:
+#  NO TCONS, NO DROPOUT, NO BCE, JUST SOFT DICE 
+# NO TONE
+# AHVE DROPOUT, LIKE THE MINIMAL RUN IN THAT IT HAS NO TCONS AND ALSO 100% GATE LOSS, SO BCE WITH binary_cross_entropy_with_logits
+CUDA_VISIBLE_DEVICES=0 python train.py \
+    --data_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease \
+    --out /XXXX-31/XXXX-11/XXXX-1/workspace-2/gvhd_experiments_ablation/try9_soft_dice \
+    --unlabeled_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_unlabelled_patches/ \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 2 --disease_hw 32 \
+    --decolour rand --lesion_dropout_p 0.0 \
+    --w_tcons 0.0 \
+    --w_rec 1 --rec_lesion_boost 0.0 \
+    --w_pig 0.2 \
+    --w_dcon 0.2 --dcon_target pooled \
+    --w_con 0 --w_tone 0.0 \
+    --w_gate 1.2 --gate_dice_mix 0 \
+    --inject_ratio 0.5 \
+    --unsup_ramp 10 --w_unsup 1 --unlab_ratio 2 --unlab_min_skin 1 \
+    --lr 8e-6 --batch_sets 32 --epochs 250 --resume > XXXX-27/XXXX-1/XXXX-18/try9/gvhd_1/gvhd_try9_minimal_soft_dice.txt 2>&1
+
+
+# MINIMAL 2:
+# MINIMAL 1 BUT IS RMMD BETTER?
+CUDA_VISIBLE_DEVICES=1 python train.py \
+    --data_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease \
+    --out /XXXX-31/XXXX-11/XXXX-1/workspace-2/gvhd_experiments_ablation/try9_soft_dice_rmmd \
+    --unlabeled_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_unlabelled_patches/ \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 2 --disease_hw 32 \
+    --decolour rmmd --lesion_dropout_p 0.0 \
+    --w_tcons 0.0 \
+    --w_rec 1 --rec_lesion_boost 0.0 \
+    --w_pig 0.2 \
+    --w_dcon 0.2 --dcon_target pooled \
+    --w_con 0 --w_tone 0.0 \
+    --w_gate 1.2 --gate_dice_mix 0 \
+    --inject_ratio 0.5 \
+    --unsup_ramp 10 --w_unsup 1 --unlab_ratio 2 --unlab_min_skin 1 \
+    --lr 8e-6 --batch_sets 32 --epochs 250 --resume > XXXX-27/XXXX-1/XXXX-18/try9/gvhd_1/gvhd_try9_rmmd_minimal_soft_dice.txt 2>&1
+
+
+MINIMAL 3:
+# REOVE DCON TOO (IS IT EVEN NEEDED?)
+CUDA_VISIBLE_DEVICES=2 python train.py \
+    --data_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease \
+    --out /XXXX-31/XXXX-11/XXXX-1/workspace-2/gvhd_experiments_ablation/try9_soft_dice_nodcon \
+    --unlabeled_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_unlabelled_patches/ \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 2 --disease_hw 32 \
+    --decolour rand --lesion_dropout_p 0.0 \
+    --w_tcons 0.0 \
+    --w_rec 1 --rec_lesion_boost 0.0 \
+    --w_pig 0.2 \
+    --w_dcon 0.0 --dcon_target pooled \
+    --w_con 0 --w_tone 0.0 \
+    --w_gate 1.2 --gate_dice_mix 0 \
+    --inject_ratio 0.5 \
+    --unsup_ramp 10 --w_unsup 1 --unlab_ratio 2 --unlab_min_skin 1 \
+    --lr 8e-6 --batch_sets 32 --epochs 250 --resume > XXXX-27/XXXX-1/XXXX-18/try9/gvhd_1/gvhd_try9_minimal_soft_dice_nodcon.txt 2>&1
+
+
+# DO AN ABLATION TEST WITHOUT THE INJECTION LOSS
+CUDA_VISIBLE_DEVICES=2 python train.py \
+    --data_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_patches_more_disease \
+    --out /XXXX-31/XXXX-11/XXXX-1/workspace-2/gvhd_experiments_ablation/try9_soft_dice_no_injection \
+    --unlabeled_root /XXXX-31/XXXX-11/XXXX-1/oct_NIH/256_unlabelled_patches/ \
+    --skin_dim 2 --skin_hw 64 --pig_dim 32 --disease_dim 2 --disease_hw 32 \
+    --decolour rand --lesion_dropout_p 0.0 \
+    --w_tcons 0.0 \
+    --w_rec 1 --rec_lesion_boost 0.0 \
+    --w_pig 0.2 \
+    --w_inj 0.0 \
+    --w_dcon 0.2 --dcon_target pooled \
+    --w_con 0 --w_tone 0.0 \
+    --w_gate 1.2 --gate_dice_mix 0 \
+    --inject_ratio 0.5 \
+    --unsup_ramp 10 --w_unsup 1 --unlab_ratio 2 --unlab_min_skin 1 \
+    --lr 8e-6 --batch_sets 32 --epochs 250 --resume > XXXX-27/XXXX-1/XXXX-18/try9/gvhd_1/gvhd_try9_minimal_soft_dice_no_injection.txt 2>&1 
+
+
+
+# HANDS RUNS......

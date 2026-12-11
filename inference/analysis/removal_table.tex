@@ -1,0 +1,32 @@
+\begin{table}[htbp]
+\floatconts
+  {tab:removal}%
+  {\caption{Disease removal on the BioSkin dataset. Best per row in bold. Computed on pooled val\,+\,test; $n = 2558, 2558, 2558, 2446$ paired references, column order.}}%
+  {%
+  \small
+  \setlength{\tabcolsep}{5pt}%
+  \begin{tabular}{@{}lrrrr@{}}
+  \toprule
+  & \textbf{\shortstack{Lesion\\ Dropout}} & \textbf{\shortstack{Lesion Dropout\\ + Recolour}} & \textbf{Simple LaMa} & \textbf{Guided LaMa} \\
+  \midrule
+  \multicolumn{5}{@{}l}{\itshape Inside the lesion}\\
+  LPIPS $\downarrow$ & 0.2421 & \textbf{0.2387} & 0.2930 & 0.2935 \\
+  $L_1$ $\downarrow$ & 0.0458 & 0.0466 & 0.0460 & \textbf{0.0445} \\
+  Gram $\downarrow$ & 0.2855 & 0.2849 & 0.1816 & \textbf{0.1776} \\
+  GMSD $\downarrow$ & 0.0647 & \textbf{0.0606} & 0.1008 & 0.1018 \\
+  Mod.\ Hausdorff $\downarrow$ & 0.3786 & \textbf{0.3187} & 0.3448 & 0.3374 \\
+  \addlinespace
+  \multicolumn{5}{@{}l}{\itshape Whole image}\\
+  LPIPS $\downarrow$ & 0.1888 & \textbf{0.1840} & 0.1965 & 0.1959 \\
+  $L_1$ $\downarrow$ & 0.0409 & 0.0410 & 0.0300 & \textbf{0.0285} \\
+  Gram $\downarrow$ & 0.2666 & 0.2703 & 0.1146 & \textbf{0.1111} \\
+  GMSD $\downarrow$ & 0.0546 & \textbf{0.0506} & 0.0832 & 0.0844 \\
+  Mod.\ Hausdorff (outside) $\downarrow$ & 0.0894 & 0.0751 & 0.0143 & \textbf{0.0141} \\
+  \addlinespace
+  \multicolumn{5}{@{}l}{\itshape Localisation and realism}\\
+  DICE (input$-$output) $\uparrow$ & 0.6388 & \textbf{0.6522} & -- & -- \\
+  FID $\downarrow$ & 58.23 & 77.21 & 28.11 & \textbf{25.31} \\
+  \bottomrule
+  \end{tabular}%
+  }
+\end{table}
